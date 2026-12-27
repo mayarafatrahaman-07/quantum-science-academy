@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- ===================================
+        BASIC META
+    ==================================== -->
+
+    <meta charset="UTF-8">
+
+    <meta http-equiv="X-UA-Compatible"
+          content="IE=edge">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+<script src="assets/js/theme-init.js"></script>
+
+    <title>
+
+        Student Login | Quantum Science Academy
+
+    </title>
+
+    <meta name="description"
+          content="Login to your Quantum Science Academy student account to access courses, tests, and study materials.">
+
+    <meta name="keywords"
+          content="Login, Student Portal, Quantum Science Academy">
+
+    <meta name="author"
+          content="Quantum Science Academy">
+
+    <meta name="theme-color"
+          content="#2563eb">
+
+    <!-- ===================================
+        FAVICON
+    ==================================== -->
+
+    <link rel="icon"
+          href="assets/images/logo/favicon.svg">
+
+    <!-- ===================================
+        GOOGLE FONTS
+    ==================================== -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- ===================================
+        FONT AWESOME
+    ==================================== -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- ===================================
+        CSS FILES
+    ==================================== -->
+
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/utilities.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/animation.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+    <link rel="stylesheet" href="assets/css/qsa-upgrade.css">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="assets/css/qsa-global-release.css">
+</head>
+
+<body>
+<a class="qsa-skip-link" href="#main-content">Skip to main content</a>
+
+<!--====================================
+    PAGE LOADER
+=====================================-->
+
+
+
+<!--====================================
+    HEADER
+=====================================-->
+
+<header class="header">
+
+    <div class="container">
+
+        <div class="navbar">
+
+            <!-- LOGO -->
+
+            <a href="index.html" class="logo">
+
+                <img src="assets/images/logo/logo.svg"
+                     alt="Quantum Science Academy">
+
+                <div>
+
+                    <h2>Quantum</h2>
+
+                    <p>Science Academy</p>
+
+                </div>
+
+            </a>
+
+            <!-- NAVIGATION -->
+
+            <nav class="nav-menu">
+
+                <ul>
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="about.html">About</a></li>
+
+                    <li><a href="courses.html">Courses</a></li>
+
+                    <li><a href="faculty.html">Faculty</a></li>
+
+                    <li><a href="performance.html">Progress</a></li>
+
+                </ul>
+
+            </nav>
+
+            <!-- RIGHT -->
+
+            <div class="nav-actions">
+
+                <button class="icon-btn theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+
+                    <i class="fa-solid fa-moon"></i>
+
+                </button>
+
+                <a href="index.html#courses"
+                   class="primary-btn">
+
+                    Explore Courses
+
+                </a>
+
+                <button class="mobile-menu" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+<main id="main-content">
+
+<!--====================================
+    LOGIN SECTION
+=====================================-->
+
+<section class="login-section section" style="min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 40px 20px;">
+
+    <div class="container">
+
+        <div class="login-wrapper" style="max-width: 500px; margin: 0 auto;">
+
+            <!-- SECTION HEADER -->
+
+            <div class="section-header fade-up" style="text-align: center; margin-bottom: 40px;">
+
+                <h2 style="font-size: 2.5rem; margin-bottom: 10px;">
+
+                    Student Login
+
+                </h2>
+
+                <p>
+
+                    Access your dashboard, courses, tests,
+                    and study materials.
+
+                </p>
+
+            </div>
+
+            <!-- LOGIN FORM -->
+
+            <div class="login-form fade-up" style="background: var(--card-bg); padding: 40px; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.1);">
+
+                <form id="loginForm" novalidate>
+
+                    <!-- Email -->
+
+                    <div class="form-group" style="margin-bottom: 20px;">
+
+                        <label style="display: block; margin-bottom: 8px; font-weight: 600; color: var(--text-primary);">
+
+                            Email Address
+
+                        </label>
+
+                        <input
+
+                            type="email"
+
+                            id="loginEmail"
+                            name="email"
+                            autocomplete="username"
+                            class="form-control"
+
+                            placeholder="Enter your email"
+
+                            style="width: 100%; padding: 12px; border: 2px solid var(--border-color); border-radius: 8px; font-size: 1rem; transition: border-color 0.3s;"
+
+                            required>
+
+                    </div>
+
+                    <!-- Password -->
+
+                    <div class="form-group" style="margin-bottom: 20px;">
+
+                        <label style="display: block; margin-bottom: 8px; font-weight: 600; color: var(--text-primary);">
+
+                            Password
+
+                        </label>
+
+                        <input
+
+                            type="password"
+
+                            id="loginPassword"
+                            name="password"
+                            autocomplete="current-password"
+                            class="form-control"
+
+                            placeholder="Enter your password"
+
+                            style="width: 100%; padding: 12px; border: 2px solid var(--border-color); border-radius: 8px; font-size: 1rem; transition: border-color 0.3s;"
+
+                            required>
+
+                    </div>
+
+                    <!-- Remember Me & Forgot Password -->
+
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; flex-wrap: wrap; gap: 10px;">
+
+                        <label style="display: flex; align-items: center; cursor: pointer;">
+
+                            <input type="checkbox" id="rememberMe" name="rememberMe" checked style="margin-right: 8px; cursor: pointer;">
+
+                            <span>Remember me</span>
+
+                        </label>
+
+                        <a href="#" id="forgotPasswordLink" style="color: var(--primary-color); text-decoration: none; font-weight: 500;">
+
+                            Forgot Password?
+
+                        </a>
+
+                    </div>
+
+                    <!-- Submit Button -->
+
+                    <button
+
+                        type="submit"
+
+                        class="primary-btn"
+
+                        style="width: 100%; padding: 14px; font-size: 1rem; font-weight: 600; cursor: pointer;">
+
+                        Sign In
+
+                    </button>
+
+                </form>
+
+                <!-- Student self-registration -->
+                <div id="registerPanel" hidden style="margin-top:22px;padding:22px;border:1px solid var(--border-color);border-radius:12px;background:var(--section-bg, transparent);">
+                    <h3 style="margin:0 0 6px;color:var(--text-primary);">Create your student account</h3>
+                    <p style="margin:0 0 18px;color:var(--text-secondary);font-size:.92rem;">Register once to receive your Quantum Science Academy Student ID.</p>
+                    <form id="registerForm" novalidate>
+                        <div class="form-group" style="margin-bottom:14px;">
+                            <label for="registerName" style="display:block;margin-bottom:7px;font-weight:600;color:var(--text-primary);">Full name</label>
+                            <input id="registerName" name="name" type="text" autocomplete="name" class="form-control" placeholder="Enter your full name" required minlength="2" style="width:100%;padding:12px;border:2px solid var(--border-color);border-radius:8px;font-size:1rem;">
+                        </div>
+                        <div class="form-group" style="margin-bottom:14px;">
+                            <label for="registerEmail" style="display:block;margin-bottom:7px;font-weight:600;color:var(--text-primary);">Email address</label>
+                            <input id="registerEmail" name="email" type="email" autocomplete="email" class="form-control" placeholder="you@example.com" required style="width:100%;padding:12px;border:2px solid var(--border-color);border-radius:8px;font-size:1rem;">
+                        </div>
+                        <div class="form-group" style="margin-bottom:14px;">
+                            <label for="registerCourse" style="display:block;margin-bottom:7px;font-weight:600;color:var(--text-primary);">Course / Class</label>
+                            <select id="registerCourse" name="course" class="form-control" required style="width:100%;padding:12px;border:2px solid var(--border-color);border-radius:8px;font-size:1rem;background:var(--card-bg);color:var(--text-primary);">
+                                <option value="">Select your course</option><option>Class 9</option><option>Class 10</option><option>Class 11 Science</option><option>Class 12 Science</option><option>NEET</option><option>JEE</option><option>Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group" style="margin-bottom:18px;">
+                            <label for="registerPassword" style="display:block;margin-bottom:7px;font-weight:600;color:var(--text-primary);">Create password (minimum 6 characters)</label>
+                            <input id="registerPassword" name="password" type="password" autocomplete="new-password" class="form-control" placeholder="Create a strong password" required minlength="6" style="width:100%;padding:12px;border:2px solid var(--border-color);border-radius:8px;font-size:1rem;">
+                        </div>
+                        <button type="submit" class="primary-btn" style="width:100%;padding:14px;font-size:1rem;font-weight:700;cursor:pointer;">Create Student Account</button>
+                    </form>
+                </div>
+
+                <!-- Sign Up Link -->
+
+                <div style="text-align: center; margin-top: 20px; padding-top: 20px; border-top: 2px solid var(--border-color);">
+
+                    <p style="color: var(--text-secondary);">
+
+                        New student?
+
+                        <a href="#registerPanel" id="showRegisterLink" style="color: var(--primary-color); text-decoration: none; font-weight: 600;">
+
+                            Create account
+
+                        </a>
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    FOOTER
+==========================================================-->
+
+</main>
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <!-- ABOUT -->
+
+            <div class="footer-col">
+
+                <h3>
+
+                    Quantum Science Academy
+
+                </h3>
+
+                <p>
+
+                    Learning pathways for WB Board, JEE, NEET, Foundation and Class XI–XII Science. Ask the academy to confirm current batches, faculty and teaching format.
+
+                </p>
+
+            </div>
+
+            <!-- QUICK LINKS -->
+
+            <div class="footer-col">
+
+                <h3>
+
+                    Quick Links
+
+                </h3>
+
+                <ul>
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="about.html">About</a></li>
+
+                    <li><a href="courses.html">Courses</a></li>
+
+                    <li><a href="faculty.html">Faculty</a></li>
+
+                    <li><a href="contact.html">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- CONTACT -->
+
+            <div class="footer-col">
+
+                <h3>
+
+                    Contact
+
+                </h3>
+
+                <ul>
+
+                    <li>
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        +91 90640 26203
+
+                    </li>
+
+                    <li>
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        arahaman11r@gmail.com
+
+                    </li>
+
+                    <li>
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Aurangabad,
+                        Murshidabad,
+                        West Bengal
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- SOCIAL -->
+
+            <div class="footer-col">
+
+                <h3>
+
+                    Follow Us
+
+                </h3>
+
+                <div class="social-links"></div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+
+                © <span id="year"></span>
+
+                Quantum Science Academy.
+
+                All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!--=========================================================
+    TOAST
+==========================================================-->
+
+<div id="toast" class="toast"></div>
+
+<!--=========================================================
+    BACK TO TOP
+==========================================================-->
+
+<button class="back-top" type="button" aria-label="Back to top">
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+<!--=========================================================
+    SCROLL PROGRESS
+==========================================================-->
+
+<div class="scroll-progress"></div>
+
+<!--====================================
+    JAVASCRIPT FILES
+=====================================-->
+
+<script src="assets/js/utils.js"></script>
+
+<script src="assets/js/components.js"></script>
+
+<script src="assets/js/animation.js"></script>
+
+<script src="assets/js/app.js"></script>
+
+<script type="module" src="assets/js/firebase/firebase.js"></script>
+
+    <script src="assets/js/qsa-enhancements.js" defer></script>
+<script id="qsa-sw-register">if("serviceWorker" in navigator && location.protocol!=="file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("/service-worker.js").catch(()=>{}));}</script><script src="assets/js/qsa-experience.js" defer></script></body>
+
+</html>
+
+
+
+
+

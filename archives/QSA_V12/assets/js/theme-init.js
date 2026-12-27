@@ -1,0 +1,1 @@
+(function(){"use strict";var key="qsa-theme",theme="";try{theme=localStorage.getItem(key)||localStorage.getItem("theme")||""}catch(error){}if(theme!=="light"&&theme!=="dark")theme=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=theme;})();

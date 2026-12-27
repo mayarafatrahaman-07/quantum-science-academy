@@ -1,0 +1,13 @@
+{
+  "name": "qsa-v12-public-website",
+  "version": "12.0.0",
+  "private": true,
+  "description": "Quantum Science Academy V12 public learning website with a lightweight 3D interface and PWA shell.",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

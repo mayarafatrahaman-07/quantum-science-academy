@@ -1,0 +1,5 @@
+QUANTUM AI — PUBLIC ACCESS
+
+Open the website and choose Quantum AI from the navigation, or open quantum-ai.html directly. Student login is NOT required to ask questions.
+
+To activate real AI answers, configure server/.env using server/.env.example, install dependencies in server/, and run the Node server. The OpenAI API key is not included in this ZIP.

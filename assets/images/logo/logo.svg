@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 110" role="img" aria-labelledby="title desc">
+  <title id="title">Quantum Science Academy</title>
+  <desc id="desc">Quantum Science Academy logo placeholder created because the original ZIP contained no logo image.</desc>
+  <rect x="4" y="8" width="92" height="92" rx="22" fill="#2563eb"/>
+  <path d="M50 20 78 36v34L50 86 22 70V36L50 20Z" fill="none" stroke="#fff" stroke-width="4"/>
+  <path d="M62 42a17 17 0 1 0 0 18M39 51h25" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <text x="116" y="52" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#1e293b">QUANTUM</text>
+  <text x="118" y="79" font-family="Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="2" fill="#2563eb">SCIENCE ACADEMY</text>
+</svg>

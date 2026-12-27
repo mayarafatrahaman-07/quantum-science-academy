@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="assets/js/theme-init.js"></script>
+  <meta name="theme-color" content="#102b55">
+  <title>Offline | Quantum Science Academy</title>
+  <link rel="stylesheet" href="/assets/css/qsa-global-release.css">
+  <style>
+    body { display: grid; min-height: 100vh; place-items: center; margin: 0; font: 16px system-ui, sans-serif; }
+    .offline-card { width: min(440px, calc(100% - 40px)); padding: 32px; border: 1px solid var(--qsa-border); border-radius: 20px; background: var(--qsa-surface); color: var(--qsa-text); box-shadow: var(--qsa-shadow); }
+    .offline-card a { color: var(--qsa-primary); font-weight: 700; }
+    /* Keep the injected controls legible when third-party icon fonts are offline. */
+    .qsa-theme-control::after { content: "◐"; font: 700 20px/1 system-ui, sans-serif; }
+    @media (max-width: 560px) { .qsa-contact-float::after { content: "WA"; font: 800 11px/1 system-ui, sans-serif; } }
+  </style>
+</head>
+<body>
+<a class="qsa-skip-link" href="#main-content">Skip to main content</a>
+  <main class="offline-card" id="main-content">
+    <h1>You are offline</h1>
+    <p>Check your internet connection and try again. Some pages may be available if they were previously cached.</p>
+    <a href="/index.html">Return to homepage</a>
+  </main>
+  <script src="/assets/js/qsa-enhancements.js" defer></script>
+<script src="assets/js/qsa-experience.js" defer></script></body>
+</html>
+

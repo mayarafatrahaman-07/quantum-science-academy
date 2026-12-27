@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d">
+<title id="t">Student portrait</title><desc id="d">Original student photo not supplied. Replace this placeholder with the academy's original image when available.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0f766e" stop-opacity=".18"/><stop offset="1" stop-color="#0f172a" stop-opacity=".08"/></linearGradient></defs>
+<rect width="800" height="520" rx="28" fill="url(#g)"/><circle cx="400" cy="190" r="76" fill="#0f766e" opacity=".18"/><path d="M250 430c18-105 78-155 150-155s132 50 150 155" fill="#0f766e" opacity=".18"/><rect x="2" y="2" width="796" height="516" rx="26" fill="none" stroke="#0f766e" stroke-opacity=".25" stroke-width="4"/>
+<text x="400" y="470" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#334155">Student portrait</text>
+</svg>

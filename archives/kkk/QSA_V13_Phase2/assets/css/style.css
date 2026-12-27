@@ -1,0 +1,3745 @@
+/*==========================================================
+  QUANTUM SCIENCE ACADEMY V2
+  GLOBAL STYLE
+==========================================================*/
+
+/*==============================
+    RESET
+==============================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:"Plus Jakarta Sans",sans-serif;
+
+    background:#f7faff;
+
+    color:#0f172a;
+
+    overflow-x:hidden;
+
+    line-height:1.6;
+
+}
+
+/*==============================
+    LINKS
+==============================*/
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+/*==============================
+    IMAGE
+==============================*/
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+/*==============================
+    CONTAINER
+==============================*/
+
+.container{
+
+    width:min(92%,1320px);
+
+    margin:auto;
+
+}
+
+/*==============================
+    PAGE LOADER
+==============================*/
+
+.page-loader{
+
+    position:fixed;
+
+    inset:0;
+
+    background:#ffffff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:99999;
+
+}
+
+.loader{
+
+    text-align:center;
+
+}
+
+.loader h2{
+
+    margin-top:30px;
+
+    font-size:22px;
+
+    font-weight:700;
+
+    color:#2563eb;
+
+}
+
+.loader-ring{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:50%;
+
+    border:6px solid #dbeafe;
+
+    border-top-color:#2563eb;
+
+    animation:spin 1s linear infinite;
+
+    margin:auto;
+
+}
+
+@keyframes spin{
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/*==============================
+    ANNOUNCEMENT BAR
+==============================*/
+
+.announcement-bar{
+
+    background:linear-gradient(
+    90deg,
+    #2563eb,
+    #4f46e5);
+
+    color:#ffffff;
+
+    overflow:hidden;
+
+    height:44px;
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.announcement-track{
+
+    display:flex;
+
+    gap:80px;
+
+    white-space:nowrap;
+
+    animation:marquee 22s linear infinite;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+@keyframes marquee{
+
+    from{
+
+        transform:translateX(100%);
+
+    }
+
+    to{
+
+        transform:translateX(-100%);
+
+    }
+
+}/*==========================================================
+  PREMIUM HEADER
+==========================================================*/
+
+.header{
+
+    position:fixed;
+
+    top:44px;
+
+    left:0;
+
+    width:100%;
+
+    z-index:1000;
+
+    transition:.4s ease;
+
+}
+
+.header.scrolled{
+
+    top:0;
+
+}
+
+.navbar{
+
+    height:85px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    margin-top:18px;
+
+    padding:0 28px;
+
+    border-radius:22px;
+
+    background:rgba(255,255,255,.75);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    box-shadow:
+
+    0 15px 40px rgba(15,23,42,.08);
+
+}
+
+/*==========================================================
+  LOGO
+==========================================================*/
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.logo img{
+
+    width:56px;
+
+    height:56px;
+
+    object-fit:contain;
+
+}
+
+.logo h2{
+
+    font-size:24px;
+
+    font-weight:800;
+
+    color:#0f172a;
+
+    line-height:1;
+
+}
+
+.logo p{
+
+    margin-top:4px;
+
+    color:#64748b;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+/*==========================================================
+  NAVIGATION
+==========================================================*/
+
+.nav-menu ul{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:34px;
+
+    list-style:none;
+
+}
+
+.nav-menu a{
+
+    position:relative;
+
+    font-size:15px;
+
+    font-weight:700;
+
+    color:#334155;
+
+    transition:.35s;
+
+}
+
+.nav-menu a:hover{
+
+    color:#2563eb;
+
+}
+
+.nav-menu a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-10px;
+
+    width:0;
+
+    height:3px;
+
+    border-radius:20px;
+
+    background:#2563eb;
+
+    transition:.35s;
+
+}
+
+.nav-menu a:hover::after{
+
+    width:100%;
+
+}
+
+/*==========================================================
+  RIGHT SIDE
+==========================================================*/
+
+.nav-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+}
+
+/*==========================================================
+  ICON BUTTON
+==========================================================*/
+
+.icon-btn{
+
+    width:46px;
+
+    height:46px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#ffffff;
+
+    color:#0f172a;
+
+    cursor:pointer;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    transition:.35s;
+
+    box-shadow:
+
+    0 8px 25px rgba(0,0,0,.06);
+
+}
+
+.icon-btn:hover{
+
+    background:#2563eb;
+
+    color:#ffffff;
+
+    transform:translateY(-3px);
+
+}
+
+/*==========================================================
+  LOGIN BUTTON
+==========================================================*/
+
+.login-btn{
+
+    padding:12px 24px;
+
+    border-radius:50px;
+
+    background:#eff6ff;
+
+    color:#2563eb;
+
+    font-weight:700;
+
+    transition:.35s;
+
+}
+
+.login-btn:hover{
+
+    background:#2563eb;
+
+    color:#ffffff;
+
+}
+
+/*==========================================================
+  ENROLL BUTTON
+==========================================================*/
+
+.primary-btn{
+
+    padding:14px 28px;
+
+    border-radius:50px;
+
+    background:
+
+    linear-gradient(
+
+    135deg,
+
+    #2563eb,
+
+    #4f46e5
+
+    );
+
+    color:#ffffff;
+
+    font-weight:700;
+
+    transition:.35s;
+
+    box-shadow:
+
+    0 12px 30px rgba(37,99,235,.25);
+
+}
+
+.primary-btn:hover{
+
+    transform:translateY(-4px);
+
+}
+
+/*==========================================================
+  MOBILE MENU
+==========================================================*/
+
+.mobile-menu{
+
+    display:none;
+
+    width:48px;
+
+    height:48px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#ffffff;
+
+    cursor:pointer;
+
+    font-size:22px;
+
+}/*==========================================================
+  HERO V2
+==========================================================*/
+
+.hero-v2{
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:180px 0 120px;
+
+    background:
+    linear-gradient(
+    135deg,
+    #f8fbff 0%,
+    #eef4ff 50%,
+    #ffffff 100%
+    );
+
+}
+
+/*==============================
+    HERO BACKGROUND
+==============================*/
+
+.hero-bg{
+
+    position:absolute;
+
+    inset:0;
+
+    overflow:hidden;
+
+    z-index:0;
+
+}
+
+.grid-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+
+    linear-gradient(rgba(37,99,235,.05) 1px,transparent 1px),
+
+    linear-gradient(90deg,rgba(37,99,235,.05) 1px,transparent 1px);
+
+    background-size:50px 50px;
+
+    opacity:.5;
+
+}
+
+/*==============================
+    BLOBS
+==============================*/
+
+.blob{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(90px);
+
+    animation:blobMove 12s infinite alternate;
+
+}
+
+.blob-1{
+
+    width:420px;
+
+    height:420px;
+
+    background:#60a5fa55;
+
+    top:-120px;
+
+    left:-120px;
+
+}
+
+.blob-2{
+
+    width:340px;
+
+    height:340px;
+
+    background:#4f46e555;
+
+    right:-80px;
+
+    top:80px;
+
+}
+
+.blob-3{
+
+    width:300px;
+
+    height:300px;
+
+    background:#06b6d455;
+
+    bottom:-120px;
+
+    left:40%;
+
+}
+
+@keyframes blobMove{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(35px);
+
+    }
+
+}
+
+/*==============================
+    HERO WRAPPER
+==============================*/
+
+.hero-wrapper{
+
+    position:relative;
+
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:1.1fr .9fr;
+
+    gap:80px;
+
+    align-items:center;
+
+}
+
+/*==============================
+    LEFT
+==============================*/
+
+.hero-left h1{
+
+    font-size:72px;
+
+    line-height:1.1;
+
+    font-weight:800;
+
+    color:#0f172a;
+
+    margin:25px 0;
+
+}
+
+.hero-left h1 span{
+
+    background:
+
+    linear-gradient(
+    90deg,
+    #2563eb,
+    #4f46e5);
+
+    -webkit-background-clip:text;
+        background-clip: text;
+        -webkit-background-clip: text;
+
+    -webkit-text-fill-color:transparent;
+
+}
+
+.hero-left p{
+
+    font-size:18px;
+
+    color:#64748b;
+
+    max-width:650px;
+
+    margin-bottom:40px;
+
+}
+
+/*==============================
+    BADGE
+==============================*/
+
+.hero-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:12px 22px;
+
+    border-radius:50px;
+
+    background:#ffffff;
+
+    box-shadow:
+
+    0 10px 30px rgba(37,99,235,.10);
+
+    font-weight:700;
+
+}
+
+/*==============================
+    BUTTONS
+==============================*/
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:18px;
+
+    margin-bottom:45px;
+
+}
+
+/*==============================
+    STATS
+==============================*/
+
+.hero-stats{
+
+    display:flex;
+
+    gap:22px;
+
+}
+
+.stat-card{
+
+    background:#ffffff;
+
+    padding:22px 30px;
+
+    border-radius:18px;
+
+    box-shadow:
+
+    0 15px 35px rgba(0,0,0,.06);
+
+    transition:.35s;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.stat-card h2{
+
+    color:#2563eb;
+
+    font-size:34px;
+
+    margin-bottom:8px;
+
+}
+
+.stat-card p{
+
+    color:#64748b;
+
+}
+
+/*==============================
+    RIGHT
+==============================*/
+
+.hero-right{
+
+    position:relative;
+
+}
+
+.hero-image img{
+
+    width:100%;
+
+    border-radius:28px;
+
+    box-shadow:
+
+    0 30px 60px rgba(37,99,235,.18);
+
+}
+
+/*==============================
+    FLOATING CARDS
+==============================*/
+
+.floating-card{
+
+    position:absolute;
+
+    background:rgba(255,255,255,.88);
+
+    backdrop-filter:blur(20px);
+
+    padding:18px 24px;
+
+    border-radius:18px;
+
+    box-shadow:
+
+    0 15px 35px rgba(0,0,0,.08);
+
+    animation:floatCard 4s ease-in-out infinite;
+
+}
+
+.card-1{
+
+    top:30px;
+
+    left:-40px;
+
+}
+
+.card-2{
+
+    right:-35px;
+
+    top:220px;
+
+}
+
+.card-3{
+
+    bottom:30px;
+
+    left:20px;
+
+}
+
+.floating-card h3{
+
+    color:#2563eb;
+
+    font-size:24px;
+
+    margin-bottom:6px;
+
+}
+
+.floating-card p{
+
+    color:#64748b;
+
+}
+
+@keyframes floatCard{
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+}/*==========================================================
+  HERO IMAGE EFFECTS
+==========================================================*/
+
+.hero-image{
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.hero-image img{
+
+    width:100%;
+
+    max-width:580px;
+
+    margin:auto;
+
+    display:block;
+
+    border-radius:32px;
+
+    box-shadow:
+
+    0 30px 80px rgba(37,99,235,.18);
+
+    transition:var(--transition-slow);
+
+}
+
+.hero-image img:hover{
+
+    transform:
+
+    translateY(-10px)
+
+    scale(1.02);
+
+}
+
+/*==========================================================
+  FLOATING GLASS CARDS
+==========================================================*/
+
+.floating-card{
+
+    position:absolute;
+
+    background:var(--glass-bg);
+
+    backdrop-filter:
+
+    blur(var(--glass-blur));
+
+    -webkit-backdrop-filter:
+
+    blur(var(--glass-blur));
+
+    border:1px solid
+
+    var(--glass-border);
+
+    border-radius:20px;
+
+    padding:20px 24px;
+
+    min-width:180px;
+
+    box-shadow:
+
+    var(--shadow-lg);
+
+    animation:
+
+    floatingCard 5s ease-in-out infinite;
+
+}
+
+.floating-card h3{
+
+    font-size:28px;
+
+    color:var(--primary);
+
+    font-family:var(--font-heading);
+
+    margin-bottom:6px;
+
+}
+
+.floating-card p{
+
+    color:var(--text-light);
+
+    font-size:15px;
+
+}
+
+.card-1{
+
+    top:30px;
+
+    left:-40px;
+
+}
+
+.card-2{
+
+    right:-35px;
+
+    top:220px;
+
+    animation-delay:1.5s;
+
+}
+
+.card-3{
+
+    left:20px;
+
+    bottom:25px;
+
+    animation-delay:3s;
+
+}
+
+@keyframes floatingCard{
+
+    0%{
+
+        transform:
+
+        translateY(0);
+
+    }
+
+    50%{
+
+        transform:
+
+        translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:
+
+        translateY(0);
+
+    }
+
+}
+
+/*==========================================================
+  HERO GLOW
+==========================================================*/
+
+.hero-v2::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:650px;
+
+    height:650px;
+
+    border-radius:50%;
+
+    background:
+
+    radial-gradient(
+
+    rgba(37,99,235,.15),
+
+    transparent 70%
+
+    );
+
+    top:-200px;
+
+    right:-200px;
+
+    z-index:0;
+
+}
+
+.hero-v2::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:500px;
+
+    height:500px;
+
+    border-radius:50%;
+
+    background:
+
+    radial-gradient(
+
+    rgba(6,182,212,.12),
+
+    transparent 70%
+
+    );
+
+    left:-180px;
+
+    bottom:-180px;
+
+    z-index:0;
+
+}
+
+/*==========================================================
+  HERO BUTTON EFFECTS
+==========================================================*/
+
+.primary-btn,
+
+.login-btn{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.primary-btn::before,
+
+.login-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:60%;
+
+    height:100%;
+
+    background:
+
+    linear-gradient(
+
+    120deg,
+
+    transparent,
+
+    rgba(255,255,255,.45),
+
+    transparent
+
+    );
+
+    transition:.8s;
+
+}
+
+.primary-btn:hover::before,
+
+.login-btn:hover::before{
+
+    left:140%;
+
+}/*==========================================================
+  FEATURES SECTION V2
+==========================================================*/
+
+.features-section{
+
+    position:relative;
+
+    padding:120px 0;
+
+    background:linear-gradient(
+    180deg,
+    #ffffff,
+    #f8fbff
+    );
+
+    overflow:hidden;
+
+}
+
+/*==========================================================
+  SECTION HEADER
+==========================================================*/
+
+.section-header{
+
+    text-align:center;
+
+    max-width:760px;
+
+    margin:0 auto 80px;
+
+}
+
+.section-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:10px 22px;
+
+    border-radius:999px;
+
+    background:rgba(37,99,235,.08);
+
+    color:var(--primary);
+
+    font-size:14px;
+
+    font-weight:700;
+
+    letter-spacing:.5px;
+
+}
+
+.section-header h2{
+
+    margin:24px 0 18px;
+
+    font-family:var(--font-heading);
+
+    font-size:54px;
+
+    line-height:1.15;
+
+    color:var(--secondary);
+
+}
+
+.section-header p{
+
+    color:var(--text-light);
+
+    font-size:18px;
+
+    line-height:1.9;
+
+}
+
+/*==========================================================
+  GRID
+==========================================================*/
+
+.features-grid{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+/*==========================================================
+  FEATURE CARD
+==========================================================*/
+
+.feature-card{
+
+    position:relative;
+
+    padding:38px;
+
+    border-radius:28px;
+
+    background:
+
+    rgba(255,255,255,.72);
+
+    backdrop-filter:
+
+    blur(var(--glass-blur));
+
+    -webkit-backdrop-filter:
+
+    blur(var(--glass-blur));
+
+    border:1px solid
+
+    rgba(255,255,255,.55);
+
+    box-shadow:
+
+    var(--shadow-md);
+
+    transition:
+
+    var(--transition-bounce);
+
+    overflow:hidden;
+
+}
+
+.feature-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:
+
+    var(--gradient-primary);
+
+    transform:scaleX(0);
+
+    transform-origin:left;
+
+    transition:.45s;
+
+}
+
+.feature-card:hover{
+
+    transform:
+
+    translateY(-12px);
+
+    box-shadow:
+
+    var(--shadow-xl);
+
+}
+
+.feature-card:hover::before{
+
+    transform:scaleX(1);
+
+}
+
+/*==========================================================
+  ICON
+==========================================================*/
+
+.feature-icon{
+
+    width:78px;
+
+    height:78px;
+
+    border-radius:22px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:
+
+    var(--gradient-primary);
+
+    color:#ffffff;
+
+    font-size:30px;
+
+    margin-bottom:28px;
+
+    box-shadow:
+
+    var(--shadow-primary);
+
+}
+
+.feature-card h3{
+
+    font-family:
+
+    var(--font-heading);
+
+    font-size:28px;
+
+    color:var(--secondary);
+
+    margin-bottom:16px;
+
+}
+
+.feature-card p{
+
+    color:var(--text-light);
+
+    line-height:1.9;
+
+    font-size:16px;
+
+}
+
+/*==========================================================
+  HOVER GLOW
+==========================================================*/
+
+.feature-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:180px;
+
+    height:180px;
+
+    border-radius:50%;
+
+    background:
+
+    rgba(37,99,235,.08);
+
+    right:-80px;
+
+    bottom:-80px;
+
+    transition:.45s;
+
+}
+
+.feature-card:hover::after{
+
+    transform:scale(1.4);
+
+}
+
+/*==========================================================
+  RESPONSIVE PREVIEW
+==========================================================*/
+
+@media(max-width:1100px){
+
+    .features-grid{
+
+        grid-template-columns:
+
+        repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .section-header h2{
+
+        font-size:38px;
+
+    }
+
+    .features-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .feature-card{
+
+        padding:30px;
+
+    }
+
+}/*==========================================================
+  COURSES SECTION V2
+==========================================================*/
+
+.courses-section{
+
+    position:relative;
+
+    padding:120px 0;
+
+    background:
+    linear-gradient(
+    180deg,
+    #f8fbff 0%,
+    #ffffff 100%
+    );
+
+    overflow:hidden;
+
+}
+
+/*==========================================================
+  COURSES GRID
+==========================================================*/
+
+.courses-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:32px;
+
+    margin-top:60px;
+
+}
+
+/*==========================================================
+  COURSE CARD
+==========================================================*/
+
+.course-card{
+
+    position:relative;
+
+    display:flex;
+
+    flex-direction:column;
+
+    padding:38px;
+
+    border-radius:28px;
+
+    background:
+    rgba(255,255,255,.72);
+
+    backdrop-filter:
+    blur(var(--glass-blur));
+
+    -webkit-backdrop-filter:
+    blur(var(--glass-blur));
+
+    border:1px solid
+    rgba(255,255,255,.55);
+
+    box-shadow:
+    var(--shadow-md);
+
+    transition:
+    var(--transition-bounce);
+
+    overflow:hidden;
+
+}
+
+.course-card:hover{
+
+    transform:
+    translateY(-12px);
+
+    box-shadow:
+    var(--shadow-xl);
+
+}
+
+/*==========================================================
+  POPULAR TAG
+==========================================================*/
+
+.course-tag{
+
+    position:absolute;
+
+    top:22px;
+
+    right:22px;
+
+    padding:8px 18px;
+
+    border-radius:999px;
+
+    background:
+    var(--gradient-primary);
+
+    color:#ffffff;
+
+    font-size:12px;
+
+    font-weight:700;
+
+    letter-spacing:.5px;
+
+}
+
+/*==========================================================
+  COURSE ICON
+==========================================================*/
+
+.course-icon{
+
+    width:82px;
+
+    height:82px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:24px;
+
+    margin-bottom:28px;
+
+    background:
+    var(--gradient-primary);
+
+    color:#ffffff;
+
+    font-size:34px;
+
+    box-shadow:
+    var(--shadow-primary);
+
+}
+
+/*==========================================================
+  COURSE TITLE
+==========================================================*/
+
+.course-card h3{
+
+    font-family:
+    var(--font-heading);
+
+    font-size:30px;
+
+    color:var(--secondary);
+
+    margin-bottom:18px;
+
+}
+
+.course-card p{
+
+    color:var(--text-light);
+
+    line-height:1.9;
+
+    margin-bottom:28px;
+
+}
+
+/*==========================================================
+  FEATURES LIST
+==========================================================*/
+
+.course-features{
+
+    list-style:none;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:14px;
+
+    margin-bottom:32px;
+
+}
+
+.course-features li{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    color:var(--text);
+
+}
+
+.course-features i{
+
+    color:var(--success);
+
+}
+
+/*==========================================================
+  FOOTER
+==========================================================*/
+
+.course-footer{
+
+    margin-top:auto;
+
+}
+
+/*==========================================================
+  FEATURED COURSE
+==========================================================*/
+
+.course-card.featured{
+
+    border:2px solid
+    rgba(37,99,235,.18);
+
+}
+
+.course-card.featured::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:
+    var(--gradient-primary);
+
+}
+
+/*==========================================================
+  HOVER GLOW
+==========================================================*/
+
+.course-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:220px;
+
+    height:220px;
+
+    border-radius:50%;
+
+    background:
+    rgba(37,99,235,.08);
+
+    right:-120px;
+
+    bottom:-120px;
+
+    transition:.45s;
+
+}
+
+.course-card:hover::after{
+
+    transform:scale(1.5);
+
+}
+
+/*==========================================================
+  RESPONSIVE
+==========================================================*/
+
+@media(max-width:1100px){
+
+    .courses-grid{
+
+        grid-template-columns:
+        repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .courses-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .course-card{
+
+        padding:30px;
+
+    }
+
+    .course-card h3{
+
+        font-size:26px;
+
+    }
+
+}/*==========================================================
+  FACULTY SECTION V2
+==========================================================*/
+
+.faculty-section{
+
+    padding:120px 0;
+
+    background:#ffffff;
+
+}
+
+.faculty-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:32px;
+
+}
+
+.faculty-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:rgba(255,255,255,.75);
+
+    backdrop-filter:blur(var(--glass-blur));
+
+    border:1px solid rgba(255,255,255,.55);
+
+    border-radius:28px;
+
+    box-shadow:var(--shadow-md);
+
+    transition:var(--transition-bounce);
+
+}
+
+.faculty-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:var(--shadow-xl);
+
+}
+
+.faculty-image{
+
+    overflow:hidden;
+
+}
+
+.faculty-image img{
+
+    width:100%;
+
+    height:360px;
+
+    object-fit:cover;
+
+    transition:.6s;
+
+}
+
+.faculty-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.faculty-content{
+
+    padding:32px;
+
+}
+
+.faculty-content h3{
+
+    font-family:var(--font-heading);
+
+    font-size:28px;
+
+    color:var(--secondary);
+
+    margin-bottom:10px;
+
+}
+
+.faculty-content span{
+
+    color:var(--primary);
+
+    font-weight:700;
+
+    display:block;
+
+    margin-bottom:18px;
+
+}
+
+.faculty-content p{
+
+    color:var(--text-light);
+
+    line-height:1.8;
+
+}
+
+/*==========================================================
+  RESULTS
+==========================================================*/
+
+.results-section{
+
+    padding:120px 0;
+
+    background:linear-gradient(
+    180deg,
+    #f8fbff,
+    #ffffff);
+
+}
+
+.results-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+.result-card{
+
+    text-align:center;
+
+    padding:38px;
+
+    border-radius:28px;
+
+    background:rgba(255,255,255,.72);
+
+    backdrop-filter:blur(var(--glass-blur));
+
+    box-shadow:var(--shadow-md);
+
+    transition:var(--transition-bounce);
+
+}
+
+.result-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.result-card img{
+
+    width:120px;
+
+    height:120px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    margin:auto;
+
+    margin-bottom:24px;
+
+    border:5px solid #ffffff;
+
+    box-shadow:var(--shadow-sm);
+
+}
+
+.result-card h3{
+
+    color:var(--primary);
+
+    font-size:36px;
+
+    margin-bottom:8px;
+
+}
+
+.result-card h4{
+
+    font-size:22px;
+
+    margin-bottom:12px;
+
+    color:var(--secondary);
+
+}
+
+.result-card p{
+
+    color:var(--text-light);
+
+}
+
+/*==========================================================
+  ACHIEVEMENTS
+==========================================================*/
+
+.achievement-section{
+
+    padding:90px 0;
+
+    background:var(--gradient-primary);
+
+}
+
+.achievement-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.achievement-box{
+
+    text-align:center;
+
+    padding:35px;
+
+    background:rgba(255,255,255,.12);
+
+    border-radius:24px;
+
+    backdrop-filter:blur(12px);
+
+}
+
+.achievement-box h2{
+
+    color:#ffffff;
+
+    font-size:46px;
+
+    margin-bottom:12px;
+
+}
+
+.achievement-box p{
+
+    color:#eef4ff;
+
+}
+
+/*==========================================================
+  TESTIMONIALS
+==========================================================*/
+
+.testimonial-section{
+
+    padding:120px 0;
+
+    background:#ffffff;
+
+}
+
+.testimonial-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+.testimonial-card{
+
+    padding:36px;
+
+    border-radius:28px;
+
+    background:#ffffff;
+
+    box-shadow:var(--shadow-md);
+
+    transition:var(--transition-bounce);
+
+    position:relative;
+
+}
+
+.testimonial-card::before{
+
+    content:"“";
+
+    position:absolute;
+
+    top:18px;
+
+    left:28px;
+
+    font-size:70px;
+
+    color:rgba(37,99,235,.12);
+
+    font-family:serif;
+
+}
+
+.testimonial-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:var(--shadow-xl);
+
+}
+
+.testimonial-card p{
+
+    margin-top:30px;
+
+    color:var(--text-light);
+
+    line-height:1.9;
+
+}
+
+.testimonial-card h4{
+
+    margin-top:24px;
+
+    color:var(--primary);
+
+}
+
+/*==========================================================
+  RESPONSIVE
+==========================================================*/
+
+@media(max-width:1100px){
+
+    .faculty-grid,
+
+    .results-grid,
+
+    .testimonial-grid,
+
+    .achievement-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .faculty-grid,
+
+    .results-grid,
+
+    .testimonial-grid,
+
+    .achievement-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}.page-loader{
+    transition:opacity .6s ease,
+               visibility .6s ease;
+}
+
+.page-loader.hide{
+    opacity:0;
+    visibility:hidden;
+    pointer-events:none;
+}/*==========================================================
+  DARK MODE
+==========================================================*/
+
+body.dark-mode{
+    background:#0f172a;
+    color:#f8fafc;
+}
+
+body.dark-mode .header{
+    background:#0f172a;
+}
+
+body.dark-mode .navbar{
+    background:rgba(15,23,42,.90);
+    border:1px solid rgba(255,255,255,.08);
+}
+
+body.dark-mode .nav-menu a,
+body.dark-mode .logo h2,
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3{
+    color:#ffffff;
+}
+
+body.dark-mode p,
+body.dark-mode .logo p{
+    color:#cbd5e1;
+}
+
+body.dark-mode .hero-v2,
+body.dark-mode .features-section,
+body.dark-mode .courses-section,
+body.dark-mode .faculty-section,
+body.dark-mode .testimonial-section,
+body.dark-mode .results-section{
+    background:#111827;
+}
+
+body.dark-mode .feature-card,
+body.dark-mode .course-card,
+body.dark-mode .faculty-card,
+body.dark-mode .testimonial-card,
+body.dark-mode .result-card,
+body.dark-mode .stat-card{
+    background:#1e293b;
+    color:#ffffff;
+}
+
+body.dark-mode .icon-btn{
+    background:#334155;
+    color:#ffffff;
+}/* FAQ / Accordion Dark Mode */
+
+body.dark-mode .accordion-item{
+    background:#1e293b;
+    border:1px solid #334155;
+}
+
+body.dark-mode .accordion-header{
+    color:#ffffff;
+}
+
+body.dark-mode .accordion-content{
+    color:#cbd5e1;
+}
+
+body.dark-mode .accordion-content p{
+    color:#cbd5e1;
+}/*========== DARK MODE CONTACT FIX ==========*/
+
+body.dark-mode .contact-card,
+body.dark-mode .contact-form,
+body.dark-mode .card{
+    background:#1e293b !important;
+    color:#ffffff !important;
+}
+
+body.dark-mode .contact-card h3,
+body.dark-mode .contact-card p,
+body.dark-mode .contact-card span,
+body.dark-mode .contact-card a{
+    color:#ffffff !important;
+}
+
+body.dark-mode input,
+body.dark-mode textarea{
+    background:#0f172a !important;
+    color:#ffffff !important;
+    border:1px solid #334155 !important;
+}
+
+body.dark-mode input::placeholder,
+body.dark-mode textarea::placeholder{
+    color:#94a3b8 !important;
+}/*==========================================================
+  QUANTUM SCIENCE ACADEMY V2
+  FINAL UI POLISH
+  PART 1
+==========================================================*/
+
+/*==============================
+    PREMIUM ROOT COLORS
+==============================*/
+
+:root{
+
+    --primary:#2563eb;
+    --primary-dark:#1d4ed8;
+    --secondary:#4f46e5;
+    --accent:#60a5fa;
+
+    --bg-dark:#0f172a;
+    --bg-card:#162033;
+    --bg-glass:rgba(255,255,255,.08);
+
+    --text-white:#ffffff;
+    --text-light:#cbd5e1;
+
+    --glow-blue:0 0 40px rgba(37,99,235,.35);
+    --glass-border:rgba(255,255,255,.12);
+
+}
+
+/*==============================
+    BODY
+==============================*/
+
+body{
+
+    background:#f5f8ff;
+
+    transition:
+
+    background .45s,
+
+    color .45s;
+
+}
+
+/*==============================
+    DARK MODE
+==============================*/
+
+body.dark-mode{
+
+    background:var(--bg-dark);
+
+    color:var(--text-white);
+
+}
+
+/*==============================
+    PREMIUM NAVBAR
+==============================*/
+
+.header{
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    background:
+
+    rgba(255,255,255,.72);
+
+    border-bottom:
+
+    1px solid rgba(255,255,255,.18);
+
+    transition:.4s;
+
+}
+
+body.dark-mode .header{
+
+    background:
+
+    rgba(15,23,42,.82);
+
+    border-bottom:
+
+    1px solid rgba(255,255,255,.08);
+
+}
+
+/*==============================
+    NAVBAR ON SCROLL
+==============================*/
+
+.header.scrolled{
+
+    box-shadow:
+
+    0 10px 40px rgba(0,0,0,.10);
+
+}
+
+body.dark-mode .header.scrolled{
+
+    box-shadow:
+
+    0 15px 45px rgba(0,0,0,.45);
+
+}
+
+/*==============================
+    LOGO
+==============================*/
+
+.logo img{
+
+    transition:.35s;
+
+}
+
+.logo:hover img{
+
+    transform:
+
+    rotate(-6deg)
+
+    scale(1.08);
+
+}
+
+/*==============================
+    NAV LINKS
+==============================*/
+
+.nav-menu a{
+
+    position:relative;
+
+    transition:.35s;
+
+}
+
+.nav-menu a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:3px;
+
+    border-radius:30px;
+
+    background:
+
+    linear-gradient(
+
+    90deg,
+
+    var(--primary),
+
+    var(--secondary));
+
+    transition:.35s;
+
+    transform:translateX(-50%);
+
+}
+
+.nav-menu a:hover::after,
+
+.nav-menu a.active::after{
+
+    width:100%;
+
+}
+
+.nav-menu a:hover{
+
+    color:var(--primary);
+
+}
+
+body.dark-mode .nav-menu a{
+
+    color:#f8fafc;
+
+}
+
+body.dark-mode .nav-menu a:hover{
+
+    color:#60a5fa;
+
+}/*==========================================================
+  QUANTUM SCIENCE ACADEMY V2
+  FINAL UI POLISH
+  PART 2
+==========================================================*/
+
+/*==============================
+    HERO SECTION
+==============================*/
+
+.hero-v2{
+
+    position:relative;
+
+    overflow:hidden;
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    background:
+    linear-gradient(
+    135deg,
+    #eef5ff 0%,
+    #ffffff 55%,
+    #edf4ff 100%);
+
+}
+
+body.dark-mode .hero-v2{
+
+    background:
+    linear-gradient(
+    135deg,
+    #0f172a 0%,
+    #111827 45%,
+    #1e3a8a 100%);
+
+}
+
+/*==============================
+    AURORA GLOW
+==============================*/
+
+.hero-v2::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:650px;
+
+    height:650px;
+
+    top:-220px;
+
+    right:-180px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(
+    circle,
+    rgba(37,99,235,.28),
+    transparent 72%);
+
+    filter:blur(40px);
+
+    animation:auroraMove 12s ease-in-out infinite;
+
+}
+
+.hero-v2::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:520px;
+
+    height:520px;
+
+    left:-160px;
+
+    bottom:-180px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(
+    circle,
+    rgba(79,70,229,.22),
+    transparent 75%);
+
+    filter:blur(45px);
+
+    animation:auroraMove2 14s ease-in-out infinite;
+
+}
+
+@keyframes auroraMove{
+
+    0%,100%{
+
+        transform:
+        translate(0,0)
+        scale(1);
+
+    }
+
+    50%{
+
+        transform:
+        translate(-40px,30px)
+        scale(1.15);
+
+    }
+
+}
+
+@keyframes auroraMove2{
+
+    0%,100%{
+
+        transform:
+        translate(0,0)
+        scale(1);
+
+    }
+
+    50%{
+
+        transform:
+        translate(45px,-30px)
+        scale(1.18);
+
+    }
+
+}
+
+/*==============================
+    HERO TITLE
+==============================*/
+
+.hero-left h1{
+
+    font-size:clamp(3rem,6vw,5.4rem);
+
+    line-height:1.08;
+
+    font-weight:800;
+
+    letter-spacing:-2px;
+
+}
+
+.hero-left h1 span{
+
+    background:
+    linear-gradient(
+    90deg,
+    #2563eb,
+    #4f46e5,
+    #60a5fa);
+
+    -webkit-background-clip:text;
+    background-clip:text;
+
+    color:transparent;
+
+}
+
+/*==============================
+    HERO TEXT
+==============================*/
+
+.hero-left p{
+
+    max-width:640px;
+
+    font-size:1.15rem;
+
+    line-height:1.9;
+
+    color:#64748b;
+
+}
+
+body.dark-mode .hero-left p{
+
+    color:#cbd5e1;
+
+}
+
+/*==============================
+    HERO IMAGE
+==============================*/
+
+.hero-image{
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.hero-image img{
+
+    width:100%;
+
+    border-radius:32px;
+
+    transition:.5s;
+
+    filter:
+    drop-shadow(0 25px 50px rgba(37,99,235,.25));
+
+}
+
+.hero-image:hover img{
+
+    transform:
+    translateY(-10px)
+    scale(1.02);
+
+}
+
+/*==============================
+    HERO IMAGE RING
+==============================*/
+
+.hero-image::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:-20px;
+
+    border-radius:40px;
+
+    border:2px solid rgba(37,99,235,.18);
+
+    animation:rotateRing 14s linear infinite;
+
+}
+
+@keyframes rotateRing{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}/*==========================================================
+  QUANTUM SCIENCE ACADEMY V2
+  FINAL UI POLISH
+  PART 3
+==========================================================*/
+
+/*==============================
+    PREMIUM BUTTONS
+==============================*/
+
+.primary-btn{
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:linear-gradient(
+    135deg,
+    #2563eb,
+    #4f46e5);
+
+    border:none;
+
+    border-radius:60px;
+
+    color:#fff;
+
+    font-weight:700;
+
+    box-shadow:
+    0 15px 35px rgba(37,99,235,.28);
+
+    transition:.35s;
+
+}
+
+.primary-btn:hover{
+
+    transform:
+    translateY(-5px);
+
+    box-shadow:
+    0 22px 45px rgba(37,99,235,.40);
+
+}
+
+.primary-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:60%;
+
+    height:100%;
+
+    transform:skewX(-25deg);
+
+    background:
+
+    rgba(255,255,255,.30);
+
+    transition:.7s;
+
+}
+
+.primary-btn:hover::before{
+
+    left:150%;
+
+}
+
+/*==============================
+    OUTLINE BUTTON
+==============================*/
+
+.login-btn{
+
+    border-radius:60px;
+
+    transition:.35s;
+
+}
+
+.login-btn:hover{
+
+    transform:
+    translateY(-5px);
+
+    box-shadow:
+    0 15px 35px rgba(79,70,229,.20);
+
+}
+
+/*==============================
+    HERO BADGE
+==============================*/
+
+.hero-badge{
+
+    backdrop-filter:blur(18px);
+
+    background:
+
+    rgba(255,255,255,.70);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.08);
+
+}
+
+body.dark-mode .hero-badge{
+
+    background:
+
+    rgba(30,41,59,.60);
+
+    border:1px solid rgba(255,255,255,.10);
+
+}
+
+/*==============================
+    STATS CARDS
+==============================*/
+
+.stat-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:24px;
+
+    background:
+
+    rgba(255,255,255,.82);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    transition:.4s;
+
+}
+
+body.dark-mode .stat-card{
+
+    background:
+
+    rgba(30,41,59,.80);
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.stat-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    linear-gradient(
+    135deg,
+    rgba(37,99,235,.10),
+    transparent);
+
+    opacity:0;
+
+    transition:.35s;
+
+}
+
+.stat-card:hover{
+
+    transform:
+
+    translateY(-12px);
+
+    box-shadow:
+
+    0 25px 45px rgba(37,99,235,.18);
+
+}
+
+.stat-card:hover::before{
+
+    opacity:1;
+
+}
+
+.stat-card h2{
+
+    color:#2563eb;
+
+    font-size:2.3rem;
+
+}
+
+body.dark-mode .stat-card h2{
+
+    color:#60a5fa;
+
+}
+
+/*==============================
+    FLOATING CARDS
+==============================*/
+
+.floating-card{
+
+    background:
+
+    rgba(255,255,255,.82);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    border-radius:24px;
+
+    box-shadow:
+
+    0 15px 35px rgba(0,0,0,.10);
+
+    transition:.4s;
+
+}
+
+body.dark-mode .floating-card{
+
+    background:
+
+    rgba(30,41,59,.82);
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.floating-card:hover{
+
+    transform:
+
+    translateY(-10px)
+    scale(1.04);
+
+    box-shadow:
+
+    0 25px 50px rgba(37,99,235,.25);
+
+}
+
+.floating-card h3{
+
+    color:#2563eb;
+
+}
+
+body.dark-mode .floating-card h3{
+
+    color:#60a5fa;
+
+}
+
+/*==============================
+    ICON BUTTONS
+==============================*/
+
+.icon-btn{
+
+    transition:.35s;
+
+}
+
+.icon-btn:hover{
+
+    transform:translateY(-4px);
+
+    background:#2563eb;
+
+    color:#fff;
+
+    box-shadow:
+
+    0 10px 25px rgba(37,99,235,.30);
+
+}/*==========================================================
+  QUANTUM SCIENCE ACADEMY V2
+  FINAL UI POLISH
+  PART 4
+==========================================================*/
+
+/*==============================
+    FEATURE CARDS
+==============================*/
+
+.feature-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:28px;
+
+    background:rgba(255,255,255,.82);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    transition:.45s;
+
+}
+
+body.dark-mode .feature-card{
+
+    background:rgba(30,41,59,.82);
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.feature-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    linear-gradient(
+    135deg,
+    rgba(37,99,235,.10),
+    transparent);
+
+    opacity:0;
+
+    transition:.4s;
+
+}
+
+.feature-card:hover{
+
+    transform:
+
+    translateY(-14px);
+
+    box-shadow:
+
+    0 25px 55px rgba(37,99,235,.20);
+
+}
+
+.feature-card:hover::before{
+
+    opacity:1;
+
+}
+
+/*==============================
+    FEATURE ICON
+==============================*/
+
+.feature-icon{
+
+    transition:.4s;
+
+}
+
+.feature-card:hover .feature-icon{
+
+    transform:
+
+    rotate(-10deg)
+
+    scale(1.15);
+
+}
+
+/*==============================
+    COURSE CARD
+==============================*/
+
+.course-card{
+
+    transition:.45s;
+
+    overflow:hidden;
+
+}
+
+.course-card:hover{
+
+    transform:
+
+    translateY(-14px);
+
+    box-shadow:
+
+    0 25px 60px rgba(37,99,235,.22);
+
+}
+
+.course-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:-120%;
+
+    top:0;
+
+    width:60%;
+
+    height:100%;
+
+    transform:skewX(-25deg);
+
+    background:
+
+    rgba(255,255,255,.22);
+
+    transition:.8s;
+
+}
+
+.course-card:hover::after{
+
+    left:160%;
+
+}
+
+/*==============================
+    FACULTY CARD
+==============================*/
+
+.faculty-card{
+
+    transition:.45s;
+
+}
+
+.faculty-card:hover{
+
+    transform:
+
+    translateY(-15px);
+
+}
+
+.faculty-image{
+
+    overflow:hidden;
+
+}
+
+.faculty-image img{
+
+    transition:.55s;
+
+}
+
+.faculty-card:hover img{
+
+    transform:
+
+    scale(1.08);
+
+}
+
+/*==============================
+    TESTIMONIAL CARD
+==============================*/
+
+.testimonial-card{
+
+    transition:.45s;
+
+}
+
+.testimonial-card:hover{
+
+    transform:
+
+    translateY(-12px);
+
+    box-shadow:
+
+    0 22px 50px rgba(37,99,235,.18);
+
+}
+
+/*==============================
+    RESULT CARD
+==============================*/
+
+.result-card{
+
+    transition:.45s;
+
+}
+
+.result-card:hover{
+
+    transform:
+
+    translateY(-12px);
+
+    box-shadow:
+
+    0 22px 55px rgba(37,99,235,.18);
+
+}
+
+.result-card img{
+
+    transition:.45s;
+
+}
+
+.result-card:hover img{
+
+    transform:
+
+    scale(1.08);
+
+}
+
+/*==============================
+    ACHIEVEMENT BOX
+==============================*/
+
+.achievement-box{
+
+    transition:.4s;
+
+}
+
+.achievement-box:hover{
+
+    transform:
+
+    translateY(-10px);
+
+    background:
+
+    rgba(255,255,255,.18);
+
+}
+
+/*==============================
+    SECTION TITLES
+==============================*/
+
+.section-header h2{
+
+    transition:.35s;
+
+}
+
+.section-header:hover h2{
+
+    color:#2563eb;
+
+}
+
+body.dark-mode .section-header:hover h2{
+
+    color:#60a5fa;
+
+}/*==========================================================
+  QUANTUM SCIENCE ACADEMY V2
+  FINAL UI POLISH
+  PART 5
+==========================================================*/
+
+/*==============================
+    PREMIUM FOOTER
+==============================*/
+
+.footer{
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:linear-gradient(
+    135deg,
+    #0f172a,
+    #1e293b);
+
+    color:#ffffff;
+
+}
+
+.footer::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:450px;
+
+    height:450px;
+
+    right:-180px;
+
+    top:-180px;
+
+    border-radius:50%;
+
+    background:
+
+    radial-gradient(
+
+    circle,
+
+    rgba(37,99,235,.22),
+
+    transparent 72%);
+
+    filter:blur(40px);
+
+}
+
+.footer a{
+
+    transition:.3s;
+
+}
+
+.footer a:hover{
+
+    color:#60a5fa;
+
+    padding-left:6px;
+
+}
+
+/*==============================
+    SOCIAL ICONS
+==============================*/
+
+.social-links a{
+
+    width:46px;
+
+    height:46px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.08);
+
+    transition:.35s;
+
+}
+
+.social-links a:hover{
+
+    background:#2563eb;
+
+    transform:
+
+    translateY(-5px)
+
+    rotate(8deg);
+
+}
+
+/*==============================
+    BACK TO TOP
+==============================*/
+
+.back-top{
+
+    position:fixed;
+
+    right:30px;
+
+    bottom:30px;
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    border:none;
+
+    cursor:pointer;
+
+    background:linear-gradient(
+    135deg,
+    #2563eb,
+    #4f46e5);
+
+    color:#fff;
+
+    box-shadow:
+
+    0 15px 35px rgba(37,99,235,.30);
+
+    transition:.35s;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    z-index:999;
+
+}
+
+.back-top.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+.back-top:hover{
+
+    transform:
+
+    translateY(-8px)
+
+    scale(1.08);
+
+}
+
+/*==============================
+    SCROLLBAR
+==============================*/
+
+::-webkit-scrollbar{
+
+    width:11px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#edf2ff;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:linear-gradient(
+
+    #2563eb,
+
+    #4f46e5);
+
+    border-radius:50px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#1d4ed8;
+
+}
+
+/*==============================
+    DARK MODE SCROLLBAR
+==============================*/
+
+body.dark-mode::-webkit-scrollbar-track{
+
+    background:#111827;
+
+}
+
+/*==============================
+    SELECTION
+==============================*/
+
+::selection{
+
+    background:#2563eb;
+
+    color:#ffffff;
+
+}
+
+/*==============================
+    SMOOTH ANIMATION
+==============================*/
+
+*{
+
+    transition:
+
+    background-color .30s,
+
+    color .30s,
+
+    border-color .30s,
+
+    box-shadow .30s,
+
+    transform .30s;
+
+}
+
+/*==============================
+    PREMIUM HOVER GLOW
+==============================*/
+
+.card:hover,
+.feature-card:hover,
+.course-card:hover,
+.faculty-card:hover,
+.testimonial-card:hover,
+.result-card:hover{
+
+    box-shadow:
+
+    0 25px 55px rgba(37,99,235,.22);
+
+}
+
+/*==============================
+    GLASS EFFECT
+==============================*/
+
+.glass{
+
+    background:
+
+    rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.18);
+
+}
+
+body.dark-mode .glass{
+
+    background:
+
+    rgba(30,41,59,.65);
+
+}
+
+/*==============================
+    FINAL FINISH
+==============================*/
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+/* Search result focus */
+.qsa-search-match {
+    outline: 3px solid var(--primary-color, #2563eb);
+    outline-offset: 5px;
+    border-radius: 4px;
+    transition: outline-color .25s ease;
+}
+
+
+/* ==========================================================
+   QSA APPEARANCE BAR + COMPLETE THEME POLISH (2026 UPGRADE)
+   ========================================================== */
+.qsa-appearance-bar {
+    position: relative;
+    z-index: 1200;
+    width: 100%;
+    padding: 8px clamp(14px, 3vw, 40px);
+    color: #334155;
+    background: linear-gradient(110deg, #eff6ff 0%, #f8fafc 55%, #ecfeff 100%);
+    border-bottom: 1px solid #dbeafe;
+    transition: background .25s ease, color .25s ease, border-color .25s ease;
+}
+.qsa-appearance-inner {
+    width: min(1320px, 100%);
+    min-height: 36px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.qsa-appearance-title { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+.qsa-appearance-title i { color: #2563eb; }
+.qsa-appearance-hint { color: #64748b; font-size: 12px; }
+.qsa-theme-choice {
+    margin-left: auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 34px;
+    padding: 7px 14px;
+    color: #1e40af;
+    background: #fff;
+    border: 1px solid #bfdbfe;
+    border-radius: 999px;
+    font: 700 12px/1.2 inherit;
+    cursor: pointer;
+    box-shadow: 0 3px 12px rgba(37,99,235,.08);
+    transition: transform .2s ease, background .2s ease, color .2s ease, box-shadow .2s ease;
+}
+.qsa-theme-choice:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(37,99,235,.16); }
+.qsa-theme-choice:focus-visible, .theme-toggle:focus-visible { outline: 3px solid #60a5fa; outline-offset: 3px; }
+html[data-theme="dark"] body, body.dark-mode { background: #08111f; color: #e5edf8; }
+html[data-theme="dark"] body { color-scheme: dark; }
+body.dark-mode .qsa-appearance-bar {
+    color: #e2e8f0;
+    background: linear-gradient(110deg, #0b1729 0%, #111c2e 55%, #102631 100%);
+    border-color: #26364d;
+}
+body.dark-mode .qsa-appearance-title i { color: #7dd3fc; }
+body.dark-mode .qsa-appearance-hint { color: #a7b6ca; }
+body.dark-mode .qsa-theme-choice { color: #e0f2fe; background: #1e293b; border-color: #475569; box-shadow: none; }
+body.dark-mode .header, body.dark-mode .navbar, body.dark-mode .footer,
+body.dark-mode .site-footer, body.dark-mode .dashboard-sidebar,
+body.dark-mode .dashboard-topbar { background-color: #101b2d; color: #e5edf8; border-color: #29384e; }
+body.dark-mode main, body.dark-mode section:not(.hero-v2), body.dark-mode .page-section,
+body.dark-mode .dashboard-main { color: #e5edf8; }
+body.dark-mode .feature-card, body.dark-mode .course-card, body.dark-mode .faculty-card,
+body.dark-mode .testimonial-card, body.dark-mode .result-card, body.dark-mode .stat-card,
+body.dark-mode .contact-card, body.dark-mode .contact-form, body.dark-mode .card,
+body.dark-mode .dashboard-box, body.dark-mode .dashboard-card, body.dark-mode .accordion-item {
+    color: #e5edf8; background: #111f33; border-color: #2a3a52; box-shadow: 0 10px 28px rgba(0,0,0,.18);
+}
+body.dark-mode h1, body.dark-mode h2, body.dark-mode h3, body.dark-mode h4,
+body.dark-mode .section-title, body.dark-mode .card-title { color: #f8fafc; }
+body.dark-mode p, body.dark-mode li, body.dark-mode label, body.dark-mode small,
+body.dark-mode .section-subtitle, body.dark-mode .text-muted { color: #c3d0e0; }
+body.dark-mode input, body.dark-mode textarea, body.dark-mode select,
+body.dark-mode .form-control { color: #f8fafc; background: #0b1627; border-color: #34465f; }
+body.dark-mode input::placeholder, body.dark-mode textarea::placeholder { color: #8798ad; }
+body.dark-mode .nav-menu a, body.dark-mode .logo h2, body.dark-mode .logo p { color: #e5edf8; }
+body.dark-mode .accordion-header { color: #e5edf8; background: #17263b; }
+body.dark-mode .accordion-content { color: #c3d0e0; background: #101b2d; }
+body.dark-mode .page-loader { background: #08111f; }
+body.dark-mode .page-loader h2 { color: #93c5fd; }
+body.dark-mode .dashboard-content, body.dark-mode .dashboard-section { background: transparent; }
+body.dark-mode table, body.dark-mode th, body.dark-mode td { color: #dbeafe; border-color: #334155; }
+body.dark-mode hr { border-color: #334155; }
+@media (max-width: 600px) {
+    .qsa-appearance-bar { padding: 7px 12px; }
+    .qsa-appearance-inner { gap: 8px; }
+    .qsa-appearance-hint { display: none; }
+    .qsa-theme-choice { min-height: 32px; padding: 6px 11px; }
+}
+
+/* Additional dark surfaces used by the original inner pages */
+body.dark-mode .section,
+body.dark-mode .about-hero,
+body.dark-mode .mission-section,
+body.dark-mode .values-section,
+body.dark-mode .timeline-section,
+body.dark-mode .teaching-section,
+body.dark-mode .qualification-section,
+body.dark-mode .contact-section,
+body.dark-mode .faq-section,
+body.dark-mode .login-section,
+body.dark-mode .achievement-section,
+body.dark-mode .newsletter-section,
+body.dark-mode .page-hero {
+    background-color: #0b1728;
+    color: #e5edf8;
+}
+body.dark-mode .page-hero-content,
+body.dark-mode .about-content,
+body.dark-mode .faculty-content,
+body.dark-mode .timeline-content,
+body.dark-mode .info-card,
+body.dark-mode .mission-card,
+body.dark-mode .value-card,
+body.dark-mode .achievement-box,
+body.dark-mode .highlight-box,
+body.dark-mode .cta-box,
+body.dark-mode .newsletter-box,
+body.dark-mode .login-wrapper {
+    background-color: #111f33;
+    color: #e5edf8;
+    border-color: #2a3a52;
+}
+body.dark-mode .footer, body.dark-mode footer {
+    background: #07101d;
+    color: #cbd5e1;
+}
+
+/* QUANTUM SCIENCE ACADEMY — 2026 VISUAL REFINEMENT */
+:root{--qsa-ease:cubic-bezier(.2,.7,.2,1)}
+html{scroll-behavior:smooth}body{font-family:"Plus Jakarta Sans",sans-serif;-webkit-font-smoothing:antialiased}a,button{transition:color .18s var(--qsa-ease),background-color .18s var(--qsa-ease),border-color .18s var(--qsa-ease),box-shadow .18s var(--qsa-ease),transform .18s var(--qsa-ease)}
+:focus-visible{outline:3px solid rgba(59,130,246,.55);outline-offset:3px}
+.page-loader{background:#f7f9fd}.announcement-bar{font-size:12px;letter-spacing:.01em}.header{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}.navbar{min-height:76px}.primary-btn,.login-btn{border-radius:10px}.feature-card,.course-card,.faculty-card,.result-card,.testimonial-card{border-radius:17px;box-shadow:0 8px 26px rgba(19,43,79,.055);transition:transform .22s var(--qsa-ease),box-shadow .22s var(--qsa-ease)}.feature-card:hover,.course-card:hover,.faculty-card:hover,.result-card:hover,.testimonial-card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(19,43,79,.09)}.section-header h2{letter-spacing:-.035em}.theme-toggle{border-radius:10px!important}
+body.dark-mode,html[data-theme="dark"] body{background:#0c1422;color:#e7eef9}html[data-theme="dark"] .feature-card,html[data-theme="dark"] .course-card,html[data-theme="dark"] .faculty-card,html[data-theme="dark"] .result-card,html[data-theme="dark"] .testimonial-card{background:#142136;border-color:#293951}html[data-theme="dark"] .qsa-appearance-bar{display:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}

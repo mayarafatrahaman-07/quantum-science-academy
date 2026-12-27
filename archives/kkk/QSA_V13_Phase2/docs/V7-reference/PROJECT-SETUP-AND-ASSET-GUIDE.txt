@@ -1,0 +1,12 @@
+QUANTUM SCIENCE ACADEMY — PROJECT GUIDE (V6)
+
+1. For local application testing, use the Node server: change to server/, run npm ci, copy .env.example to .env, then run npm start. Open http://localhost:3000/. Do not use file:// for PWA or API verification.
+2. No private .env file is included. Configure OPENAI_API_KEY only in the local/server environment if the owner wants real Quantum AI answers. The API key must never be copied into browser JavaScript.
+3. CALLBACK_WEBHOOK_URL and CALLBACK_WEBHOOK_TOKEN are optional. Configure only a trusted academy-controlled HTTPS provider. A valid form submission is not reported as successful if that integration is unavailable.
+4. Existing Firebase modules and public web configuration are retained. Review authorized domains, Authentication providers, Firestore/Storage rules, API key restrictions and billing settings in Firebase Console before production use. Never publish service-account private keys in frontend files.
+5. The included SVG portraits and demo video clips are placeholders, not real faculty/student identities or course recordings. Replace only with approved materials and keep existing paths if replacing files.
+6. No authenticated Firebase account was used in the V6 audit. The included Firestore rules protect student profiles; separate rules/backend support is required before other portal collections can be used.
+7. The WB Class XI question assembler uses original sample practice content. It does not include or claim official/previous-year board papers.
+8. Study Studio and practice history are stored in the current browser profile only. They do not sync to Firebase or another device.
+9. PWA installation requires HTTPS (localhost is suitable for development). Android packaging prerequisites and TWA steps are in ANDROID-APK-WORKFLOW.md.
+10. Before production release, configure HTTPS hosting, exact ALLOWED_ORIGIN(S), API usage controls, production Firebase rules, real schedules/content, contact provider and current fee confirmation.
