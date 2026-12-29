@@ -1,12 +1,76 @@
-<!doctype html>
-<html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script src="assets/js/theme-init.js"></script><meta name="theme-color" content="#f4f7fb"><meta name="description" content="Navigate Quantum Science Academy pathways, subject practice topics and official study resources."><title>Course Navigator | Quantum Science Academy</title><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="assets/images/logo/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"><link rel="stylesheet" href="assets/css/variables.css"><link rel="stylesheet" href="assets/css/qsa-global-release.css"><link rel="stylesheet" href="assets/css/qsa-feature-pages.css"><link rel="stylesheet" href="assets/css/course-catalog.css"></head>
-<body><a class="qsa-skip-link" href="#main-content">Skip to main content</a><main class="qsa-page" id="main-content">
-<header class="qsa-page-head"><a class="qsa-brand" href="index.html"><img src="assets/images/logo/logo.svg" alt="">Quantum Science Academy</a><nav class="qsa-nav" aria-label="Course navigation"><a href="courses.html">Pathways</a><a href="practice-test.html">Practice</a><a href="learning-hub.html">Learning hub</a><a href="study-studio.html">Study Studio</a></nav></header>
-<section class="qsa-hero"><span class="qsa-eyebrow">Course and subject navigator</span><h1>Choose a path, then take the next study step.</h1><p>Browse the programme and subject areas represented in this project. Available learning steps open the existing practice bank or official external resources.</p></section>
-<div class="qsa-note"><strong>Content availability:</strong> this source project does not include a verified lesson catalogue, board-mapped chapters, teacher recordings, or a schedule. Listed topic groups come from the 24-item project practice bank; class and exam syllabus alignment has not been verified. Completion records are stored only in this browser.</div>
-<section class="qsa-card catalog-controls" aria-labelledby="catalog-title"><h2 id="catalog-title">Select your pathway</h2><div class="qsa-row"><div class="qsa-field"><label for="catalogProgramme">Programme</label><select id="catalogProgramme"><option value="wb">WB Board Class XI–XII Science</option><option value="science">Class XI–XII Science (subject combination to confirm)</option><option value="jee-main">JEE Main</option><option value="jee-advanced">JEE Advanced</option><option value="neet">NEET</option><option value="foundation">Foundation Classes IX–X</option></select></div><div class="qsa-field"><label for="catalogSubject">Subject</label><select id="catalogSubject"></select></div></div><p id="catalogStatus" class="qsa-status" role="status" aria-live="polite">Choose a subject to inspect available practice topics.</p><div id="resumePanel" class="resume-panel" hidden></div><div id="catalogProgress" class="catalog-progress" aria-live="polite"></div></section>
-<section class="catalog-section" aria-labelledby="topic-title"><div class="catalog-section-head"><div><span class="qsa-eyebrow">Subject → topic → learning resource</span><h2 id="topic-title">Available topic practice</h2></div></div><div id="topicList" class="topic-grid"></div></section>
-<section class="qsa-grid two catalog-extra"><article class="qsa-card"><span class="qsa-pill">Not published</span><h2>Lessons and recordings</h2><p>No authorized teacher lesson or recorded-class catalogue was included. No play, join, or resume-video control is shown until actual material is configured.</p><a class="qsa-button" href="learning-hub.html#recorded-classes">Check service availability</a></article><article class="qsa-card"><span class="qsa-pill">Official external links</span><h2>Use current source material</h2><p>Open official resources for board notices, examination bulletins and textbook access. Check the source for current-year updates and usage terms.</p><ul><li><a href="https://wbchse.wb.gov.in/download-centre/" target="_blank" rel="noopener noreferrer">WBCHSE Download Centre</a></li><li><a href="https://neet.nta.nic.in/archive/" target="_blank" rel="noopener noreferrer">NEET NTA archive</a></li><li><a href="https://jeemain.nta.nic.in/information-bulletin/" target="_blank" rel="noopener noreferrer">JEE Main NTA bulletins</a></li><li><a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">NCERT textbooks</a></li></ul></article></section>
-<footer class="qsa-footer"><a href="courses.html">Course pathways</a> · <a href="wb-class-xi.html">WB Class XI paper assembler</a> · <a href="learning-hub.html">Learning hub</a></footer>
-</main><script src="assets/js/practice-bank.js" defer></script><script src="assets/js/course-catalog.js" defer></script><script src="assets/js/qsa-enhancements.js" defer></script><script>if("serviceWorker" in navigator&&location.protocol!=="file:")window.addEventListener("load",function(){navigator.serviceWorker.register("/service-worker.js").catch(function(){})});</script><script src="assets/js/qsa-experience.js" defer></script></body></html>
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-page="catalog">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="assets/js/theme-init.js"></script>
+<title>Course Navigator | Quantum Science Academy</title>
+<meta name="description" content="Navigate Quantum Science Academy pathways, subject practice topics and official study resources.">
+<meta name="theme-color" content="#0a1420">
+<link rel="icon" type="image/svg+xml" href="assets/images/logo/qsa-favicon.svg">
+<link rel="apple-touch-icon" href="assets/images/logo/qsa-icon-180.png"><meta name="apple-mobile-web-app-title" content="QSA">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/anek-latin-wide-600.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/anek-latin-400-700.woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/qsa.css">
+<link rel="stylesheet" href="assets/css/qsa-icons.css">
+<link rel="stylesheet" href="assets/css/qsa-pages.css">
+<link rel="stylesheet" href="assets/css/qsa-app.css">
+</head>
+<body class="in-app pic-top">
+<!-- shell:app-header -->
+<a class="qsa-skip-link" href="#main-content">Skip to main content</a>
+<header class="header app-bar">
+  <div class="navbar">
+    <a href="app.html" class="logo" aria-label="QSA study app, home"><svg class="mark" viewBox="-8 -8 270 116" width="75" height="32" aria-hidden="true" focusable="false"><g><path d="M86 50A42 42 0 1 0 62 88"/><path d="M48 60C70 60 74 92 100 92L141 92C156 92 168 84 168 72C168 58 156 54 141 50C128 46 116 42 116 28C116 16 126 8 141 8C152 8 160 12 165 21"/></g><path class="a" d="M184 92L214 13Q218 4 222 13L252 92"/><circle cx="218" cy="67" r="10.5"/></svg></a>
+    <div class="nav-actions">
+      <a class="nav-site" href="index.html">Academy website</a>
+      <button class="icon-btn" type="button" data-search aria-label="Search pages and labs" title="Search (Ctrl+K)"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></button>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="true"><i class="fa-solid fa-sun" aria-hidden="true"></i></button>
+    </div>
+  </div>
+  <nav class="tabs" aria-label="Study app">
+    <a href="app.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a>
+    <a href="learning-hub.html" aria-current="true" data-group="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.600-5-2-8-1.500V19c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V4.500C17 4 14 4.400 12 6zM12 6v14"/></svg>Learn</a>
+    <a href="practice-test.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.500h6V4M8.500 12l2.300 2.300L15.500 9.500"/></svg>Tests</a>
+    <a href="quantum-ai.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11h-8l-4 4v-4H4z"/><path d="M10 9a2 2 0 1 1 2.600 1.900c-.6.2-.6.6-.6 1.100"/></svg>Doubts</a>
+    <a href="performance.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-6.500 8-6.500s7 1.500 8 6.500"/></svg>Me</a>
+  </nav>
+</header>
+<!-- /shell:app-header -->
+<main id="main-content" class="qsa-page">
+<div class="stage short bleed"><div class="stage-pic" aria-hidden="true"></div>
+<div class="stage-in"><section class="qsa-hero title"><nav class="crumbs" aria-label="Breadcrumb"><a href="app.html">Study app</a><a href="learning-hub.html">Learn</a><span aria-current="page">Course and subject navigator</span></nav>
+<h1>Course navigator</h1><p class="line">Choose a path, then take the next study step.</p>
+</section>
+<section class="qsa-card panel catalog-controls" aria-labelledby="catalog-title"><h2 id="catalog-title">Select your pathway</h2><div class="qsa-row"><div class="qsa-field"><label for="catalogProgramme">Programme</label><select id="catalogProgramme"><option value="wb">WB Board Class XI–XII Science</option><option value="science">Class XI–XII Science (subject combination to confirm)</option><option value="jee-main">JEE Main</option><option value="jee-advanced">JEE Advanced</option><option value="neet">NEET</option><option value="foundation">Foundation Classes IX–X</option></select></div><div class="qsa-field"><label for="catalogSubject">Subject</label><select id="catalogSubject"></select></div></div><p id="catalogStatus" class="qsa-status" role="status" aria-live="polite">Choose a subject to see its topics.</p><div id="resumePanel" class="resume-panel" hidden></div><div id="catalogProgress" class="catalog-progress" aria-live="polite"></div></section></div></div>
+<section class="catalog-section" aria-labelledby="topic-title"><div class="section-header"><h2 id="topic-title">Available topic practice</h2><p>Practise one topic at a time. Official sources are listed at the end.</p></div><div id="topicList" class="topic-grid"></div><p class="qsa-muted after-topics">Do you prefer paper? <a href="wb-class-xi.html">Assemble a Class XI practice paper</a>. Plan your next topic in <a href="study-studio.html">Study Studio</a>.</p></section>
+<div class="qsa-note"><strong>About these topics.</strong> They come from the 150 questions of our practice bank. They have not been matched to the board’s chapters or an exam syllabus yet, and no lessons or timetable are published. What you mark as reviewed is saved only in this browser.</div>
+<section class="qsa-grid two catalog-extra"><article class="qsa-card"><h2>Lessons and recordings</h2><span class="qsa-pill">Not published yet</span><p>There are no teacher lessons or recorded classes yet. A play button appears here only when there is a real lesson behind it.</p><div class="qsa-actions"><a class="qsa-button" href="learning-hub.html#recorded-classes">Check service availability</a></div></article><article class="qsa-card"><h2>Use current source material</h2><span class="qsa-pill">Official external links</span><p>Open the official pages for board notices, examination bulletins and textbooks. Check there for this year’s updates and the terms of use.</p><ul class="qsa-list"><li><a href="https://wbchse.wb.gov.in/download-centre/" target="_blank" rel="noopener noreferrer">WBCHSE Download Centre</a></li><li><a href="https://neet.nta.nic.in/archive/" target="_blank" rel="noopener noreferrer">NEET NTA archive</a></li><li><a href="https://jeemain.nta.nic.in/information-bulletin/" target="_blank" rel="noopener noreferrer">JEE Main NTA bulletins</a></li><li><a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">NCERT textbooks</a></li><li><a href="https://ncert.nic.in/exemplar-problems.php" target="_blank" rel="noopener noreferrer">NCERT Exemplar problems</a></li><li><a href="https://jeeadv.ac.in/archive.html" target="_blank" rel="noopener noreferrer">JEE Advanced past question papers</a></li><li><a href="https://sathee.iitk.ac.in/" target="_blank" rel="noopener noreferrer">SATHEE, free exam preparation from IIT Kanpur</a></li></ul></article></section>
+</main>
+<!-- shell:app-footer -->
+<footer class="footer app-end">
+  <div class="container">
+    <p>© <span id="year">2026</span> Quantum Science Academy</p>
+    <ul>
+      <li><a href="index.html">Academy website</a></li>
+      <li><a href="courses.html">Courses and fees</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="https://wa.me/919064026203" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+      <li><a href="login.html">Student Login</a></li>
+      <li><a href="privacy.html">Privacy policy</a></li>
+    </ul>
+    <button class="back-top" type="button"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i> Back to top</button>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<!-- /shell:app-footer -->
+<script src="assets/js/practice-bank.js" defer></script>
+<script src="assets/js/course-catalog.js" defer></script>
+<script src="assets/js/qsa-config.js" defer></script>
+<script src="assets/js/qsa-enhancements.js" defer></script>
+<script src="assets/js/qsa-lite.js" defer></script>
+<script src="assets/js/qsa-command-palette.js" defer></script>
+<script id="qsa-sw-register">if("serviceWorker" in navigator && location.protocol!=="file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("/service-worker.js").catch(()=>{}));}</script>
+</body>
+</html>

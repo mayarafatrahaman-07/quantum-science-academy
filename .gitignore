@@ -2,5 +2,15 @@ node_modules/
 .env
 .env.*
 !.env.example
+
+# Reports from students about Quantum AI are private
+ai-reports/
+
 .DS_Store
 Thumbs.db
+
+# Local test screenshots, renders and prompt files stay out of git and the ZIP
+test-screenshots/
+public-site/
+QSA_PROMPT.md
+my-material/walk-samples/source/masters/

@@ -1,5 +1,5 @@
 import "./firebase/firebase-core.js";
-import { signInWithEmailAndPassword, signOut } from "https://www.gstatic.com/firebasejs/12.1.0/firebase-auth.js";
+import { signInWithEmailAndPassword, signOut } from "https://www.gstatic.com/firebasejs/12.18.0/firebase-auth.js";
 
 const $ = id => document.getElementById(id);
 const auth = window.QSA?.Firebase?.auth;

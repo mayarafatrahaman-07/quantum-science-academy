@@ -2,4 +2,3 @@
 @media(max-width:760px){.practice-workspace{grid-template-columns:minmax(0,1fr)}.practice-topline{grid-column:auto}.palette-card{order:2}.custom-score{grid-column:auto}}
 @media(max-width:480px){.practice-topline{align-items:flex-start;flex-direction:column}.question-controls .qsa-button{flex:1}.practice-workspace{gap:12px}.question-stage .qsa-question{min-height:190px;padding:14px 0}.question-stage .qsa-question legend{font-size:1.05rem}.score-inputs{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.result-card{scroll-behavior:auto}}
-.qsa-hint-row{display:flex;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-top:12px}.qsa-hint-panel{flex:1 1 220px;padding:12px 14px;border:1px solid var(--qsa-border);border-left:3px solid var(--qsa-primary);border-radius:10px;background:var(--qsa-surface-2);color:var(--qsa-text);line-height:1.6}.qsa-hint-panel[hidden]{display:none}

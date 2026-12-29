@@ -1,16 +1,75 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-page="vault">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script src="assets/js/theme-init.js"></script>
-<meta name="theme-color" content="#080b13"><meta name="description" content="Filter a local formula reference by pathway and subject, then use recall mode or a 60-second drill.">
-<title>Formula Vault | Quantum Science Academy</title><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="assets/images/logo/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"><link rel="stylesheet" href="assets/css/variables.css"><link rel="stylesheet" href="assets/css/qsa-global-release.css"><link rel="stylesheet" href="assets/css/qsa-feature-pages.css"><link rel="stylesheet" href="assets/css/qsa-phase2-tools.css"><link rel="stylesheet" href="assets/css/qsa-phase2-recall.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="assets/js/theme-init.js"></script>
+<title>Formula Vault | Quantum Science Academy</title>
+<meta name="description" content="Active-recall formula cards and a 60 second drill.">
+<meta name="theme-color" content="#0a1420">
+<link rel="icon" type="image/svg+xml" href="assets/images/logo/qsa-favicon.svg">
+<link rel="apple-touch-icon" href="assets/images/logo/qsa-icon-180.png"><meta name="apple-mobile-web-app-title" content="QSA">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/anek-latin-wide-600.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/anek-latin-400-700.woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/qsa.css">
+<link rel="stylesheet" href="assets/css/qsa-icons.css">
+<link rel="stylesheet" href="assets/css/qsa-pages.css">
 </head>
-<body class="qsa-phase2-page"><a class="qsa-skip-link" href="#main-content">Skip to main content</a><main id="main-content" class="qsa-page qsa-vault-shell">
-<header class="qsa-page-head"><a class="qsa-brand" href="index.html"><img src="assets/images/logo/logo.svg" alt="">Quantum Science Academy</a><nav class="qsa-nav" aria-label="Formula Vault navigation"><a href="learning-hub.html">Learning hub</a><a href="concept-lab.html">Concept Lab</a><a href="practice-test.html">Practice</a><a href="study-studio.html">Study Studio</a></nav></header>
-<section class="qsa-hero"><span class="qsa-eyebrow">Active recall · local reference</span><h1>Formula Vault</h1><p>Filter concise study references, blur an answer for recall, or start a timed lightning drill. Pathway tags are broad study groupings; exact syllabus inclusion has not been verified.</p></section>
-<section class="qsa-card qsa-vault-tools" aria-label="Formula filters and recall controls"><div class="qsa-row"><label class="qsa-field" for="vaultPathway">Pathway<select id="vaultPathway"><option value="all">All pathways</option><option value="WB Board">WB Board</option><option value="JEE">JEE</option><option value="NEET">NEET</option></select></label><label class="qsa-field" for="vaultSubject">Subject<select id="vaultSubject"><option value="all">All subjects</option><option value="Physics">Physics</option><option value="Chemistry">Chemistry</option><option value="Mathematics">Mathematics</option><option value="Biology">Biology</option></select></label></div><div class="qsa-actions"><button id="recallMode" class="qsa-button" type="button" aria-pressed="false">Blur &amp; Tap to Recall: Off</button><button id="startDrill" class="qsa-button primary" type="button">Start 60-Second Lightning Drill</button><button id="stopDrill" class="qsa-button" type="button" hidden>End drill</button></div><p id="vaultStatus" class="qsa-status" role="status" aria-live="polite">Choose a pathway or subject to filter the reference.</p></section>
-<section id="drillPanel" class="qsa-drill-panel" hidden aria-labelledby="drillTitle"><div class="qsa-drill-top"><div><span class="qsa-lab-index">RAPID RECALL</span><h2 id="drillTitle">60-Second Lightning Drill</h2></div><strong id="drillClock" class="qsa-drill-clock" role="timer" aria-live="off">60</strong></div><p id="drillPrompt" class="qsa-drill-prompt"></p><div id="drillAnswer" class="qsa-drill-answer" hidden></div><div class="qsa-actions"><button id="revealDrill" class="qsa-button primary" type="button">Reveal formula</button><button id="drillGotIt" class="qsa-button" type="button" hidden>I knew it</button><button id="drillReview" class="qsa-button" type="button" hidden>Review again</button></div><p id="drillScore" class="qsa-status" aria-live="polite"></p></section>
-<section class="qsa-formula-grid" id="formulaGrid" aria-label="Formula cards"></section><p id="formulaEmpty" class="qsa-empty" hidden>No formulas match those filters.</p>
-<footer class="qsa-footer"><a href="concept-lab.html">Concept Lab</a> · <a href="learning-hub.html">Learning hub</a> · Verify current exam requirements with the official syllabus.</footer>
-</main><script src="assets/js/formula-vault.js" defer></script><script src="assets/js/qsa-enhancements.js" defer></script><script>if("serviceWorker" in navigator&&location.protocol!=="file:")window.addEventListener("load",function(){navigator.serviceWorker.register("/service-worker.js").catch(function(){})});</script><script src="assets/js/qsa-experience.js" defer></script></body></html>
+<body class="in-app pic-top">
+<!-- shell:app-header -->
+<a class="qsa-skip-link" href="#main-content">Skip to main content</a>
+<header class="header app-bar">
+  <div class="navbar">
+    <a href="app.html" class="logo" aria-label="QSA study app, home"><svg class="mark" viewBox="-8 -8 270 116" width="75" height="32" aria-hidden="true" focusable="false"><g><path d="M86 50A42 42 0 1 0 62 88"/><path d="M48 60C70 60 74 92 100 92L141 92C156 92 168 84 168 72C168 58 156 54 141 50C128 46 116 42 116 28C116 16 126 8 141 8C152 8 160 12 165 21"/></g><path class="a" d="M184 92L214 13Q218 4 222 13L252 92"/><circle cx="218" cy="67" r="10.5"/></svg></a>
+    <div class="nav-actions">
+      <a class="nav-site" href="index.html">Academy website</a>
+      <button class="icon-btn" type="button" data-search aria-label="Search pages and labs" title="Search (Ctrl+K)"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></button>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="true"><i class="fa-solid fa-sun" aria-hidden="true"></i></button>
+    </div>
+  </div>
+  <nav class="tabs" aria-label="Study app">
+    <a href="app.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a>
+    <a href="learning-hub.html" aria-current="true" data-group="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.600-5-2-8-1.500V19c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V4.500C17 4 14 4.400 12 6zM12 6v14"/></svg>Learn</a>
+    <a href="practice-test.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.500h6V4M8.500 12l2.300 2.300L15.500 9.500"/></svg>Tests</a>
+    <a href="quantum-ai.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11h-8l-4 4v-4H4z"/><path d="M10 9a2 2 0 1 1 2.600 1.900c-.6.2-.6.6-.6 1.100"/></svg>Doubts</a>
+    <a href="performance.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-6.500 8-6.500s7 1.500 8 6.500"/></svg>Me</a>
+  </nav>
+</header>
+<!-- /shell:app-header -->
+<main id="main-content" class="qsa-page">
+<section class="qsa-hero stage bleed"><div class="stage-pic" aria-hidden="true"></div>
+<div class="stage-in"><nav class="crumbs" aria-label="Breadcrumb"><a href="app.html">Study app</a><a href="learning-hub.html">Learn</a><span aria-current="page">Formula Vault</span></nav>
+<h1>Formula Vault</h1><p class="line">Recall it, then reveal it.</p>
+<button class="go pane" type="button" id="drill"><span class="go-text"><strong>Start 60-second drill</strong><small>Say the formula first, then check yourself</small></span><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg></span></button>
+<div id="arena" class="panel" hidden><output id="time" class="timer"></output><h2 id="q" aria-live="polite"></h2><p id="a" aria-live="polite"></p><div class="qsa-actions"><button id="show" class="qsa-button primary" type="button">Show formula</button><button id="yes" class="qsa-button" type="button">I knew it</button><button id="no" class="qsa-button" type="button">I missed it</button></div></div>
+<ul class="three"><li><a class="pane" href="concept-lab.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.500 5l7 13h-14z"/><path d="M2.500 14.500l6.500-2.700M15.800 11l5.700.8M16.700 12.700l4.800 2.500"/></svg>Lab</a></li><li><a class="pane" href="study-studio.html#flashcards"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8" width="12" height="12.500" rx="2"/><path d="M8 4.500h10.500A1.500 1.500 0 0 1 20 6v11"/></svg>Cards</a></li><li><a class="pane" href="practice-test.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.500h6V4M8.500 12l2.300 2.300L15.500 9.500"/></svg>Practice</a></li></ul></div></section>
+<section class="qsa-lab vault-tools panel"><div class="qsa-row"><div class="qsa-field"><label for="path">Pathway</label><select id="path"><option value="all">All pathways</option><option value="wb">WB Board Science</option><option value="jee">JEE</option><option value="neet">NEET</option></select></div><div class="qsa-field"><label for="sub">Subject</label><select id="sub"><option value="all">All subjects</option><option value="P">Physics</option><option value="C">Chemistry</option><option value="M">Mathematics</option><option value="B">Biology</option></select></div></div><div class="qsa-actions"><label class="bookmark-filter" for="blur"><input id="blur" type="checkbox"> Blur and tap to recall</label></div><p class="qsa-muted">Tap a card to hide or show its formula.</p></section>
+<section aria-label="Formulas"><div id="list" class="qsa-fgrid"></div></section>
+<p class="qsa-muted">Want to see where a formula comes from? <a href="concept-lab.html">Open the Concept Lab</a>.</p>
+</main>
+<!-- shell:app-footer -->
+<footer class="footer app-end">
+  <div class="container">
+    <p>© <span id="year">2026</span> Quantum Science Academy</p>
+    <ul>
+      <li><a href="index.html">Academy website</a></li>
+      <li><a href="courses.html">Courses and fees</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="https://wa.me/919064026203" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+      <li><a href="login.html">Student Login</a></li>
+      <li><a href="privacy.html">Privacy policy</a></li>
+    </ul>
+    <button class="back-top" type="button"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i> Back to top</button>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<!-- /shell:app-footer -->
+<script src="assets/js/formula-vault.js" defer></script>
+<script src="assets/js/qsa-config.js" defer></script>
+<script src="assets/js/qsa-enhancements.js" defer></script>
+<script src="assets/js/qsa-lite.js" defer></script>
+<script src="assets/js/qsa-command-palette.js" defer></script>
+<script id="qsa-sw-register">if("serviceWorker" in navigator && location.protocol!=="file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("/service-worker.js").catch(()=>{}));}</script>
+</body>
+</html>

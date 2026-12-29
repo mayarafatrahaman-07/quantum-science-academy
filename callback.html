@@ -1,4 +1,112 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script src="assets/js/theme-init.js"></script><meta name="theme-color" content="#f4f7fb"><meta name="description" content="Request a call from Quantum Science Academy about a course or service."><title>Request a Callback | Quantum Science Academy</title><link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"><link rel="stylesheet" href="assets/css/variables.css"><link rel="stylesheet" href="assets/css/qsa-global-release.css"><link rel="stylesheet" href="assets/css/qsa-feature-pages.css"></head>
-<body><a class="qsa-skip-link" href="#main-content">Skip to main content</a><main id="main-content" class="qsa-page"><header class="qsa-page-head"><a class="qsa-brand" href="index.html"><img src="assets/images/logo/logo.svg" alt="">Quantum Science Academy</a><nav class="qsa-nav" aria-label="Callback page navigation"><a href="courses.html">Courses</a><a href="learning-hub.html">Learning hub</a><a href="contact.html">Contact</a></nav></header><section class="qsa-hero"><span class="qsa-eyebrow">Admissions and information</span><h1>Request a callback</h1><p>Share only the information needed for the academy to contact you about a programme or service.</p></section><section class="qsa-card"><form id="callbackForm" novalidate><div class="qsa-row"><div class="qsa-field"><label for="callbackName">Student or parent name</label><input id="callbackName" name="name" autocomplete="name" maxlength="100" required></div><div class="qsa-field"><label for="callbackPhone">Phone number</label><input id="callbackPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" pattern="[+0-9 ()-]{8,20}" required aria-describedby="phoneHelp"><small id="phoneHelp">Include country code if calling from outside India.</small></div></div><div class="qsa-row"><div class="qsa-field"><label for="callbackProgramme">Interested programme</label><select id="callbackProgramme" name="programme" required><option value="">Choose a programme</option><option>WB Board Class XI–XII Science</option><option>JEE Main</option><option>JEE Advanced</option><option>NEET</option><option>Foundation Class IX–X</option><option>Live / recorded classes</option><option>Test series / study resources</option><option>Other enquiry</option></select></div><div class="qsa-field"><label for="callbackTime">Preferred callback time</label><select id="callbackTime" name="preferredTime" required><option value="">Choose a time window</option><option>Morning (9 AM–12 PM IST)</option><option>Afternoon (12–3 PM IST)</option><option>Evening (3–6 PM IST)</option><option>Any time during listed office hours</option></select></div></div><div class="qsa-field"><label for="callbackMessage">Message (optional)</label><textarea id="callbackMessage" name="message" maxlength="1000" placeholder="What would you like to ask? Please do not include passwords or sensitive personal details."></textarea></div><div class="qsa-field"><label><span><input name="consent" type="checkbox" required> I agree to share these details with Quantum Science Academy’s callback team for this request.</span></label></div><p class="qsa-privacy-note">The form sends your details only when you choose Submit. A callback provider must be configured on the academy server; if it is not, you will see an error and your request will not be reported as submitted. Use the published phone or WhatsApp contact if you need help now.</p><div class="qsa-actions"><button id="callbackSubmit" class="qsa-button primary" type="submit">Submit callback request</button><a class="qsa-button" href="tel:+919064026203">Call +91 90640 26203</a><a class="qsa-button" href="https://wa.me/919064026203" target="_blank" rel="noopener noreferrer">Open WhatsApp</a></div><p id="callbackStatus" class="qsa-status" role="status" aria-live="polite"></p></form></section><footer class="qsa-footer"><a href="contact.html">Contact page</a> · <a href="learning-hub.html">Learning hub</a></footer></main><script src="assets/js/callback.js" defer></script><script src="assets/js/qsa-enhancements.js" defer></script><script>if("serviceWorker" in navigator&&location.protocol!=="file:")window.addEventListener("load",function(){navigator.serviceWorker.register("/service-worker.js").catch(function(){})});</script><script src="assets/js/qsa-experience.js" defer></script></body></html>
-
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-page="callback">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="assets/js/theme-init.js"></script>
+<title>Request a Callback | Quantum Science Academy</title>
+<meta name="description" content="Request a call from Quantum Science Academy about a course or service.">
+<meta name="theme-color" content="#0a1420">
+<link rel="icon" type="image/svg+xml" href="assets/images/logo/qsa-favicon.svg">
+<link rel="apple-touch-icon" href="assets/images/logo/qsa-icon-180.png"><meta name="apple-mobile-web-app-title" content="QSA">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/anek-latin-wide-600.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/anek-latin-400-700.woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/qsa.css">
+<link rel="stylesheet" href="assets/css/qsa-icons.css">
+<link rel="stylesheet" href="assets/css/qsa-pages.css">
+</head>
+<body class="pic-top">
+<!-- shell:header -->
+<a class="qsa-skip-link" href="#main-content">Skip to main content</a>
+<header class="header">
+  <div class="navbar">
+    <a href="index.html" class="logo"><svg class="mark" viewBox="-8 -8 270 116" width="75" height="32" aria-hidden="true" focusable="false"><g><path d="M86 50A42 42 0 1 0 62 88"/><path d="M48 60C70 60 74 92 100 92L141 92C156 92 168 84 168 72C168 58 156 54 141 50C128 46 116 42 116 28C116 16 126 8 141 8C152 8 160 12 165 21"/></g><path class="a" d="M184 92L214 13Q218 4 222 13L252 92"/><circle cx="218" cy="67" r="10.5"/></svg><span class="name"><b>Quantum</b> <span>Science Academy</span></span></a>
+    <nav class="nav-menu" id="siteMenu" aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a href="courses.html">Courses and fees</a></li>
+        <li><a href="faculty.html">Faculty</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="nav-login"><a href="login.html">Student Login</a></li>
+        <li class="nav-study"><a href="app.html">Open the study app</a></li>
+        <li class="nav-search"><button type="button" class="nav-find" data-search>Search pages and labs</button></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" type="button" data-search aria-label="Search pages and labs" title="Search (Ctrl+K)"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></button>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="true"><i class="fa-solid fa-sun" aria-hidden="true"></i></button>
+      <a class="nav-app only-browser" href="download-app.html">Get the app</a><a class="nav-app only-app" href="app.html">Study app</a>
+      <button class="mobile-menu" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="siteMenu"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+    </div>
+  </div>
+</header>
+<!-- /shell:header -->
+<main id="main-content" class="qsa-page">
+<div class="stage short form bleed"><div class="stage-pic" aria-hidden="true"></div>
+<div class="stage-in"><section class="qsa-hero title"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-current="page">Admissions and information</span></nav><h1>Request a callback</h1><p class="line">Share only the information needed for the academy to contact you about a programme or service.</p></section>
+<section class="qsa-card panel"><form id="callbackForm" novalidate><div class="qsa-row"><div class="qsa-field"><label for="callbackName">Student or parent name</label><input id="callbackName" name="name" autocomplete="name" maxlength="100" required></div><div class="qsa-field"><label for="callbackPhone">Phone number</label><input id="callbackPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" pattern="[+0-9 \(\)\-]{8,20}" required aria-describedby="phoneHelp"><small id="phoneHelp">Include country code if calling from outside India.</small></div></div><div class="qsa-row"><div class="qsa-field"><label for="callbackProgramme">Interested programme</label><select id="callbackProgramme" name="programme" required><option value="">Choose a programme</option><option>WB Board Class XI–XII Science</option><option>JEE Main</option><option>JEE Advanced</option><option>NEET</option><option>Foundation Class IX–X</option><option>Live / recorded classes</option><option>Test series / study resources</option><option>Other enquiry</option></select></div><div class="qsa-field"><label for="callbackTime">Preferred callback time</label><select id="callbackTime" name="preferredTime" required><option value="">Choose a time window</option><option>Morning (9 AM–12 PM IST)</option><option>Afternoon (12–3 PM IST)</option><option>Evening (3–6 PM IST)</option><option>Any time during listed office hours</option></select></div></div><div class="qsa-field"><label for="callbackMessage">Message (optional)</label><textarea id="callbackMessage" name="message" maxlength="1000" placeholder="What would you like to ask? Please do not include passwords or sensitive personal details."></textarea></div><div class="qsa-field"><label class="check"><input name="consent" type="checkbox" required> <span>I agree to share these details with Quantum Science Academy’s callback team for this request.</span></label></div><p class="qsa-privacy-note">Your details are sent only when you choose Submit. If the request cannot be sent, this page tells you so. The <a href="privacy.html">privacy policy</a> says how they are used. Need help now? Call the academy or write on WhatsApp.</p><div class="qsa-actions"><button id="callbackSubmit" class="qsa-button primary" type="submit">Submit callback request</button></div><p id="callbackStatus" class="qsa-status" role="status" aria-live="polite"></p></form></section>
+<section class="more" aria-labelledby="direct-title"><h2 class="small-title" id="direct-title">Or contact the academy now</h2><div class="qsa-actions"><a class="qsa-button" href="tel:+919064026203"><i class="fa-solid fa-phone" aria-hidden="true"></i> Call +91 90640 26203</a><a class="qsa-button" href="https://wa.me/919064026203" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Open WhatsApp</a></div><p class="direct-more">More ways to reach us are on the <a href="contact.html">contact page</a>.</p></section></div></div>
+</main>
+<!-- shell:footer -->
+<footer class="footer night">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col footer-about">
+        <div class="footer-brand"><svg class="mark" viewBox="-8 -8 270 116" width="93" height="40" aria-hidden="true" focusable="false"><g><path d="M86 50A42 42 0 1 0 62 88"/><path d="M48 60C70 60 74 92 100 92L141 92C156 92 168 84 168 72C168 58 156 54 141 50C128 46 116 42 116 28C116 16 126 8 141 8C152 8 160 12 165 21"/></g><path class="a" d="M184 92L214 13Q218 4 222 13L252 92"/><circle cx="218" cy="67" r="10.5"/></svg><h3>Quantum <span>Science Academy</span></h3></div>
+        <p>Learning pathways for WB Board, JEE, NEET, Foundation and Class XI–XII Science. Ask the academy to confirm current batches, faculty and teaching format.</p>
+        <p class="room-note">The rooms, the building and the objects on this website are a 3D design, not photos of our centre. The Earth in the opening film is made from pictures by NASA Earth Observatory.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="faculty.html">Faculty</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html">Student Login</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Study app</h3>
+        <ul>
+          <li><a href="app.html">App home</a></li>
+          <li><a href="practice-test.html">Practice tests</a></li>
+          <li><a href="quantum-ai.html">Quantum AI</a></li>
+          <li><a href="learning-hub.html">Learning hub</a></li>
+          <li><a href="course-catalog.html">Course navigator</a></li>
+          <li><a href="download-app.html">Get the app</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+919064026203">+91 90640 26203</a></li>
+          <li><a href="mailto:arahaman11r@gmail.com">arahaman11r@gmail.com</a></li>
+          <li>Aurangabad, Murshidabad, West Bengal</li>
+          <li><a href="callback.html" aria-current="page">Request a callback</a></li>
+        </ul>
+      </div>
+      <div class="footer-col" data-social hidden>
+        <h3>Follow Us</h3>
+        <div class="social-links"></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> Quantum Science Academy. All Rights Reserved.</p>
+      <a href="privacy.html">Privacy policy</a>
+      <button class="back-top" type="button"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i> Back to top</button>
+    </div>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<!-- /shell:footer -->
+<script src="assets/js/callback.js" defer></script>
+<script src="assets/js/qsa-config.js" defer></script>
+<script src="assets/js/qsa-enhancements.js" defer></script>
+<script src="assets/js/qsa-lite.js" defer></script>
+<script src="assets/js/qsa-command-palette.js" defer></script>
+<script id="qsa-sw-register">if("serviceWorker" in navigator && location.protocol!=="file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("/service-worker.js").catch(()=>{}));}</script>
+</body>
+</html>

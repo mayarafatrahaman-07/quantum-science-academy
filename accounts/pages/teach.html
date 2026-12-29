@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-page="login">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<script src="/assets/js/theme-init.js"></script>
+<title>Teacher | Quantum Science Academy</title>
+<meta name="theme-color" content="#0a1420">
+<link rel="icon" type="image/svg+xml" href="/assets/images/logo/qsa-favicon.svg">
+<link rel="stylesheet" href="/assets/css/qsa.css">
+<link rel="stylesheet" href="/assets/css/qsa-pages.css">
+<link rel="stylesheet" href="/accounts.css">
+</head>
+<body class="acc-admin">
+<a class="qsa-skip-link" href="#main-content">Skip to main content</a>
+<header class="acc-bar"><a href="/index.html" aria-label="Quantum Science Academy, home"><svg class="mark" viewBox="-8 -8 270 116" width="75" height="32" aria-hidden="true" focusable="false"><g><path d="M86 50A42 42 0 1 0 62 88"/><path d="M48 60C70 60 74 92 100 92L141 92C156 92 168 84 168 72C168 58 156 54 141 50C128 46 116 42 116 28C116 16 126 8 141 8C152 8 160 12 165 21"/></g><path class="a" d="M184 92L214 13Q218 4 222 13L252 92"/><circle cx="218" cy="67" r="10.5"/></svg></a><div class="acc-who" id="who" hidden><span id="whoName"></span><button class="qsa-button compact" type="button" id="leave">Sign out</button></div></header>
+<main id="main-content" class="acc-main">
+<p class="acc-back"><a class="btn-link" id="back" href="/study.html">Back to study</a></p>
+<h1 id="title" tabindex="-1">Teacher</h1>
+<p class="acc-say" id="say" role="status" hidden></p>
+<form class="panel acc-form" id="noteForm" novalidate hidden>
+<div class="form-group"><label for="noteName">Title</label><input class="form-control" id="noteName" maxlength="100" autocomplete="off"></div>
+<div class="form-group"><label for="noteSubject">Subject</label><select class="form-control" id="noteSubject"></select></div>
+<div class="form-group"><label for="noteChapter">Chapter (you may leave this empty)</label><input class="form-control" id="noteChapter" maxlength="80" autocomplete="off" list="chapters"></div>
+<div class="form-group"><label for="noteBody">Text</label><textarea class="form-control acc-long" id="noteBody" maxlength="20000"></textarea><small class="form-help">Leave an empty line between two parts.</small></div>
+<div class="form-group"><label for="noteVideo">YouTube link of the lesson (you may leave this empty)</label><input class="form-control" id="noteVideo" type="url" inputmode="url" autocomplete="off"></div>
+<div class="form-group"><label for="noteFile">PDF or picture, up to 1.45 MB (you may leave this empty)</label><input class="acc-file" id="noteFile" type="file" accept="application/pdf,image/jpeg,image/png,image/webp"><p class="acc-small" id="noteHas" hidden></p></div>
+<div class="qsa-actions"><button class="primary-btn" type="submit">Save note</button></div></form>
+<datalist id="chapters"></datalist><form class="acc-form" id="testForm" novalidate hidden>
+<div class="panel"><fieldset class="acc-kind"><legend class="sr">Kind</legend><label><input type="radio" name="kind" value="test" checked><span><b>Test</b><small>Has a clock. Answers open after the last day.</small></span></label><label><input type="radio" name="kind" value="practice"><span><b>Practice</b><small>No clock. Answers open at once.</small></span></label></fieldset><div class="form-group"><label for="testName">Name of the test</label><input class="form-control" id="testName" maxlength="80" autocomplete="off"></div>
+<div class="qsa-row"><div class="qsa-field"><label for="testSubject">Subject</label><select id="testSubject"></select></div><div class="qsa-field"><label for="testChapter">Chapter</label><input id="testChapter" maxlength="80" autocomplete="off" list="chapters"></div></div>
+<div class="qsa-field" id="sourceBox"><label for="testSource">Past questions: exam and year (or leave empty)</label><input id="testSource" maxlength="40" autocomplete="off" placeholder="NEET 2025"></div>
+<div class="qsa-row"><div class="qsa-field" id="minutesBox"><label for="minutes">Minutes</label><input id="minutes" type="number" inputmode="numeric" min="1" max="240" value="30"></div><div class="qsa-field"><label for="marks">Marks</label><select id="marks"><option value="4-1">4 for right, 1 less for wrong</option><option value="1-0">1 for right, 0 for wrong</option><option value="2-0">2 for right, 0 for wrong</option></select></div></div>
+<div class="qsa-row"><div class="qsa-field"><label for="first">First day</label><input type="date" id="first"></div><div class="qsa-field"><label for="last">Last day</label><input type="date" id="last"><small id="lastHelp">Students see the right answers on the next day.</small></div></div></div>
+<ol class="acc-questions" id="questions"></ol>
+<div class="qsa-actions"><button class="btn" type="button" id="addQuestion">Add a question</button><button class="primary-btn" type="submit">Save test</button></div></form>
+<div id="results" hidden></div><div class="qsa-actions" id="more"></div>
+</main>
+<script src="/teach.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+/* The opening film of the homepage, for the start of the app. The same rules stand in qsa-home.css: change both. */
+@font-face{font-family:"QSA Film";src:url("../fonts/inter-black.woff2") format("woff2");font-weight:900;font-display:block}
+@font-face{font-family:"QSA Film Serif";src:url("../fonts/instrument-serif-italic.woff2") format("woff2");font-style:italic;font-display:block}
+.intro{display:none}
+[data-intro] .intro{display:block;position:fixed;inset:0;z-index:100;overflow:hidden;outline:0;border-radius:0;background:#05080d;color:#fff;touch-action:pinch-zoom}
+[data-intro=film] body{overflow:hidden}
+[data-intro=wait] .intro{animation:intro-off .01s 8s forwards}
+@keyframes intro-off{to{visibility:hidden;opacity:0}}
+.intro::before,.intro::after{content:"";position:absolute;inset:0;opacity:0;transition:opacity .8s}
+.intro::before{z-index:1;background:linear-gradient(to top,#000000b8,#00000066 26%,transparent 56%)}
+.intro::after{z-index:3;background:radial-gradient(75% 60% at 50% 50%,#02060ce6,#02060cb3 55%,#02060c73);transition-duration:1.2s}
+.intro.words::before,.intro.dark::after{opacity:1}
+.intro-film,.intro-film::after,.intro-film video{position:absolute;inset:0;width:100%;height:100%}.intro-film video{object-fit:cover}
+.intro-film::after{content:"";height:calc(100% - 1px);background:url("../videos/universe.webp") 50% 50%/cover;transition:opacity .7s}.intro-film.on::after{opacity:0}
+.intro-line{position:absolute;z-index:2;left:6vw;right:6vw;bottom:9vh;max-width:none;text-shadow:0 2px 26px #0009;transform-origin:0 100%;opacity:0;transform:translateY(20px);filter:blur(13px)}
+.intro-line b{display:block;font:900 clamp(2.6rem,8vw,9rem)/.94 "QSA Film",sans-serif;letter-spacing:-.045em;word-spacing:.07em}
+.intro-line i{display:block;margin-top:.1em;font:italic 400 clamp(1.7rem,4.4vw,5rem)/1.08 "QSA Film Serif",serif;letter-spacing:-.01em}
+.intro-line:is(.on,.off){transition:opacity .8s,transform .8s,filter .8s;transition-timing-function:cubic-bezier(.215,.61,.355,1);animation:intro-grow 3s linear forwards}.intro-line.on{opacity:1;transform:none;filter:none}.intro-line.off{opacity:0;transform:translateY(-12px);filter:blur(9px);transition-duration:.55s}
+@keyframes intro-grow{to{scale:1.022}}
+.intro-note{position:absolute;z-index:5;left:clamp(14px,1.6vw,28px);top:clamp(14px,1.6vw,24px);padding:5px 12px;border-radius:9px;background:#0a1420b8;font-size:.9375rem;line-height:1.4;opacity:0;transition:opacity .4s}.intro-note.on{opacity:1}
+.intro-end{position:absolute;z-index:4;inset:0;display:grid;place-content:center;justify-items:center;text-align:center;opacity:0;transform:scale(.94);filter:blur(16px)}
+.intro-end.on{opacity:1;transform:none;filter:none;transition:opacity 1.1s,transform 1.1s,filter 1.1s;transition-timing-function:cubic-bezier(.215,.61,.355,1)}
+.intro .mark{display:block;width:min(38vw,620px);height:auto;transform-origin:0 0}
+.intro-end i{margin-top:.35em;font:italic 400 clamp(1.7rem,4vw,4.4rem)/1.1 "QSA Film Serif",serif;letter-spacing:-.01em}
+.intro-skip{position:absolute;z-index:5;right:clamp(14px,3vw,44px);bottom:clamp(20px,4vh,40px);min-height:48px;padding:0 20px;border:1px solid #ffffff4d;border-radius:16px;background:#0a1420c7;color:#fff;font:600 1.0625rem/1 var(--head);cursor:pointer}.intro-skip:hover{background:#16273a}
+@media (max-aspect-ratio:1/1){.intro-film::after{background-image:url("../videos/universe-phone.webp")}.intro-line{left:7vw;right:5vw;bottom:max(12vh,96px)}.intro-line b{font-size:12vw;white-space:nowrap}.intro-line i{font-size:8.3vw}.intro .mark{width:70vw}.intro-end i{font-size:8.4vw}}
+[data-intro=land] .intro{background:#05080d00;transition:background-color .5s;pointer-events:none}[data-intro=land] .intro::before,[data-intro=land] .intro::after,[data-intro=land] :is(.intro-film,.intro-line,.intro-note,.intro-skip,.intro-end i){opacity:0;transition:opacity .45s}
+[data-intro=land] .intro .mark{transition:transform .7s cubic-bezier(.5,0,.1,1)}[data-intro=land] .intro-home{opacity:0}
+[data-intro=fade] .intro{opacity:0;transition:opacity .36s;pointer-events:none}
+@media (max-width:760px),(pointer:coarse){.intro-skip{display:flex;align-items:center;min-height:48px;padding:0 18px;border:0;border-radius:16px;background:linear-gradient(#ffd08f,#f3a640 58%,#e18f29);box-shadow:inset 0 1px 0 #fff3dc,inset 0 -2px 0 #9b560f66,0 10px 26px -6px #000000a6;color:#2a1500;font:600 1.0625rem/1 var(--head)}}
+/* the app is dark until its opening is there */
+[data-intro=wait]{background:#05080d}[data-intro=wait] body{visibility:hidden}[data-intro=wait] .intro{visibility:visible;animation:none}
+/* every later start: only the end, with the logo */
+[data-intro=short] body{overflow:hidden}.intro.short::after{opacity:1;transition:none}.intro.short :is(.intro-film,.intro-line,.intro-note,.intro-skip){display:none}

@@ -15,7 +15,7 @@ import {
     orderBy,
     limit,
     serverTimestamp
-} from "https://www.gstatic.com/firebasejs/12.1.0/firebase-firestore.js";
+} from "https://www.gstatic.com/firebasejs/12.18.0/firebase-firestore.js";
 
 if (!window.QSA?.Firebase?.db) {
     throw new Error("Firebase Core must load before Firebase Tests.");

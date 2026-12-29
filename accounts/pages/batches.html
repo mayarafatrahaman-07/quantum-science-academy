@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-page="login">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<script src="/assets/js/theme-init.js"></script>
+<title>Batches | Quantum Science Academy</title>
+<meta name="theme-color" content="#0a1420">
+<link rel="icon" type="image/svg+xml" href="/assets/images/logo/qsa-favicon.svg">
+<link rel="stylesheet" href="/assets/css/qsa.css">
+<link rel="stylesheet" href="/assets/css/qsa-pages.css">
+<link rel="stylesheet" href="/accounts.css">
+</head>
+<body class="acc-admin">
+<a class="qsa-skip-link" href="#main-content">Skip to main content</a>
+<header class="acc-bar"><a href="/index.html" aria-label="Quantum Science Academy, home"><svg class="mark" viewBox="-8 -8 270 116" width="75" height="32" aria-hidden="true" focusable="false"><g><path d="M86 50A42 42 0 1 0 62 88"/><path d="M48 60C70 60 74 92 100 92L141 92C156 92 168 84 168 72C168 58 156 54 141 50C128 46 116 42 116 28C116 16 126 8 141 8C152 8 160 12 165 21"/></g><path class="a" d="M184 92L214 13Q218 4 222 13L252 92"/><circle cx="218" cy="67" r="10.5"/></svg></a><div class="acc-who" id="who" hidden><span id="whoName"></span><button class="qsa-button compact" type="button" id="leave">Sign out</button></div></header>
+<main id="main-content" class="acc-main">
+<div class="acc-head"><h1 id="title" tabindex="-1">Batches</h1><button class="primary-btn" type="button" id="make" hidden>New batch</button></div>
+<p class="acc-say" id="say" role="status" hidden></p>
+<ul class="acc-list" id="list"></ul><p class="acc-empty" id="empty" hidden>There is no batch yet.</p>
+<div id="one" hidden>
+<p class="acc-small" id="oneDays"></p>
+<section class="acc-part" id="studentsPart"><h2>Students <b id="studentsN"></b></h2><ul class="acc-rows" id="students"></ul><button class="btn compact-btn" type="button" data-add="student">Add students</button></section>
+<section class="acc-part" id="teachersPart"><h2>Teachers <b id="teachersN"></b></h2><ul class="acc-rows" id="teachers"></ul><button class="btn compact-btn" type="button" data-add="teacher">Add a teacher</button></section>
+<div class="qsa-actions" id="oneDo"></div></div>
+<form class="panel acc-form" id="form" novalidate hidden>
+<div class="form-group"><label for="name">Name of the batch</label><input class="form-control" id="name" maxlength="60" autocomplete="off" placeholder="For example: NEET 2027"></div>
+<div class="form-group"><label for="exam">What does it prepare for?</label><select class="form-control" id="exam"><option value="">Choose one</option><option>WB Board</option><option>NEET</option><option>JEE</option><option>Foundation</option></select></div>
+<fieldset class="acc-age"><legend>Subjects</legend><div class="acc-subjects" id="subjects"></div></fieldset>
+<div class="qsa-row"><div class="qsa-field"><label for="first">First day</label><input type="date" id="first"></div><div class="qsa-field"><label for="last">Last day</label><input type="date" id="last"><small>After this day the batch closes by itself.</small></div></div>
+<div class="qsa-actions"><button class="primary-btn" type="submit">Save batch</button><button class="btn" type="button" id="cancel">Cancel</button></div></form>
+<dialog class="acc-pick" id="pick" aria-labelledby="pickTitle"><h2 id="pickTitle"></h2><label class="sr" for="find">Find a name or email</label><input class="form-control" id="find" type="search" placeholder="Name or email" autocomplete="off" maxlength="60"><p class="acc-say" id="pickSay" role="status" hidden></p><ul class="acc-rows" id="found"></ul><button class="btn compact-btn" type="button" id="done">Done</button></dialog>
+</main>
+<script src="/batches.js" type="module"></script>
+</body>
+</html>

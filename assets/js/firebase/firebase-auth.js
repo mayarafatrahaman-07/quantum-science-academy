@@ -25,7 +25,7 @@ import {
     browserLocalPersistence,
     browserSessionPersistence
 }
-from "https://www.gstatic.com/firebasejs/12.1.0/firebase-auth.js";
+from "https://www.gstatic.com/firebasejs/12.18.0/firebase-auth.js";
 
 
 /* ==========================================================
@@ -76,11 +76,6 @@ onAuthStateChanged(auth, (user) => {
 
         document.body.classList.add("user-logged");
 
-        console.log(
-            "Firebase Auth: User logged in",
-            user.email
-        );
-
     } else {
 
         document.body.classList.remove("user-logged");
@@ -118,13 +113,16 @@ function authError(error) {
             "Password is too weak.",
 
         "auth/user-not-found":
-            "No account found with this email.",
+            "The email or password is not right.",
 
         "auth/wrong-password":
-            "Incorrect password.",
+            "The email or password is not right.",
 
         "auth/invalid-credential":
-            "Invalid email or password.",
+            "The email or password is not right.",
+
+        "auth/operation-not-allowed":
+            "Student accounts are not open yet. Please contact the academy.",
 
         "auth/too-many-requests":
             "Too many attempts. Please try again later.",
@@ -247,13 +245,11 @@ QSA.Firebase.register = async function(data) {
             return {
                 success: false,
                 code: "profile-save-failed",
-                message: "Student profile could not be saved. The incomplete account was rolled back where possible. Please ask the site administrator to publish firestore/firestore.rules, then try again."
+                message: "Your account could not be finished, so it was not created. Please try again later, or contact the academy."
             };
         }
 
         await sendEmailVerification(user);
-
-        console.log("Firebase Auth: Registration successful", studentId);
 
         return {
             success: true,
@@ -440,10 +436,12 @@ QSA.Firebase.resetPassword = async function(
         }
 
 
-        await sendPasswordResetEmail(
-            auth,
-            email
-        );
+        try {
+            await sendPasswordResetEmail(auth, email);
+        } catch (error) {
+            // An unknown email gets the same answer as a known one.
+            if (error.code !== "auth/user-not-found") throw error;
+        }
 
 
         return {

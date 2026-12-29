@@ -1,189 +1,78 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-page="ai">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script src="assets/js/theme-init.js"></script>
-  <meta name="theme-color" content="#102b55">
-  <meta name="description" content="Ask Quantum AI for step-by-step help with school subjects and exam preparation.">
-  <title>Quantum AI | Quantum Science Academy</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-  <link rel="manifest" href="/manifest.webmanifest">
-  <link rel="stylesheet" href="assets/css/qsa-global-release.css">
-  <style>
-    :root { --ai-sidebar: #102b55; --ai-sidebar-text: #dce8fa; }
-    * { box-sizing: border-box; }
-    body { margin: 0; min-height: 100vh; font-family: 'DM Sans', sans-serif; }
-    .ai-shell { width: min(1480px, 100%); min-width: 0; min-height: 100vh; margin: auto; display: grid; grid-template-columns: 260px minmax(0, 1fr); background: var(--qsa-surface); }
-    .ai-sidebar { min-width: 0; background: var(--ai-sidebar); color: var(--ai-sidebar-text); padding: 24px 18px; display: flex; flex-direction: column; }
-    .brand { display: flex; gap: 11px; align-items: center; padding: 0 5px 20px; border-bottom: 1px solid #2a456b; text-decoration: none; }
-    .brand img { width: 42px; height: 42px; }
-    .brand strong { display: block; color: #fff; font: 800 15px Manrope, sans-serif; }
-    .brand small { color: #a9bedb; font-size: 10px; letter-spacing: .1em; }
-    .side-nav { display: grid; gap: 6px; margin: 18px 0 9px; }
-    .side-nav a { color: #c5d5eb; padding: 9px 10px; border-radius: 9px; font-size: 12px; text-decoration: none; }
-    .side-nav a:hover { background: #244b7d; color: #fff; }
-    .side-label { margin: 17px 7px 10px; color: #9ab1cf; font-size: 10px; letter-spacing: .13em; font-weight: 800; }
-    .subject-list { min-width: 0; max-width: 100%; display: grid; gap: 6px; }
-    .subject { border: 1px solid transparent; background: transparent; color: #c3d4ea; text-align: left; padding: 11px; border-radius: 10px; cursor: pointer; font: 600 13px 'DM Sans', sans-serif; display: flex; gap: 11px; align-items: center; }
-    .subject i { width: 18px; text-align: center; }
-    .subject:hover, .subject.active { background: #244b7d; color: #fff; border-color: #355d91; }
-    .side-note { margin-top: auto; background: #183963; border: 1px solid #35547d; border-radius: 13px; padding: 14px; font-size: 11px; line-height: 1.65; color: #c4d5eb; }
-    .side-note strong { display: block; color: #fff; margin-bottom: 5px; }
-    .ai-main { min-width: 0; min-height: 100vh; display: flex; flex-direction: column; }
-    .ai-header { min-height: 76px; border-bottom: 1px solid var(--qsa-border); display: flex; align-items: center; justify-content: space-between; gap: 15px; padding: 12px 26px; }
-    .ai-title { display: flex; gap: 12px; align-items: center; }
-    .ai-icon { width: 40px; height: 40px; flex: 0 0 40px; border-radius: 12px; background: #eaf2ff; color: #245ba4; display: grid; place-items: center; font-size: 17px; }
-    .ai-title h1 { margin: 0; font: 800 17px Manrope, sans-serif; }
-    .ai-title p { margin: 3px 0 0; color: var(--qsa-muted); font-size: 11px; }
-    .header-actions { display: flex; gap: 8px; }
-    .header-actions button, .attach, .send, .suggestion { min-height: 40px; border: 1px solid var(--qsa-border); border-radius: 10px; background: var(--qsa-surface); color: var(--qsa-text); cursor: pointer; }
-    .header-actions button { padding: 0 12px; }
-    .ai-body { width: min(900px, 100%); flex: 1; min-height: 0; margin: 0 auto; padding: 22px 24px 18px; display: flex; flex-direction: column; }
-    .intro { padding: 3px 0 15px; }
-    .intro .tag { color: #2b63ad; font-size: 10px; font-weight: 800; letter-spacing: .14em; }
-    .intro h2 { margin: 7px 0 5px; font: 800 clamp(22px, 3vw, 28px) Manrope, sans-serif; }
-    .intro p { max-width: 680px; margin: 0; color: var(--qsa-muted); font-size: 13px; line-height: 1.65; }
-    .suggestions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 0 0 12px; }
-    .suggestion { padding: 10px 12px; text-align: left; font: 600 12px 'DM Sans', sans-serif; }
-    .suggestion:hover { border-color: #9ebce5; background: #f7faff; }
-    .suggestion i { color: #2e65ac; margin-right: 7px; }
-    .chat { flex: 1; min-height: 180px; max-height: 46vh; overflow: auto; padding: 4px 2px 14px; display: flex; flex-direction: column; gap: 12px; }
-    .msg { max-width: 88%; padding: 12px 15px; border-radius: 15px; font-size: 13px; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; }
-    .msg.assistant { align-self: flex-start; background: var(--qsa-surface-2); border: 1px solid var(--qsa-border); border-top-left-radius: 5px; }
-    .msg.user { align-self: flex-end; background: #245ba4; color: #fff; border-top-right-radius: 5px; }
-    .msg.error { border-color: var(--qsa-danger); }
-    .qsa-ai-retry { margin-top: 8px; min-height: 36px; padding: 7px 11px; border: 1px solid var(--qsa-border); border-radius: 8px; background: var(--qsa-surface); color: var(--qsa-text); font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; }
-    .qsa-ai-retry:hover { border-color: var(--qsa-primary); }
-    .msg small { display: block; margin-bottom: 4px; font-size: 9px; font-weight: 800; letter-spacing: .1em; opacity: .68; }
-    .message-tools { margin-top: 8px; }
-    .message-tools button { border: 0; border-radius: 7px; padding: 6px 9px; cursor: pointer; color: inherit; }
-    .compose-wrap { border: 1px solid var(--qsa-border); border-radius: 16px; padding: 10px; background: var(--qsa-surface); box-shadow: 0 8px 25px #173b6d0a; }
-    .attachment-preview { display: none; align-items: center; gap: 9px; padding: 5px 7px 10px; color: var(--qsa-muted); font-size: 11px; }
-    .attachment-preview.show { display: flex; }
-    .attachment-preview img { width: 48px; height: 48px; object-fit: cover; border-radius: 8px; }
-    .attachment-preview button { margin-left: auto; border: 0; background: var(--qsa-surface-2); color: var(--qsa-text); border-radius: 8px; padding: 7px; cursor: pointer; }
-    .compose { display: flex; gap: 9px; align-items: end; }
-    .compose textarea { flex: 1; min-width: 0; min-height: 54px; max-height: 150px; resize: vertical; border: 0; outline: 0; background: transparent; color: var(--qsa-text); padding: 10px; font: 13px 'DM Sans', sans-serif; }
-    .compose-actions { display: flex; gap: 7px; }
-    .attach, .send { width: 42px; height: 42px; }
-    .attach { background: var(--qsa-surface-2); }
-    .send { background: #245ba4; border-color: #245ba4; color: #fff; }
-    .send:disabled { opacity: .48; cursor: wait; }
-    .status { min-height: 16px; margin: 0 3px 7px; color: var(--qsa-muted); font-size: 10px; }
-    .disclaimer { margin: 8px 3px 0; color: var(--qsa-muted); font-size: 10px; line-height: 1.5; }
-    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
-    html[data-theme="dark"] .ai-shell, html[data-theme="dark"] .ai-header { background: var(--qsa-bg); color: var(--qsa-text); }
-    html[data-theme="dark"] .ai-icon { background: #233b5c; color: #a9caff; }
-    html[data-theme="dark"] .suggestion:hover { background: #1e3452; }
-    html[data-theme="dark"] .msg.assistant { background: #1b2a40; border-color: #2b3c55; color: var(--qsa-text); }
-    html[data-theme="dark"] .header-actions button, html[data-theme="dark"] .compose-wrap { background: #17253a; color: var(--qsa-text); border-color: var(--qsa-border); }
-    @media (max-width: 820px) {
-      .ai-shell { grid-template-columns: minmax(0, 1fr); }
-      .ai-sidebar { padding: 12px 16px; }
-      .brand { padding-bottom: 10px; }
-      .side-nav, .side-note { display: none; }
-      .side-label { margin: 10px 2px 7px; }
-      .subject-list { min-width: 0; max-width: 100%; display: flex; overflow-x: auto; padding: 1px 2px 4px; }
-      .subject { flex: 0 0 auto; padding: 8px 10px; }
-      .ai-main { min-height: 72vh; }
-      .chat { max-height: 42vh; }
-    }
-    @media (max-width: 520px) {
-      .ai-header { padding: 11px 14px; }
-      .ai-body { padding: 17px 14px; }
-      .ai-title p { max-width: 185px; }
-      .header-actions button { padding: 0 10px; }
-      .suggestions { grid-template-columns: 1fr; }
-      .suggestion:nth-child(n+3) { display: none; }
-      .msg { max-width: 94%; }
-    }
-  </style>
-  <link rel="stylesheet" href="assets/css/qsa-ai-refined.css">
-<link rel="stylesheet" href="assets/css/qsa-3d.css"></head>
-<body>
+<title>Quantum AI | Quantum Science Academy</title>
+<meta name="description" content="Ask Quantum AI for step-by-step help with school subjects and exam preparation.">
+<meta name="theme-color" content="#0a1420">
+<link rel="icon" type="image/svg+xml" href="assets/images/logo/qsa-favicon.svg">
+<link rel="apple-touch-icon" href="assets/images/logo/qsa-icon-180.png"><meta name="apple-mobile-web-app-title" content="QSA">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/anek-latin-wide-600.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/anek-latin-400-700.woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/qsa.css">
+<link rel="stylesheet" href="assets/css/qsa-icons.css">
+<link rel="stylesheet" href="assets/css/qsa-pages.css">
+<link rel="stylesheet" href="assets/css/qsa-app.css">
+</head>
+<body class="in-app" data-no-float>
+<!-- shell:app-header -->
 <a class="qsa-skip-link" href="#main-content">Skip to main content</a>
-  <div class="ai-shell">
-    <aside class="ai-sidebar" aria-label="Quantum AI navigation and subjects">
-      <a class="brand" href="index.html">
-        <img src="assets/images/logo/logo.svg" alt="">
-        <span><strong>Quantum Science Academy</strong><small>PERSONAL STUDY ASSISTANT</small></span>
-      </a>
-      <nav class="side-nav" aria-label="Study links">
-        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
-        <a href="courses.html"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Courses</a>
-        <a href="course-catalog.html"><i class="fa-solid fa-route" aria-hidden="true"></i> Course navigator</a>
-        <a href="study-studio.html"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Study Studio</a>
-      </nav>
-      <div class="side-label">CHOOSE A SUBJECT</div>
-      <div class="subject-list" aria-label="Choose a subject">
-        <button class="subject active" type="button" data-subject="Physics" aria-pressed="true"><i class="fa-solid fa-atom" aria-hidden="true"></i>Physics</button>
-        <button class="subject" type="button" data-subject="Chemistry" aria-pressed="false"><i class="fa-solid fa-flask" aria-hidden="true"></i>Chemistry</button>
-        <button class="subject" type="button" data-subject="Biology" aria-pressed="false"><i class="fa-solid fa-dna" aria-hidden="true"></i>Biology</button>
-        <button class="subject" type="button" data-subject="Mathematics" aria-pressed="false"><i class="fa-solid fa-square-root-variable" aria-hidden="true"></i>Mathematics</button>
-        <button class="subject" type="button" data-subject="English" aria-pressed="false"><i class="fa-solid fa-language" aria-hidden="true"></i>English</button>
-        <button class="subject" type="button" data-subject="Bengali" aria-pressed="false"><i class="fa-solid fa-book-open" aria-hidden="true"></i>Bengali</button>
-      </div>
-      <div class="side-note"><strong><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Learn with understanding</strong>Quantum AI explains the steps, formulas and reasoning. Check important answers against your textbooks and teachers.</div>
-    </aside>
-
-    <main class="ai-main" id="main-content">
-      <header class="ai-header">
-        <div class="ai-title">
-          <div class="ai-icon" aria-hidden="true"><i class="fa-solid fa-atom"></i></div>
-          <div><h1>Quantum AI</h1><p id="qdStatus" role="status" aria-live="polite">Ready to help · Physics selected</p></div>
-        </div>
-        <div class="header-actions">
-          <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><i class="fa-solid fa-moon" aria-hidden="true"></i><span class="sr-only">Toggle theme</span></button>
-          <button id="qdClear" type="button" title="Start a new chat"><i class="fa-solid fa-plus" aria-hidden="true"></i> New chat</button>
-        </div>
-      </header>
-
-      <div class="ai-body">
-        <section class="intro" aria-labelledby="ai-intro-title">
-          <div class="tag">QUANTUM SCIENCE ACADEMY</div>
-          <h2 id="ai-intro-title">What would you like to understand?</h2>
-          <p>Ask a question, choose a subject, or attach a clear JPG, PNG or WEBP question image. Quantum AI can explain in English, Hindi, Hinglish or Bengali.</p>
-        </section>
-        <div class="suggestions" aria-label="Suggested questions">
-          <button class="suggestion" type="button" data-prompt="Explain Newton's second law with a simple example."><i class="fa-solid fa-atom" aria-hidden="true"></i>Explain a physics concept</button>
-          <button class="suggestion" type="button" data-prompt="Show me how to balance a simple chemical equation step by step."><i class="fa-solid fa-flask" aria-hidden="true"></i>Work through a chemistry problem</button>
-          <button class="suggestion" type="button" data-prompt="Help me solve this equation step by step: 2x + 5 = 17."><i class="fa-solid fa-square-root-variable" aria-hidden="true"></i>Practise a maths question</button>
-          <button class="suggestion" type="button" data-prompt="Explain photosynthesis in simple language."><i class="fa-solid fa-dna" aria-hidden="true"></i>Review a biology topic</button>
-          <button class="suggestion" type="button" data-intent="quiz-generation" data-prompt="Create a five-question multiple-choice practice quiz for this subject, with a separate answer key and short explanations."><i class="fa-solid fa-list-check" aria-hidden="true"></i>Generate an AI practice quiz</button>
-          <button class="suggestion" type="button" data-intent="study-plan" data-prompt="Help me make a realistic one-week revision plan for this subject. Ask what you need to know."><i class="fa-solid fa-calendar-check" aria-hidden="true"></i>Plan my revision</button>
-        </div>
-        <section class="chat" id="qdMessages" role="log" aria-live="polite" aria-label="Conversation with Quantum AI">
-          <div class="msg assistant"><small>QUANTUM AI</small><div class="msg-content">Hello! Choose a subject and ask me a question. I’ll work through the reasoning step by step.</div></div>
-        </section>
-        <form id="qdForm" class="compose-wrap">
-          <div class="attachment-preview" id="qdPreview">
-            <img id="qdPreviewImg" alt="Preview of attached question">
-            <span id="qdFileName"></span>
-            <button id="qdRemoveFile" type="button" aria-label="Remove attached image"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
-          </div>
-          <p class="status" id="qdWorking" role="status" aria-live="polite"></p>
-          <label class="sr-only" for="qdQuestion">Your question</label>
-          <div class="compose">
-            <textarea id="qdQuestion" maxlength="3000" rows="2" placeholder="Ask Quantum AI a question…" aria-describedby="qdDisclaimer"></textarea>
-            <div class="compose-actions">
-              <input id="qdImage" class="sr-only" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Attach a question image">
-              <button class="attach" id="qdAttach" type="button" aria-label="Attach a question image"><i class="fa-solid fa-paperclip" aria-hidden="true"></i></button>
-              <button class="send" id="qdSend" type="submit" aria-label="Send question"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
-            </div>
-          </div>
-        </form>
-        <p class="disclaimer" id="qdDisclaimer">AI answers can be wrong. Verify important information with your teacher or textbook. Do not share passwords or private personal information.</p>
-      </div>
-    </main>
+<header class="header app-bar">
+  <div class="navbar">
+    <a href="app.html" class="logo" aria-label="QSA study app, home"><svg class="mark" viewBox="-8 -8 270 116" width="75" height="32" aria-hidden="true" focusable="false"><g><path d="M86 50A42 42 0 1 0 62 88"/><path d="M48 60C70 60 74 92 100 92L141 92C156 92 168 84 168 72C168 58 156 54 141 50C128 46 116 42 116 28C116 16 126 8 141 8C152 8 160 12 165 21"/></g><path class="a" d="M184 92L214 13Q218 4 222 13L252 92"/><circle cx="218" cy="67" r="10.5"/></svg></a>
+    <div class="nav-actions">
+      <a class="nav-site" href="index.html">Academy website</a>
+      <button class="icon-btn" type="button" data-search aria-label="Search pages and labs" title="Search (Ctrl+K)"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></button>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="true"><i class="fa-solid fa-sun" aria-hidden="true"></i></button>
+    </div>
   </div>
-  <script src="assets/js/qsa-enhancements.js" defer></script>
-  <script src="assets/js/doubt-solver.js" defer></script>
-  <script id="qsa-sw-register">if ('serviceWorker' in navigator && location.protocol !== 'file:') { window.addEventListener('load', () => navigator.serviceWorker.register('/service-worker.js').catch(() => {})); }</script>
-<script src="assets/js/qsa-3d.js" defer></script><script src="assets/js/qsa-experience.js" defer></script></body>
+  <nav class="tabs" aria-label="Study app">
+    <a href="app.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a>
+    <a href="learning-hub.html" data-group="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.600-5-2-8-1.500V19c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V4.500C17 4 14 4.400 12 6zM12 6v14"/></svg>Learn</a>
+    <a href="practice-test.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.500h6V4M8.500 12l2.300 2.300L15.500 9.500"/></svg>Tests</a>
+    <a href="quantum-ai.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11h-8l-4 4v-4H4z"/><path d="M10 9a2 2 0 1 1 2.600 1.900c-.6.2-.6.6-.6 1.100"/></svg>Doubts</a>
+    <a href="performance.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-6.500 8-6.500s7 1.500 8 6.500"/></svg>Me</a>
+  </nav>
+</header>
+<!-- /shell:app-header -->
+<main id="main-content" class="qsa-page ai-page">
+<div class="ai-room">
+<div class="ai-header"><h1>Quantum AI</h1><button id="qdClear" class="qsa-button compact" type="button"><i class="fa-solid fa-plus" aria-hidden="true"></i> New chat</button><p id="qdStatus" role="status"></p></div>
+<div class="ai-body locked fresh"><form class="panel ai-gate" id="qdGate" aria-labelledby="qdGateTitle"><h2 id="qdGateTitle">Before you start</h2><ul><li>Quantum AI is a computer program, not a teacher. It can be wrong, so check important answers.</li><li>Your questions and photos are sent to the AI company Anthropic, which makes the answers.</li><li>Do not send names, phone numbers, addresses, passwords or photos of people.</li><li>If an answer looks wrong or unsafe, press “Report this answer”.</li></ul>
+<fieldset><legend>How old are you?</legend><label><input type="radio" name="age" value="under13" required> Under 13</label><label><input type="radio" name="age" value="teen"> 13 to 17</label><label><input type="radio" name="age" value="adult"> 18 or older</label></fieldset>
+<label class="ai-parent" id="qdParent" hidden><input type="checkbox" id="qdParentOk"> <span>My parent or guardian has read this page with me and agrees that I use Quantum AI.</span></label><p class="ai-gate-note" id="qdGateNote" role="status"></p><button class="btn btn-primary" type="submit">Start</button></form>
+<section class="intro" aria-labelledby="ai-intro-title"><h2 id="ai-intro-title">What are you stuck on?</h2><p>Type any doubt or add a photo of the question. You get the steps, not only the answer.</p></section>
+<section class="chat" id="qdMessages" role="log" aria-live="polite" aria-label="Conversation with Quantum AI"></section>
+<form id="qdForm" class="compose-wrap"><p class="status" id="qdWorking" role="status" aria-live="polite"></p><div class="compose"><div class="attachment-preview" id="qdPreview"><img id="qdPreviewImg" alt="Your question photo"><span id="qdFileName"></span><button id="qdRemoveFile" type="button" aria-label="Remove the photo"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button></div><label class="sr-only" for="qdQuestion">Your question</label><textarea id="qdQuestion" maxlength="3000" rows="1" placeholder="Ask your doubt…" aria-describedby="qdDisclaimer"></textarea><div class="compose-actions"><input id="qdImage" class="sr-only" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Add a photo of the question" tabindex="-1"><button class="attach" id="qdAttach" type="button" aria-label="Add photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3.500L9 5.500h6L16.500 8H20v11H4z"/><circle cx="12" cy="13" r="3.400"/></svg><span>Add photo</span></button><button class="send" id="qdSend" type="submit" aria-label="Send question"><svg class="ask" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg><svg class="halt" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/></svg></button></div></div></form>
+<div class="suggestions" aria-label="Ideas to start" role="group"><button class="suggestion" type="button" data-prompt="Explain Newton's second law with an example from daily life.">Newton's second law</button><button class="suggestion" type="button" data-prompt="Solve this step by step: 2x² - 5x + 2 = 0">Solve 2x² − 5x + 2 = 0</button><button class="suggestion" type="button" data-intent="quiz-generation" data-prompt="Give me 5 NEET Biology multiple-choice questions on cell division. Put the answers with short reasons at the end.">Quiz: cell division</button><button class="suggestion" type="button" data-intent="study-plan" data-prompt="Help me make a revision plan for the next 7 days. First ask me what you need to know.">Plan my next 7 days</button></div>
+<p class="disclaimer" id="qdDisclaimer">Quantum AI can be wrong. Check important answers with your teacher or textbook. <button class="ai-age-again" id="qdAgeAgain" type="button">Change my age answer</button></p></div>
+</div>
+</main>
+<!-- shell:app-footer -->
+<footer class="footer app-end">
+  <div class="container">
+    <p>© <span id="year">2026</span> Quantum Science Academy</p>
+    <ul>
+      <li><a href="index.html">Academy website</a></li>
+      <li><a href="courses.html">Courses and fees</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="https://wa.me/919064026203" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+      <li><a href="login.html">Student Login</a></li>
+      <li><a href="privacy.html">Privacy policy</a></li>
+    </ul>
+    <button class="back-top" type="button"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i> Back to top</button>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<!-- /shell:app-footer -->
+<script src="assets/js/qsa-config.js" defer></script>
+<script src="assets/js/doubt-solver.js" defer></script>
+<script src="assets/js/qsa-enhancements.js" defer></script>
+<script src="assets/js/qsa-lite.js" defer></script>
+<script src="assets/js/qsa-command-palette.js" defer></script>
+<script id="qsa-sw-register">if("serviceWorker" in navigator && location.protocol!=="file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("/service-worker.js").catch(()=>{}));}</script>
+</body>
 </html>
-
-

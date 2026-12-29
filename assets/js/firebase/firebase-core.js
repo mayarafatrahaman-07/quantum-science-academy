@@ -11,16 +11,16 @@
    ========================================================== */
 
 import { initializeApp }
-    from "https://www.gstatic.com/firebasejs/12.1.0/firebase-app.js";
+    from "https://www.gstatic.com/firebasejs/12.18.0/firebase-app.js";
 
 import { getAuth }
-    from "https://www.gstatic.com/firebasejs/12.1.0/firebase-auth.js";
+    from "https://www.gstatic.com/firebasejs/12.18.0/firebase-auth.js";
 
 import { getFirestore }
-    from "https://www.gstatic.com/firebasejs/12.1.0/firebase-firestore.js";
+    from "https://www.gstatic.com/firebasejs/12.18.0/firebase-firestore.js";
 
 import { getStorage }
-    from "https://www.gstatic.com/firebasejs/12.1.0/firebase-storage.js";
+    from "https://www.gstatic.com/firebasejs/12.18.0/firebase-storage.js";
 
 
 /* ==========================================================

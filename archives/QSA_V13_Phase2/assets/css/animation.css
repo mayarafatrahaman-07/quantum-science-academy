@@ -1,0 +1,535 @@
+/*==========================================================
+  QUANTUM SCIENCE ACADEMY V2
+  ANIMATION.CSS
+  PART 1
+==========================================================*/
+
+/*==========================================================
+  FADE UP
+==========================================================*/
+
+.fade-up{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    transition:all .8s ease;
+
+}
+
+.fade-up.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/*==========================================================
+  FADE DOWN
+==========================================================*/
+
+.fade-down{
+
+    opacity:0;
+
+    transform:translateY(-60px);
+
+    transition:all .8s ease;
+
+}
+
+.fade-down.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/*==========================================================
+  FADE LEFT
+==========================================================*/
+
+.fade-left{
+
+    opacity:0;
+
+    transform:translateX(-60px);
+
+    transition:all .8s ease;
+
+}
+
+.fade-left.show{
+
+    opacity:1;
+
+    transform:translateX(0);
+
+}
+
+/*==========================================================
+  FADE RIGHT
+==========================================================*/
+
+.fade-right{
+
+    opacity:0;
+
+    transform:translateX(60px);
+
+    transition:all .8s ease;
+
+}
+
+.fade-right.show{
+
+    opacity:1;
+
+    transform:translateX(0);
+
+}
+
+/*==========================================================
+  ZOOM IN
+==========================================================*/
+
+.zoom-in{
+
+    opacity:0;
+
+    transform:scale(.8);
+
+    transition:all .8s ease;
+
+}
+
+.zoom-in.show{
+
+    opacity:1;
+
+    transform:scale(1);
+
+}
+
+/*==========================================================
+  FLOAT
+==========================================================*/
+
+.float{
+
+    animation:qsaFloat 4s ease-in-out infinite;
+
+}
+
+@keyframes qsaFloat{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==========================================================
+  PULSE
+==========================================================*/
+
+.pulse{
+
+    animation:qsaPulse 2.5s infinite;
+
+}
+
+@keyframes qsaPulse{
+
+    0%{
+
+        box-shadow:0 0 0 0 rgba(37,99,235,.45);
+
+    }
+
+    70%{
+
+        box-shadow:0 0 0 18px rgba(37,99,235,0);
+
+    }
+
+    100%{
+
+        box-shadow:0 0 0 0 rgba(37,99,235,0);
+
+    }
+
+}
+
+/*==========================================================
+  ROTATE
+==========================================================*/
+
+.rotate{
+
+    animation:qsaRotate 10s linear infinite;
+
+}
+
+@keyframes qsaRotate{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/*==========================================================
+  BOUNCE
+==========================================================*/
+
+.bounce{
+
+    animation:qsaBounce 2s infinite;
+
+}
+
+@keyframes qsaBounce{
+
+    0%,20%,50%,80%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    40%{
+
+        transform:translateY(-14px);
+
+    }
+
+    60%{
+
+        transform:translateY(-7px);
+
+    }
+
+}/*==========================================================
+  QUANTUM SCIENCE ACADEMY V2
+  ANIMATION.CSS
+  PART 2
+==========================================================*/
+
+/*==========================================================
+  GRADIENT FLOW
+==========================================================*/
+
+.gradient-flow{
+
+    background-size:300% 300%;
+
+    animation:qsaGradient 8s ease infinite;
+
+}
+
+@keyframes qsaGradient{
+
+    0%{
+
+        background-position:0% 50%;
+
+    }
+
+    50%{
+
+        background-position:100% 50%;
+
+    }
+
+    100%{
+
+        background-position:0% 50%;
+
+    }
+
+}
+
+/*==========================================================
+  SHIMMER EFFECT
+==========================================================*/
+
+.shimmer{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.shimmer::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    left:-150%;
+
+    background:
+
+    linear-gradient(
+
+        90deg,
+
+        transparent,
+
+        rgba(255,255,255,.45),
+
+        transparent
+
+    );
+
+    animation:qsaShimmer 3s linear infinite;
+
+}
+
+@keyframes qsaShimmer{
+
+    to{
+
+        left:150%;
+
+    }
+
+}
+
+/*==========================================================
+  CARD HOVER LIFT
+==========================================================*/
+
+.hover-lift{
+
+    transition:
+
+        transform .35s ease,
+
+        box-shadow .35s ease;
+
+}
+
+.hover-lift:hover{
+
+    transform:
+
+        translateY(-12px);
+
+    box-shadow:
+
+        0 20px 45px rgba(15,23,42,.16);
+
+}
+
+/*==========================================================
+  GLASS SHINE
+==========================================================*/
+
+.glass-shine{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.glass-shine::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:-120%;
+
+    left:-60%;
+
+    width:60%;
+
+    height:300%;
+
+    background:
+
+    rgba(255,255,255,.18);
+
+    transform:rotate(25deg);
+
+    transition:.8s;
+
+}
+
+.glass-shine:hover::after{
+
+    left:130%;
+
+}
+
+/*==========================================================
+  HERO GLOW
+==========================================================*/
+
+.hero-glow{
+
+    animation:qsaHeroGlow 4s ease-in-out infinite;
+
+}
+
+@keyframes qsaHeroGlow{
+
+    0%{
+
+        filter:drop-shadow(0 0 0 rgba(37,99,235,.15));
+
+    }
+
+    50%{
+
+        filter:drop-shadow(0 0 28px rgba(37,99,235,.35));
+
+    }
+
+    100%{
+
+        filter:drop-shadow(0 0 0 rgba(37,99,235,.15));
+
+    }
+
+}
+
+/*==========================================================
+  ICON SPIN
+==========================================================*/
+
+.icon-spin:hover{
+
+    animation:qsaIconSpin .8s ease;
+
+}
+
+@keyframes qsaIconSpin{
+
+    from{
+
+        transform:rotate(0);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/*==========================================================
+  TEXT GRADIENT
+==========================================================*/
+
+.text-gradient{
+
+    background:
+
+    linear-gradient(
+
+        90deg,
+
+        #2563eb,
+
+        #4f46e5,
+
+        #06b6d4
+
+    );
+
+    background-size:250%;
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+    animation:qsaGradient 6s linear infinite;
+
+}
+
+/*==========================================================
+  SCROLL INDICATOR
+==========================================================*/
+
+.scroll-indicator{
+
+    animation:qsaScroll 1.8s infinite;
+
+}
+
+@keyframes qsaScroll{
+
+    0%{
+
+        transform:translateY(0);
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        transform:translateY(18px);
+
+        opacity:0;
+
+    }
+
+}
+
+/*==========================================================
+  BLINK
+==========================================================*/
+
+.blink{
+
+    animation:qsaBlink 1.2s infinite;
+
+}
+
+@keyframes qsaBlink{
+
+    50%{
+
+        opacity:.35;
+
+    }
+
+}
+
+/*==========================================================
+  END OF PART 2
+==========================================================*/

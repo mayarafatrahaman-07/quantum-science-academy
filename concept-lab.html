@@ -1,33 +1,77 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-page="lab">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script src="assets/js/theme-init.js"></script>
-<meta name="theme-color" content="#080b13"><meta name="description" content="Explore projectile motion, atomic structure and wave interference with interactive local simulations.">
 <title>Concept Lab | Quantum Science Academy</title>
-<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="assets/images/logo/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-<link rel="stylesheet" href="assets/css/variables.css"><link rel="stylesheet" href="assets/css/qsa-global-release.css"><link rel="stylesheet" href="assets/css/qsa-feature-pages.css"><link rel="stylesheet" href="assets/css/qsa-phase2-tools.css">
+<meta name="description" content="Interactive projectile, Bohr atom and wave interference labs.">
+<meta name="theme-color" content="#0a1420">
+<link rel="icon" type="image/svg+xml" href="assets/images/logo/qsa-favicon.svg">
+<link rel="apple-touch-icon" href="assets/images/logo/qsa-icon-180.png"><meta name="apple-mobile-web-app-title" content="QSA">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/anek-latin-wide-600.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/anek-latin-400-700.woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/qsa.css">
+<link rel="stylesheet" href="assets/css/qsa-icons.css">
+<link rel="stylesheet" href="assets/css/qsa-pages.css">
 </head>
-<body class="qsa-phase2-page">
+<body class="in-app pic-top">
+<!-- shell:app-header -->
 <a class="qsa-skip-link" href="#main-content">Skip to main content</a>
-<main id="main-content" class="qsa-page qsa-lab-shell">
-<header class="qsa-page-head"><a class="qsa-brand" href="index.html"><img src="assets/images/logo/logo.svg" alt="">Quantum Science Academy</a><nav class="qsa-nav" aria-label="Concept Lab navigation"><a href="learning-hub.html">Learning hub</a><a href="practice-test.html">Practice</a><a href="formula-vault.html">Formula Vault</a><a href="study-studio.html">Study Studio</a></nav></header>
-<section class="qsa-hero"><span class="qsa-eyebrow">Interactive science · runs on this device</span><h1>Concept Lab</h1><p>Change a parameter and watch the model respond. These are learning visualisations with stated assumptions, not measured experiments or exam predictions.</p></section>
-<section class="qsa-lab-grid" aria-label="Interactive concept experiments">
-<article class="qsa-lab-card" id="projectile-lab"><div class="qsa-lab-heading"><span class="qsa-lab-index">01 / MECHANICS</span><h2>Projectile Motion Lab</h2><p>Ideal projectile: no air resistance, level landing surface, constant gravity.</p></div>
-<div class="qsa-lab-controls"><label class="qsa-lab-control" for="launchAngle">Launch angle <output id="angleValue" for="launchAngle">45°</output><input id="launchAngle" type="range" min="10" max="80" step="1" value="45"></label><label class="qsa-lab-control" for="launchVelocity">Initial velocity <output id="velocityValue" for="launchVelocity">25 m/s</output><input id="launchVelocity" type="range" min="5" max="60" step="1" value="25"></label><label class="qsa-lab-control" for="gravityValue">Gravity <output id="gravityReadout" for="gravityValue">9.81 m/s²</output><input id="gravityValue" type="range" min="1" max="20" step="0.01" value="9.81"></label></div>
-<div class="qsa-lab-canvas-wrap"><canvas id="projectileCanvas" aria-label="Animated projectile trajectory graph"></canvas></div>
-<div class="qsa-lab-stats" aria-live="polite"><div><span>Range</span><strong id="rangeStat">—</strong></div><div><span>Max height</span><strong id="heightStat">—</strong></div><div><span>Time of flight</span><strong id="flightStat">—</strong></div></div>
-<div class="qsa-actions"><button class="qsa-button primary" type="button" id="projectileMotionToggle" aria-pressed="true">Pause animation</button><span class="qsa-lab-footnote">Model updates on each slider input.</span></div></article>
-<article class="qsa-lab-card" id="atom-explorer"><div class="qsa-lab-heading"><span class="qsa-lab-index">02 / ATOMIC STRUCTURE</span><h2>Bohr &amp; Subshell Explorer</h2><p>Electron configurations follow the usual Aufbau order through calcium (Z = 20).</p></div>
-<div class="qsa-atom-layout"><div class="qsa-atom-visual"><svg id="atomSvg" viewBox="0 0 320 320" role="img" aria-labelledby="atomSvgTitle atomSvgDesc"><title id="atomSvgTitle">Animated atom shell model</title><desc id="atomSvgDesc">Shell and electron positions for the selected element.</desc><g id="atomShells"></g><circle class="qsa-atom-nucleus" cx="160" cy="160" r="18"></circle><text id="atomSymbol" x="160" y="165" text-anchor="middle">H</text><g id="atomElectrons"></g></svg></div><div class="qsa-atom-data"><label class="qsa-field" for="atomElement"><span>Element</span><select id="atomElement"></select></label><div class="qsa-lab-stat-row"><span>Atomic number</span><strong id="atomicNumber">1</strong></div><div class="qsa-lab-stat-row"><span>Shell occupancy</span><strong id="shellOccupancy">1</strong></div><div class="qsa-lab-stat-row"><span>Valence electrons</span><strong id="valenceElectrons">1</strong></div><div class="qsa-config-block"><span>Subshell notation</span><code id="electronConfiguration">1s¹</code></div><p class="qsa-lab-footnote">Shell drawings are schematic; orbital probability shapes and exact scale are not shown.</p></div></div></article>
-<article class="qsa-lab-card qsa-lab-wide" id="wave-lab"><div class="qsa-lab-heading"><span class="qsa-lab-index">03 / WAVES</span><h2>Wave Superposition &amp; Interference</h2><p>Two sinusoidal waves add point by point. Adjust frequency, amplitude and the phase offset.</p></div>
-<div class="qsa-lab-controls qsa-wave-controls"><label class="qsa-lab-control" for="waveFrequency">Frequency <output id="frequencyValue" for="waveFrequency">2.0 cycles</output><input id="waveFrequency" type="range" min="0.5" max="5" step="0.1" value="2"></label><label class="qsa-lab-control" for="waveAmplitude">Amplitude <output id="amplitudeValue" for="waveAmplitude">32 px</output><input id="waveAmplitude" type="range" min="8" max="56" step="1" value="32"></label><label class="qsa-lab-control" for="wavePhase">Phase difference <output id="phaseValue" for="wavePhase">90°</output><input id="wavePhase" type="range" min="0" max="360" step="1" value="90"></label></div>
-<div class="qsa-lab-canvas-wrap qsa-wave-wrap"><canvas id="waveCanvas" aria-label="Animated individual waves and their superposition"></canvas></div><div class="qsa-wave-legend"><span><i class="wave-a"></i>Wave A</span><span><i class="wave-b"></i>Wave B</span><span><i class="wave-sum"></i>Resultant</span></div><p id="waveReadout" class="qsa-status" aria-live="polite"></p>
-</article></section>
-<footer class="qsa-footer"><a href="learning-hub.html">Learning hub</a> · <a href="formula-vault.html">Formula Vault</a> · Simulations run locally in your browser.</footer>
+<header class="header app-bar">
+  <div class="navbar">
+    <a href="app.html" class="logo" aria-label="QSA study app, home"><svg class="mark" viewBox="-8 -8 270 116" width="75" height="32" aria-hidden="true" focusable="false"><g><path d="M86 50A42 42 0 1 0 62 88"/><path d="M48 60C70 60 74 92 100 92L141 92C156 92 168 84 168 72C168 58 156 54 141 50C128 46 116 42 116 28C116 16 126 8 141 8C152 8 160 12 165 21"/></g><path class="a" d="M184 92L214 13Q218 4 222 13L252 92"/><circle cx="218" cy="67" r="10.5"/></svg></a>
+    <div class="nav-actions">
+      <a class="nav-site" href="index.html">Academy website</a>
+      <button class="icon-btn" type="button" data-search aria-label="Search pages and labs" title="Search (Ctrl+K)"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></button>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="true"><i class="fa-solid fa-sun" aria-hidden="true"></i></button>
+    </div>
+  </div>
+  <nav class="tabs" aria-label="Study app">
+    <a href="app.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a>
+    <a href="learning-hub.html" aria-current="true" data-group="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.600-5-2-8-1.500V19c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V4.500C17 4 14 4.400 12 6zM12 6v14"/></svg>Learn</a>
+    <a href="practice-test.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.500h6V4M8.500 12l2.300 2.300L15.500 9.500"/></svg>Tests</a>
+    <a href="quantum-ai.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11h-8l-4 4v-4H4z"/><path d="M10 9a2 2 0 1 1 2.600 1.900c-.6.2-.6.6-.6 1.100"/></svg>Doubts</a>
+    <a href="performance.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-6.500 8-6.500s7 1.500 8 6.500"/></svg>Me</a>
+  </nav>
+</header>
+<!-- /shell:app-header -->
+<main id="main-content" class="qsa-page">
+<section class="qsa-hero stage bleed"><div class="stage-pic" aria-hidden="true"></div>
+<div class="stage-in"><nav class="crumbs" aria-label="Breadcrumb"><a href="app.html">Study app</a><a href="learning-hub.html">Learn</a><span aria-current="page">Concept Lab</span></nav>
+<h1>Concept Lab</h1><p class="line">See the law move. Change the angle, the element or the phase, and watch it respond.</p>
+<a class="go pane" href="#projectile"><span class="go-text"><strong>Throw a ball</strong><small>Change the angle, the speed and the gravity</small></span><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg></span></a>
+<ul class="three"><li><a class="pane" href="#prism"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.500 5l7 13h-14z"/><path d="M2.500 14.500l6.500-2.700M15.800 11l5.700.8M16.700 12.700l4.800 2.500"/></svg>Light</a></li><li><a class="pane" href="#bohr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="1.300"/><ellipse cx="12" cy="12" rx="9" ry="3.700"/><ellipse cx="12" cy="12" rx="9" ry="3.700" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.700" transform="rotate(120 12 12)"/></svg>Atom</a></li><li><a class="pane" href="#wave"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12c2-6.500 4-6.500 6 0s4 6.500 6 0 4-6.500 6 0"/></svg>Waves</a></li></ul></div></section>
+<section class="qsa-lab lab-film" id="prism" aria-labelledby="prism-title"><figure class="film" data-film="assets/videos/prism"><picture><source media="(max-width: 700px)" srcset="assets/videos/prism-phone.webp" width="720" height="900"><img src="assets/videos/prism.webp" width="1600" height="900" alt="A beam of white light enters a glass prism and leaves as a spread of colours, with violet bent the most"></picture></figure>
+<div class="lab-text"><h2 id="prism-title">Light through a prism</h2><p>White light is a mix of colours. Glass slows each one by a different amount, so each bends by a different angle and the mix spreads out. This is called dispersion.</p><dl class="facts"><div><dt>The law</dt><dd class="formula">n₁ sin θ₁ = n₂ sin θ₂</dd></div><div><dt>Violet, 400 nm</dt><dd>n = 1.778, turns 65.8°</dd></div><div><dt>Green, 550 nm</dt><dd>n = 1.734, turns 60.2°</dd></div><div><dt>Red, 700 nm</dt><dd>n = 1.717, turns 58.4°</dd></div></dl><p class="qsa-muted">Calculated for a 60° prism of SF10 flint glass, the prism in the film.</p></div></section>
+<section class="qsa-lab" id="projectile" aria-labelledby="projectile-title"><canvas class="night" data-lab="projectile" role="img" aria-label="Path of a projectile"></canvas><div class="lab-text"><h2 id="projectile-title">Projectile motion</h2><label>Launch angle<input id="ang" type="range" min="5" max="85" value="45"></label><label>Speed, 5 to 50 m/s<input id="spd" type="range" min="5" max="50" value="25"></label><label>Gravity, Moon to Jupiter<input id="grav" type="range" min="1.6" max="24.8" step="0.1" value="9.8"></label><output id="projOut"></output></div></section>
+<section class="qsa-lab" id="bohr" aria-labelledby="bohr-title"><canvas class="night" data-lab="bohr" role="img" aria-label="Electron shells of the chosen element"></canvas><div class="lab-text"><h2 id="bohr-title">Atom explorer, H to Ca</h2><p>The Bohr model counts electrons in shells. It is a counting tool: real electrons form clouds around the nucleus.</p><label>Element<select id="z"></select></label><output id="bohrOut"></output></div></section>
+<section class="qsa-lab" id="wave" aria-labelledby="wave-title"><canvas class="night" data-lab="wave" role="img" aria-label="Two waves and their sum"></canvas><div class="lab-text"><h2 id="wave-title">Wave interference</h2><label>Frequency<input id="freq" type="range" min="1" max="6" step="0.5" value="2"></label><label>Amplitude<input id="amp" type="range" min="0.2" max="1" step="0.1" value="0.7"></label><label>Phase difference, 0 to 360 degrees<input id="phase" type="range" min="0" max="360" value="0"></label><output id="waveOut"></output></div></section>
+<section class="panel band"><div><h2 class="small-title">Seen it? Now recall it.</h2><p>The Formula Vault hides each formula until you are ready, or tests you for 60 seconds.</p></div><a class="btn btn-primary" href="formula-vault.html">Open the Formula Vault</a></section>
 </main>
-<script src="assets/js/concept-lab.js" defer></script><script src="assets/js/qsa-enhancements.js" defer></script><script>if("serviceWorker" in navigator&&location.protocol!=="file:")window.addEventListener("load",function(){navigator.serviceWorker.register("/service-worker.js").catch(function(){})});</script><script src="assets/js/qsa-experience.js" defer></script>
-</body></html>
+<!-- shell:app-footer -->
+<footer class="footer app-end">
+  <div class="container">
+    <p>© <span id="year">2026</span> Quantum Science Academy</p>
+    <ul>
+      <li><a href="index.html">Academy website</a></li>
+      <li><a href="courses.html">Courses and fees</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="https://wa.me/919064026203" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+      <li><a href="login.html">Student Login</a></li>
+      <li><a href="privacy.html">Privacy policy</a></li>
+    </ul>
+    <button class="back-top" type="button"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i> Back to top</button>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<!-- /shell:app-footer -->
+<script src="assets/js/concept-lab.js" defer></script>
+<script src="assets/js/qsa-config.js" defer></script>
+<script src="assets/js/qsa-enhancements.js" defer></script>
+<script src="assets/js/qsa-lite.js" defer></script>
+<script src="assets/js/qsa-command-palette.js" defer></script>
+<script id="qsa-sw-register">if("serviceWorker" in navigator && location.protocol!=="file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("/service-worker.js").catch(()=>{}));}</script>
+</body>
+</html>

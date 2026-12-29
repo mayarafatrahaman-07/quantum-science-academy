@@ -9,7 +9,7 @@ import {
     uploadBytesResumable,
     getDownloadURL,
     deleteObject
-} from "https://www.gstatic.com/firebasejs/12.1.0/firebase-storage.js";
+} from "https://www.gstatic.com/firebasejs/12.18.0/firebase-storage.js";
 
 if (!window.QSA?.Firebase?.storage) {
     throw new Error("Firebase Core must load before Firebase Storage.");

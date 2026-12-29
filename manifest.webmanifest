@@ -1,26 +1,49 @@
 {
   "id": "/",
   "name": "Quantum Science Academy",
-  "short_name": "Quantum Academy",
-  "description": "Learning platform and Quantum AI study assistant",
-  "start_url": "/index.html",
+  "short_name": "QSA",
+  "description": "Practice tests with explanations, formulas, concept labs, notes and a study planner for Class XI and XII Science, JEE and NEET",
+  "start_url": "/app.html",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#f4f7fb",
-  "theme_color": "#244f78",
+  "background_color": "#0a1420",
+  "theme_color": "#0a1420",
   "orientation": "portrait-primary",
+  "lang": "en-IN",
+  "categories": ["education"],
+  "screenshots": [
+    { "src": "/assets/images/app/dark/home.webp", "sizes": "585x1266", "type": "image/webp", "form_factor": "narrow", "label": "Your subjects, one short test and today's plan" },
+    { "src": "/assets/images/app/dark/practice.webp", "sizes": "585x1266", "type": "image/webp", "form_factor": "narrow", "label": "Practice tests with explanations" },
+    { "src": "/assets/images/app/dark/formula-vault.webp", "sizes": "585x1266", "type": "image/webp", "form_factor": "narrow", "label": "Formula Vault" },
+    { "src": "/assets/images/app/dark/concept-lab.webp", "sizes": "585x1266", "type": "image/webp", "form_factor": "narrow", "label": "Concept Lab" },
+    { "src": "/assets/images/app/dark/performance.webp", "sizes": "585x1266", "type": "image/webp", "form_factor": "narrow", "label": "Your practice progress" },
+    { "src": "/assets/images/app/dark/wide-practice.webp", "sizes": "1280x800", "type": "image/webp", "form_factor": "wide", "label": "Practice tests with explanations" },
+    { "src": "/assets/images/app/dark/wide-concept-lab.webp", "sizes": "1280x800", "type": "image/webp", "form_factor": "wide", "label": "Concept Lab" }
+  ],
+  "shortcuts": [
+    { "name": "Practice test", "url": "/practice-test.html", "icons": [{ "src": "/assets/images/logo/shortcut-practice.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Formula Vault", "url": "/formula-vault.html", "icons": [{ "src": "/assets/images/logo/shortcut-formulas.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Concept Lab", "url": "/concept-lab.html", "icons": [{ "src": "/assets/images/logo/shortcut-lab.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "My progress", "url": "/performance.html", "icons": [{ "src": "/assets/images/logo/shortcut-progress.png", "sizes": "192x192", "type": "image/png" }] }
+  ],
   "icons": [
     {
-      "src": "/assets/images/logo/app-icon-192.png",
+      "src": "/assets/images/logo/qsa-icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/assets/images/logo/app-icon-512.png",
+      "src": "/assets/images/logo/qsa-icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/images/logo/qsa-icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

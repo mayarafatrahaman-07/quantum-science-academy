@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="assets/js/theme-init.js"></script>
+<title>Subjects | QSA study app</title>
+<meta name="description" content="One page for each subject: continue your practice, open your notes, ask a doubt, and see how far you are in every topic.">
+<meta name="theme-color" content="#0a1420">
+<link rel="icon" type="image/svg+xml" href="assets/images/logo/qsa-favicon.svg">
+<link rel="apple-touch-icon" href="assets/images/logo/qsa-icon-180.png"><meta name="apple-mobile-web-app-title" content="QSA">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/anek-latin-wide-600.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/anek-latin-400-700.woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/qsa.css">
+<link rel="stylesheet" href="assets/css/qsa-icons.css">
+<link rel="stylesheet" href="assets/css/qsa-app.css">
+</head>
+<body class="in-app in-subject">
+<!-- shell:app-header -->
+<a class="qsa-skip-link" href="#main-content">Skip to main content</a>
+<header class="header app-bar">
+  <div class="navbar">
+    <a href="app.html" class="logo" aria-label="QSA study app, home"><svg class="mark" viewBox="-8 -8 270 116" width="75" height="32" aria-hidden="true" focusable="false"><g><path d="M86 50A42 42 0 1 0 62 88"/><path d="M48 60C70 60 74 92 100 92L141 92C156 92 168 84 168 72C168 58 156 54 141 50C128 46 116 42 116 28C116 16 126 8 141 8C152 8 160 12 165 21"/></g><path class="a" d="M184 92L214 13Q218 4 222 13L252 92"/><circle cx="218" cy="67" r="10.5"/></svg></a>
+    <div class="nav-actions">
+      <a class="nav-site" href="index.html">Academy website</a>
+      <button class="icon-btn" type="button" data-search aria-label="Search pages and labs" title="Search (Ctrl+K)"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></button>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="true"><i class="fa-solid fa-sun" aria-hidden="true"></i></button>
+    </div>
+  </div>
+  <nav class="tabs" aria-label="Study app">
+    <a href="app.html" aria-current="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a>
+    <a href="learning-hub.html" data-group="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.600-5-2-8-1.500V19c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V4.500C17 4 14 4.400 12 6zM12 6v14"/></svg>Learn</a>
+    <a href="practice-test.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.500h6V4M8.500 12l2.300 2.300L15.500 9.500"/></svg>Tests</a>
+    <a href="quantum-ai.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11h-8l-4 4v-4H4z"/><path d="M10 9a2 2 0 1 1 2.600 1.900c-.6.2-.6.6-.6 1.100"/></svg>Doubts</a>
+    <a href="performance.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-6.500 8-6.500s7 1.500 8 6.500"/></svg>Me</a>
+  </nav>
+</header>
+<!-- /shell:app-header -->
+<main id="main-content">
+<section class="object" id="subjectPage" aria-labelledby="subjectName" hidden>
+  <div class="object-pic" aria-hidden="true"></div>
+  <div class="object-in">
+    <a class="back" href="app.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>All subjects</a>
+    <h1 id="subjectName"><span data-w="Physics">Physics</span><span data-w="Chemistry">Chemistry</span><span data-w="Mathematics">Mathematics</span><span data-w="Biology">Biology</span><span data-w="English">English</span><span data-w="Bengali">Bengali</span></h1><p id="subjectLine"></p>
+    <a class="go pane" id="goOn" href="practice-test.html"><span class="go-text"><strong>Start with a short test</strong><small>Ten questions, with an explanation for each</small></span><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg></span><span class="bar" hidden><i></i></span></a>
+    <ul class="three"><li><a class="pane" id="toPractice" href="practice-test.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.500h6V4M8.500 12l2.300 2.300L15.500 9.500"/></svg>Practice</a></li><li><a class="pane" id="toNotes" href="study-studio.html#notes"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.600-5-2-8-1.500V19c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V4.500C17 4 14 4.400 12 6zM12 6v14"/></svg>Notes</a></li><li><a class="pane" id="toDoubts" href="quantum-ai.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11h-8l-4 4v-4H4z"/><path d="M10 9a2 2 0 1 1 2.600 1.900c-.6.2-.6.6-.6 1.100"/></svg>Doubts</a></li></ul>
+    <h2 class="topics-title">Topics</h2>
+    <ul class="topics" id="topics"></ul>
+    <p class="topics-note" id="topicsNote"></p>
+  </div>
+</section>
+<section class="container all-subjects" id="allSubjects" aria-labelledby="all-title"><h1 id="all-title">Choose a subject</h1><p class="lead">Each subject has its own page, with every topic and how far you are.</p><ul class="subs">
+<li data-in="Physics"><a class="sub" href="subject.html?subject=Physics"><img class="on-dark" src="assets/images/study/gyro.webp" width="720" height="880" alt="" loading="lazy"><img class="on-light" src="assets/images/study/light-gyro.webp" width="720" height="880" alt="" loading="lazy"><span>Physics</span></a></li>
+<li data-in="Chemistry"><a class="sub" href="subject.html?subject=Chemistry"><img class="on-dark" src="assets/images/study/flask.webp" width="720" height="880" alt="" loading="lazy"><img class="on-light" src="assets/images/study/light-flask.webp" width="720" height="880" alt="" loading="lazy"><span>Chemistry</span></a></li>
+<li data-in="Mathematics"><a class="sub" href="subject.html?subject=Mathematics"><img class="on-dark" src="assets/images/study/solid.webp" width="720" height="880" alt="" loading="lazy"><img class="on-light" src="assets/images/study/light-solid.webp" width="720" height="880" alt="" loading="lazy"><span>Mathematics</span></a></li>
+<li data-in="Biology"><a class="sub" href="subject.html?subject=Biology"><img class="on-dark" src="assets/images/study/dna.webp" width="720" height="880" alt="" loading="lazy"><img class="on-light" src="assets/images/study/light-dna.webp" width="720" height="880" alt="" loading="lazy"><span>Biology</span></a></li>
+<li data-in="English"><a class="sub" href="subject.html?subject=English"><img class="on-dark" src="assets/images/study/book.webp" width="720" height="880" alt="" loading="lazy"><img class="on-light" src="assets/images/study/light-book.webp" width="720" height="880" alt="" loading="lazy"><span>English</span></a></li>
+<li data-in="Bengali"><a class="sub" href="subject.html?subject=Bengali"><img class="on-dark" src="assets/images/study/akshar.webp" width="720" height="880" alt="" loading="lazy"><img class="on-light" src="assets/images/study/light-akshar.webp" width="720" height="880" alt="" loading="lazy"><span>Bengali</span></a></li>
+</ul></section>
+</main>
+<!-- shell:app-footer -->
+<footer class="footer app-end">
+  <div class="container">
+    <p>© <span id="year">2026</span> Quantum Science Academy</p>
+    <ul>
+      <li><a href="index.html">Academy website</a></li>
+      <li><a href="courses.html">Courses and fees</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="https://wa.me/919064026203" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+      <li><a href="login.html">Student Login</a></li>
+      <li><a href="privacy.html">Privacy policy</a></li>
+    </ul>
+    <button class="back-top" type="button"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i> Back to top</button>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<!-- /shell:app-footer -->
+<script src="assets/js/practice-bank.js" defer></script>
+<script src="assets/js/qsa-app.js" defer></script>
+<script src="assets/js/qsa-config.js" defer></script>
+<script src="assets/js/qsa-enhancements.js" defer></script>
+<script src="assets/js/qsa-lite.js" defer></script>
+<script src="assets/js/qsa-command-palette.js" defer></script>
+<script id="qsa-sw-register">if("serviceWorker" in navigator && location.protocol!=="file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("/service-worker.js").catch(()=>{}));}</script>
+</body>
+</html>

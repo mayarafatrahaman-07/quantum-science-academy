@@ -1,7 +1,8 @@
 # Archived Quantum Science snapshots
 
-- `QSA_V12/` is the earlier Quantum Science Academy snapshot from Documents.
-- `kkk/QSA_V13_Phase2/` is the copy stored inside the `kkk` folder shown in the user's screenshot.
-- The current project at the repository root is the newer `QSA_V13_Phase2` folder.
+- `QSA_V12/` preserves the earlier Quantum Science Academy snapshot.
+- `kkk/QSA_V13_Phase2/` preserves the copy shown in the supplied folder screenshot.
+- `QSA_V13_Phase2/` preserves the previous repository root snapshot.
+- The repository root now contains the current Quantum Science Academy website, version 15, from the SCSSASASA project folder.
 
-These snapshots are kept in separate folders so the original versions remain distinguishable.
+These snapshots are kept to preserve the earlier project versions.

@@ -1,52 +1,103 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-page="practice">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script src="assets/js/theme-init.js"></script>
-<meta name="theme-color" content="#f4f7fb">
-<meta name="description" content="Practice with topic filters, optional timing, question navigation and honest score reports.">
 <title>Practice & Question Bank | Quantum Science Academy</title>
-<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="assets/images/logo/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-<link rel="stylesheet" href="assets/css/variables.css"><link rel="stylesheet" href="assets/css/qsa-global-release.css"><link rel="stylesheet" href="assets/css/qsa-feature-pages.css"><link rel="stylesheet" href="assets/css/practice-engine.css"><link rel="stylesheet" href="assets/css/qsa-phase2-tools.css">
+<meta name="description" content="Practice with topic filters, optional timing, question navigation and honest score reports.">
+<meta name="theme-color" content="#0a1420">
+<link rel="icon" type="image/svg+xml" href="assets/images/logo/qsa-favicon.svg">
+<link rel="apple-touch-icon" href="assets/images/logo/qsa-icon-180.png"><meta name="apple-mobile-web-app-title" content="QSA">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/anek-latin-wide-600.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/anek-latin-400-700.woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/qsa.css">
+<link rel="stylesheet" href="assets/css/qsa-icons.css">
+<link rel="stylesheet" href="assets/css/qsa-pages.css">
+<link rel="stylesheet" href="assets/css/qsa-app.css">
+<link rel="stylesheet" href="assets/css/qsa-practice.css">
 </head>
-<body class="qsa-phase2-page">
+<body class="in-app pic-top">
+<!-- shell:app-header -->
 <a class="qsa-skip-link" href="#main-content">Skip to main content</a>
+<header class="header app-bar">
+  <div class="navbar">
+    <a href="app.html" class="logo" aria-label="QSA study app, home"><svg class="mark" viewBox="-8 -8 270 116" width="75" height="32" aria-hidden="true" focusable="false"><g><path d="M86 50A42 42 0 1 0 62 88"/><path d="M48 60C70 60 74 92 100 92L141 92C156 92 168 84 168 72C168 58 156 54 141 50C128 46 116 42 116 28C116 16 126 8 141 8C152 8 160 12 165 21"/></g><path class="a" d="M184 92L214 13Q218 4 222 13L252 92"/><circle cx="218" cy="67" r="10.5"/></svg></a>
+    <div class="nav-actions">
+      <a class="nav-site" href="index.html">Academy website</a>
+      <button class="icon-btn" type="button" data-search aria-label="Search pages and labs" title="Search (Ctrl+K)"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></button>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="true"><i class="fa-solid fa-sun" aria-hidden="true"></i></button>
+    </div>
+  </div>
+  <nav class="tabs" aria-label="Study app">
+    <a href="app.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a>
+    <a href="learning-hub.html" data-group="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.600-5-2-8-1.500V19c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V4.500C17 4 14 4.400 12 6zM12 6v14"/></svg>Learn</a>
+    <a href="practice-test.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.500h6V4M8.500 12l2.300 2.300L15.500 9.500"/></svg>Tests</a>
+    <a href="quantum-ai.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11h-8l-4 4v-4H4z"/><path d="M10 9a2 2 0 1 1 2.600 1.900c-.6.2-.6.6-.6 1.100"/></svg>Doubts</a>
+    <a href="performance.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-6.500 8-6.500s7 1.500 8 6.500"/></svg>Me</a>
+  </nav>
+</header>
+<!-- /shell:app-header -->
 <main id="main-content" class="qsa-page">
-<header class="qsa-page-head"><a class="qsa-brand" href="index.html"><img src="assets/images/logo/logo.svg" alt="">Quantum Science Academy</a><nav class="qsa-nav" aria-label="Practice navigation"><a href="courses.html">Courses</a><a href="learning-hub.html">Learning hub</a><a href="performance.html">My progress</a><a href="study-studio.html">Study Studio</a><a href="concept-lab.html">Concept Lab</a><a href="formula-vault.html">Formula Vault</a></nav></header>
-<section class="qsa-hero"><span class="qsa-eyebrow">Practice question bank</span><h1>Practise, review and understand.</h1><p>Build a short practice session from the questions included with this project. Choose a pathway, subject, topic, difficulty and scoring profile. These questions are not official papers or verified previous-year questions.</p></section>
-<div class="qsa-note"><strong>Content scope:</strong> 24 MCQs are included across six subjects. Individual source records, publication rights and board/exam chapter mapping were not recorded in V6. Difficulty labels are editorial practice labels. No descriptive WB Board questions or official paper files are included.</div>
-<section class="qsa-card practice-setup" aria-labelledby="setup-title">
-<h2 id="setup-title">Set up your session</h2>
-<div class="qsa-row">
-<div class="qsa-field"><label for="testProgramme">Pathway</label><select id="testProgramme"><option value="general">General subject practice</option><option value="wb">WB Board practice</option><option value="jee-main">JEE Main practice</option><option value="jee-advanced">JEE Advanced practice</option><option value="neet">NEET practice</option></select></div>
-<div class="qsa-field"><label for="testSubject">Subject</label><select id="testSubject"></select></div>
-<div class="qsa-field"><label for="testTopic">Topic</label><select id="testTopic"></select></div>
-<div class="qsa-field"><label for="testDifficulty">Difficulty</label><select id="testDifficulty"><option value="all">All levels</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Difficult</option><option value="unreviewed">Unreviewed</option></select></div>
-<div class="qsa-field"><label for="questionCount">Questions</label><select id="questionCount"><option value="1">1 question</option><option value="2">2 questions</option><option value="3">3 questions</option><option value="4" selected>Up to 4 questions</option></select></div>
-<div class="qsa-field"><label for="scoringProfile">Scoring profile</label><select id="scoringProfile"><option value="practice">Practice · +1 / 0</option><option value="neet2026">NEET UG 2026 · +4 / −1 / 0</option><option value="jee2026">JEE Main 2026 · +4 / −1 / 0</option><option value="custom">Custom</option></select></div>
-<div class="qsa-field custom-score" id="customScoreFields" hidden><label for="correctPoints">Correct / incorrect / unanswered</label><div class="score-inputs"><input id="correctPoints" type="number" min="0" max="20" value="1" aria-label="Points for a correct answer"><input id="incorrectPoints" type="number" min="0" max="20" value="0" aria-label="Penalty for an incorrect answer"></div><small>Incorrect points are subtracted; unanswered earns zero.</small></div>
-<div class="qsa-field"><label for="timeLimit">Time limit</label><select id="timeLimit"><option value="0">Untimed</option><option value="1">1 minute</option><option value="3">3 minutes</option><option value="5">5 minutes</option><option value="15">15 minutes</option></select></div>
-</div>
-<div class="qsa-actions"><button class="qsa-button primary" id="startTest" type="button">Start practice</button><button class="qsa-button" id="retryMistakes" type="button">Retry My Mistakes (0)</button><label class="bookmark-filter"><input id="bookmarksOnly" type="checkbox"> Saved questions only</label></div>
-<p id="testStatus" class="qsa-status" role="status" aria-live="polite">Choose your practice settings.</p>
-<p class="qsa-note compact-note" id="scoringNote">Practice mode awards one point for a correct answer; incorrect and unanswered items receive zero.</p>
+<div class="stage bleed"><div class="stage-pic" aria-hidden="true"></div>
+<div class="stage-in"><section class="qsa-hero title"><nav class="crumbs" aria-label="Breadcrumb"><a href="app.html">Study app</a><a href="learning-hub.html">Learn</a><span aria-current="page">Practice tests</span></nav>
+<h1>Practice tests</h1><p class="line">Choose a subject and start. After every answer you see why it is right.</p>
 </section>
+<section class="open-test pane" id="openTest" aria-label="Your open test" hidden><div><strong>Continue</strong><p id="openTestText"></p><span class="bar"><i id="openTestBar"></i></span></div><button class="qsa-button" id="dropTest" type="button">Discard</button><button class="play" id="continueTest" type="button" aria-label="Continue your open test"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></button></section>
+<section class="quick" aria-labelledby="quick-title"><h2 id="quick-title">Ten questions in one subject</h2><ul class="subs">
+<li><a class="sub" href="practice-test.html?subject=Physics&amp;start=1"><img class="on-dark" src="assets/images/study/gyro.webp" width="720" height="880" alt="" loading="lazy"><img class="on-light" src="assets/images/study/light-gyro.webp" width="720" height="880" alt="" loading="lazy"><b>Physics</b></a></li>
+<li><a class="sub" href="practice-test.html?subject=Chemistry&amp;start=1"><img class="on-dark" src="assets/images/study/flask.webp" width="720" height="880" alt="" loading="lazy"><img class="on-light" src="assets/images/study/light-flask.webp" width="720" height="880" alt="" loading="lazy"><b>Chemistry</b></a></li>
+<li><a class="sub" href="practice-test.html?subject=Mathematics&amp;start=1"><img class="on-dark" src="assets/images/study/solid.webp" width="720" height="880" alt="" loading="lazy"><img class="on-light" src="assets/images/study/light-solid.webp" width="720" height="880" alt="" loading="lazy"><b>Mathematics</b></a></li>
+<li><a class="sub" href="practice-test.html?subject=Biology&amp;start=1"><img class="on-dark" src="assets/images/study/dna.webp" width="720" height="880" alt="" loading="lazy"><img class="on-light" src="assets/images/study/light-dna.webp" width="720" height="880" alt="" loading="lazy"><b>Biology</b></a></li>
+<li><a class="sub" href="practice-test.html?subject=English&amp;start=1"><img class="on-dark" src="assets/images/study/book.webp" width="720" height="880" alt="" loading="lazy"><img class="on-light" src="assets/images/study/light-book.webp" width="720" height="880" alt="" loading="lazy"><b>English</b></a></li>
+<li><a class="sub" href="practice-test.html?subject=Bengali&amp;start=1"><img class="on-dark" src="assets/images/study/akshar.webp" width="720" height="880" alt="" loading="lazy"><img class="on-light" src="assets/images/study/light-akshar.webp" width="720" height="880" alt="" loading="lazy"><b>Bengali</b></a></li>
+</ul></section>
+<p class="qsa-muted">These questions are written for practice; they are not official papers or verified previous-year questions.</p></div></div>
+<section class="panel qsa-card practice-setup" aria-labelledby="setup-title"><h2 id="setup-title">Set up your session</h2>
+<div class="qsa-row"><div class="qsa-field"><label for="testProgramme">Pathway</label><select id="testProgramme"><option value="general">General subject practice</option><option value="wb">WB Board practice</option><option value="jee-main">JEE Main practice</option><option value="jee-advanced">JEE Advanced practice</option><option value="neet">NEET practice</option></select></div><div class="qsa-field"><label for="testSubject">Subject</label><select id="testSubject"></select></div><div class="qsa-field"><label for="testTopic">Topic</label><select id="testTopic"></select></div><div class="qsa-field"><label for="questionCount">Questions</label><select id="questionCount"><option value="1">1 question</option><option value="2">2 questions</option><option value="3">3 questions</option><option value="4">4 questions</option><option value="5">5 questions</option><option value="10" selected>10 questions</option><option value="15">15 questions</option><option value="20">20 questions</option><option value="30">30 questions</option><option value="all">All that match</option></select></div></div>
+<fieldset class="modes"><legend>When do you want to see the answers?</legend><label class="mode"><input type="radio" name="testMode" id="modeCheck" value="check" checked><span><b>After each question</b><small>Check your answer and read why</small></span></label><label class="mode"><input type="radio" name="testMode" id="modeExam" value="exam"><span><b>At the end, like an exam</b><small>Move freely, mark for review, no hints</small></span></label></fieldset>
+<details class="more-settings"><summary>Level, scoring and time</summary><div class="qsa-row"><div class="qsa-field"><label for="testDifficulty">Difficulty</label><select id="testDifficulty"><option value="all">All levels</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Difficult</option><option value="unreviewed">Unreviewed</option></select></div><div class="qsa-field"><label for="scoringProfile">Scoring profile</label><select id="scoringProfile"><option value="practice">Practice, +1 / 0</option><option value="neet2026">NEET UG 2026, +4 / −1 / 0</option><option value="jee2026">JEE Main 2026, +4 / −1 / 0</option><option value="custom">Custom</option></select></div><div class="qsa-field custom-score" id="customScoreFields" hidden><label for="correctPoints">Correct / incorrect / unanswered</label><div class="score-inputs"><input id="correctPoints" type="number" min="0" max="20" value="1" aria-label="Points for a correct answer"><input id="incorrectPoints" type="number" min="0" max="20" value="0" aria-label="Penalty for an incorrect answer"></div><small>Incorrect points are subtracted; unanswered earns zero.</small></div><div class="qsa-field"><label for="timeLimit">Time limit</label><select id="timeLimit"><option value="0">Untimed</option><option value="1">1 minute</option><option value="3">3 minutes</option><option value="5">5 minutes</option><option value="10">10 minutes</option><option value="15">15 minutes</option><option value="30">30 minutes</option><option value="60">60 minutes</option></select></div></div><label class="bookmark-filter"><input id="bookmarksOnly" type="checkbox"> Saved questions only</label><p class="qsa-muted compact-note" id="scoringNote">Practice mode awards one point for a correct answer; incorrect and unanswered items receive zero.</p></details>
+<div class="qsa-actions"><button class="qsa-button primary" id="startTest" type="button">Start practice</button></div><p id="testStatus" class="qsa-status" role="status" aria-live="polite">Choose your practice settings.</p></section>
 <section id="practiceWorkspace" class="practice-workspace" hidden aria-label="Practice session">
-<div class="practice-topline"><div><span class="qsa-pill" id="sessionLabel">Practice</span><p id="questionPosition" class="question-position"></p></div><div class="timer" id="practiceTimer" hidden role="timer" aria-live="off">00:00</div></div>
-<div class="qsa-card question-stage">
-<div class="question-tools"><button class="qsa-button compact" id="bookmarkQuestion" type="button" aria-pressed="false">☆ Save question</button><span id="questionState" class="qsa-pill">Not answered</span></div>
-<form id="testQuestions" aria-label="Practice question"></form><div class="qsa-hint-row"><button id="showHint" class="qsa-button compact" type="button" aria-expanded="false" aria-controls="questionHintPanel">Show hint</button><div id="questionHintPanel" class="qsa-hint-panel" hidden></div></div>
-<div class="question-controls"><button id="previousQuestion" class="qsa-button" type="button">Previous</button><button id="reviewQuestion" class="qsa-button" type="button" aria-pressed="false">Mark for review</button><button id="nextQuestion" class="qsa-button primary" type="button">Skip / Next</button></div>
-</div>
-<aside class="qsa-card palette-card" aria-labelledby="palette-title"><h2 id="palette-title">Question navigator</h2><p class="qsa-muted">Select a number to revisit a question. A star marks questions for review.</p><div id="questionPalette" class="question-palette" role="group" aria-label="Choose a question"></div><button id="submitTest" class="qsa-button primary submit-test" type="button">Submit practice</button></aside>
-</section>
-<section id="testResult" class="qsa-card result-card" aria-live="polite" hidden></section>
-<section class="qsa-card history-card" aria-labelledby="history-title"><h2 id="history-title">Recent practice on this device</h2><div id="practiceHistory" class="history-list"></div></section>
-<section class="qsa-card sources-card" aria-labelledby="source-title"><h2 id="source-title">Official external resources</h2><p>These links lead to official source pages. Follow their latest notices for current syllabi, question papers and usage terms. This site links out and does not mirror copyrighted textbook content.</p><ul><li><a href="https://wbchse.wb.gov.in/download-centre/" target="_blank" rel="noopener noreferrer">WBCHSE Download Centre</a></li><li><a href="https://neet.nta.nic.in/archive/" target="_blank" rel="noopener noreferrer">NEET NTA archive</a></li><li><a href="https://jeemain.nta.nic.in/information-bulletin/" target="_blank" rel="noopener noreferrer">JEE Main NTA information bulletins</a></li><li><a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">NCERT textbook portal</a></li></ul><p class="qsa-muted">NEET/JEE scoring presets refer to their 2026 information bulletins, not a guarantee that later examination rules remain the same.</p></section>
-<footer class="qsa-footer"><a href="wb-class-xi.html">WB Class XI practice-paper assembler</a> · <a href="courses.html">Course pathways</a> · <a href="learning-hub.html">Learning hub</a></footer>
+<div class="practice-topline"><button class="icon-btn" id="leaveTest" type="button" aria-label="Leave practice. Your test stays open."><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="steps" id="testSteps" role="img" aria-label="Your place in the test"></div><div class="timer" id="practiceTimer" hidden role="timer" aria-live="off">00:00</div><button class="icon-btn" id="bookmarkQuestion" type="button" aria-pressed="false" aria-label="Save question"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg></button></div>
+<div class="question-stage"><p class="question-where"><span id="questionTopic"></span> <span id="questionPosition" class="question-position"></span> <span id="questionState" class="qsa-pill" aria-live="polite">Not answered</span></p>
+<form id="testQuestions" aria-label="Practice question"></form>
+<div class="question-more"><button id="previousQuestion" class="text-btn" type="button">Previous</button><span id="hintSpot"></span><button id="reviewQuestion" class="text-btn" type="button" aria-pressed="false">Mark for review</button><button id="openPalette" class="text-btn" type="button" aria-expanded="false" aria-controls="paletteCard">All questions</button></div>
+<div class="question-controls"><button id="nextQuestion" class="qsa-button" type="button">Skip</button><button id="checkAnswer" class="qsa-button primary" type="button" disabled>Check answer</button></div>
+<section class="tell" id="answerSheet" aria-live="polite" aria-label="The answer"></section></div>
+<aside class="palette-card pane" id="paletteCard" aria-labelledby="palette-title" hidden><button class="icon-btn" id="closePalette" type="button" aria-label="Close the list of questions"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><h2 id="palette-title">Question navigator</h2><p class="qsa-pill" id="sessionLabel">Practice</p><p class="qsa-muted">Select a number to revisit a question. A star marks questions for review.</p><div id="questionPalette" class="question-palette" role="group" aria-label="Choose a question"></div><button id="submitTest" class="qsa-button primary submit-test" type="button">Submit practice</button></aside></section>
+<section id="testResult" class="result-card" aria-live="polite" hidden></section>
+<section class="qsa-card history-card" aria-labelledby="history-title"><h2 id="history-title">Recent practice on this device</h2><div id="practiceHistory" class="history-list"></div><p class="qsa-muted">Plan what to revise next in <a href="study-studio.html">Study Studio</a>.</p></section>
+<div class="qsa-note"><strong>About these questions:</strong> there are 150 multiple-choice questions, 25 in each of six subjects, with assertion and reason questions and pairs to match. 126 of them were written for this website in December 2026 and solved twice, but no teacher has reviewed them yet. The first 24 came with the earlier website, without a record of their source. Class labels follow the usual order of topics, so check your current syllabus. There are no descriptive WB Board questions and no official papers here.</div>
+<section class="qsa-card sources-card" aria-labelledby="source-title"><h2 id="source-title">Official external resources</h2><p>These links open the official pages. Follow their latest notices for the current syllabus, question papers and rules.</p><div class="source-groups"><div><h3>WB Board</h3><ul class="qsa-list"><li><a href="https://wbchse.wb.gov.in/download-centre/" target="_blank" rel="noopener noreferrer">WBCHSE Download Centre</a></li><li><a href="https://wbchse.wb.gov.in/download-centre/?jsf=jet-engine:download_grid&amp;tax=download-category:88" target="_blank" rel="noopener noreferrer">WBCHSE question pattern by subject</a></li><li><a href="https://wbchse.wb.gov.in/council-publications/subject-wise-model-question-paper-books/" target="_blank" rel="noopener noreferrer">WBCHSE model question paper books</a></li></ul></div><div><h3>JEE and NEET</h3><ul class="qsa-list"><li><a href="https://jeemain.nta.nic.in/information-bulletin/" target="_blank" rel="noopener noreferrer">JEE Main NTA information bulletins</a></li><li><a href="https://jeemain.nta.nic.in/syllabus/" target="_blank" rel="noopener noreferrer">JEE Main syllabus</a></li><li><a href="https://jeemain.nta.nic.in/question-papers/" target="_blank" rel="noopener noreferrer">JEE Main question papers</a></li><li><a href="https://jeeadv.ac.in/syllabus.html" target="_blank" rel="noopener noreferrer">JEE Advanced syllabus</a></li><li><a href="https://jeeadv.ac.in/archive.html" target="_blank" rel="noopener noreferrer">JEE Advanced past question papers</a></li><li><a href="https://neet.nta.nic.in/archive/" target="_blank" rel="noopener noreferrer">NEET NTA archive</a></li><li><a href="https://neet.nta.nic.in/information-bulletin/" target="_blank" rel="noopener noreferrer">NEET UG information bulletin</a></li></ul></div><div><h3>Books and free courses</h3><ul class="qsa-list"><li><a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">NCERT textbook portal</a></li><li><a href="https://ncert.nic.in/exemplar-problems.php" target="_blank" rel="noopener noreferrer">NCERT Exemplar problems</a></li><li><a href="https://sathee.iitk.ac.in/" target="_blank" rel="noopener noreferrer">SATHEE, free exam preparation from IIT Kanpur</a></li><li><a href="https://diksha.gov.in/" target="_blank" rel="noopener noreferrer">DIKSHA, school lessons from the Ministry of Education</a></li><li><a href="https://swayam.gov.in/" target="_blank" rel="noopener noreferrer">SWAYAM, free online courses</a></li><li><a href="https://ndl.iitkgp.ac.in/" target="_blank" rel="noopener noreferrer">National Digital Library of India</a></li><li><a href="https://phet.colorado.edu/" target="_blank" rel="noopener noreferrer">PhET, interactive science simulations</a></li></ul></div></div><p class="qsa-muted">NEET/JEE scoring presets refer to their 2026 information bulletins, not a guarantee that later examination rules remain the same.</p><p>Preparing for Class XI? Use the <a href="wb-class-xi.html">Class XI practice papers</a>, or see all <a href="courses.html">course pathways</a>.</p></section>
+<dialog id="submitDialog" class="submit-dialog" aria-labelledby="submitDialogTitle"><form method="dialog"><h2 id="submitDialogTitle">Submit this practice?</h2><p id="submitDialogMessage"></p><div class="qsa-actions"><button id="cancelSubmit" class="qsa-button" value="cancel">Continue practice</button><button id="confirmSubmit" class="qsa-button primary" value="submit">Submit answers</button></div></form></dialog>
 </main>
-<dialog id="submitDialog" class="submit-dialog" aria-labelledby="submitDialogTitle"><form method="dialog"><h2 id="submitDialogTitle">Submit this practice?</h2><p id="submitDialogMessage"></p><div class="qsa-actions"><button id="cancelSubmit" class="qsa-button" type="submit" value="cancel">Continue practice</button><button id="confirmSubmit" class="qsa-button primary" type="submit" value="submit">Submit answers</button></div></form></dialog>
-<script src="assets/js/practice-bank.js" defer></script><script src="assets/js/practice-test.js" defer></script><script src="assets/js/qsa-enhancements.js" defer></script><script>if("serviceWorker" in navigator&&location.protocol!=="file:")window.addEventListener("load",function(){navigator.serviceWorker.register("/service-worker.js").catch(function(){})});</script>
-<script src="assets/js/qsa-experience.js" defer></script></body></html>
+<!-- shell:app-footer -->
+<footer class="footer app-end">
+  <div class="container">
+    <p>© <span id="year">2026</span> Quantum Science Academy</p>
+    <ul>
+      <li><a href="index.html">Academy website</a></li>
+      <li><a href="courses.html">Courses and fees</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="https://wa.me/919064026203" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+      <li><a href="login.html">Student Login</a></li>
+      <li><a href="privacy.html">Privacy policy</a></li>
+    </ul>
+    <button class="back-top" type="button"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i> Back to top</button>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<!-- /shell:app-footer -->
+<script src="assets/js/practice-bank.js" defer></script>
+<script src="assets/js/qsa-figures.js" defer></script>
+<script src="assets/js/practice-test.js" defer></script>
+<script src="assets/js/qsa-study-plus.js" defer></script>
+<script src="assets/js/qsa-config.js" defer></script>
+<script src="assets/js/qsa-enhancements.js" defer></script>
+<script src="assets/js/qsa-lite.js" defer></script>
+<script src="assets/js/qsa-command-palette.js" defer></script>
+<script id="qsa-sw-register">if("serviceWorker" in navigator && location.protocol!=="file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("/service-worker.js").catch(()=>{}));}</script>
+</body>
+</html>

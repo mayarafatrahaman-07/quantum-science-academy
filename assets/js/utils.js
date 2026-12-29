@@ -220,9 +220,9 @@ QSA.theme = {
 
     get() {
         try {
-            return localStorage.getItem("qsa-theme") || localStorage.getItem("theme") || "light";
+            return localStorage.getItem("qsa-theme") || localStorage.getItem("theme") || "dark";
         } catch (error) {
-            return "light";
+            return "dark";
         }
     },
 

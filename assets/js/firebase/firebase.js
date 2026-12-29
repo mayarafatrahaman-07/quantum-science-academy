@@ -27,11 +27,10 @@ function showFormMessage(form, message, isError = false) {
         output.dataset.loginMessage = "true";
         output.setAttribute("role", "status");
         output.setAttribute("aria-live", "polite");
-        output.style.marginTop = "14px";
         form.appendChild(output);
     }
     output.textContent = message;
-    output.style.color = isError ? "#dc2626" : "#15803d";
+    output.style.color = isError ? "var(--bad)" : "var(--good)";
 }
 
 function bindLoginForm() {
@@ -51,7 +50,7 @@ function bindLoginForm() {
             return;
         }
         if (!Firebase?.login) {
-            showFormMessage(form, "Login service is unavailable. Check Firebase setup and internet connection.", true);
+            showFormMessage(form, "Sign-in is not available right now. Check your internet connection and try again.", true);
             return;
         }
 
@@ -66,11 +65,12 @@ function bindLoginForm() {
                 showFormMessage(form, result?.message || "Unable to sign in. Please try again.", true);
                 return;
             }
-            showFormMessage(form, "Login successful. Opening your dashboard...");
-            window.location.assign("students/dashboard.html");
+            // The page that opens after signing in is set in assets/js/qsa-config.js (the student dashboard is not built yet).
+            showFormMessage(form, "You are signed in. Opening the learning hub...");
+            window.location.assign(window.QSA_CONFIG?.afterLoginUrl || "app.html");
         } catch (error) {
             console.error("QSA login failed:", error);
-            showFormMessage(form, "Login failed. Please check your details and try again.", true);
+            showFormMessage(form, "Sign-in did not work. Check your details and try again.", true);
         } finally {
             if (button) {
                 button.disabled = false;
@@ -89,12 +89,12 @@ function bindLoginForm() {
             return;
         }
         if (!Firebase?.resetPassword) {
-            showFormMessage(form, "Password reset is unavailable until Firebase is configured.", true);
+            showFormMessage(form, "Password reset is not available right now. Please try again later.", true);
             return;
         }
         try {
             const result = await Firebase.resetPassword(email);
-            showFormMessage(form, result?.success ? "Password reset email sent. Check your inbox." : (result?.message || "Could not send reset email."), !result?.success);
+            showFormMessage(form, result?.success ? "If this email has an account, a reset link is on its way. Check your inbox and your spam folder." : (result?.message || "Could not send reset email."), !result?.success);
         } catch (error) {
             console.error("Password reset failed:", error);
             showFormMessage(form, "Could not send the reset email. Please try again.", true);
@@ -130,7 +130,7 @@ function bindRegistrationForm() {
         }
         const button = form.querySelector('button[type="submit"]');
         if (!Firebase?.register) {
-            showFormMessage(form, "Registration service is unavailable. Check Firebase setup.", true);
+            showFormMessage(form, "New accounts are not available right now. Check your internet connection and try again.", true);
             return;
         }
         if (button) { button.disabled = true; button.textContent = "Creating account..."; }
@@ -145,7 +145,7 @@ function bindRegistrationForm() {
             form.reset();
         } catch (error) {
             console.error("QSA registration failed:", error);
-            showFormMessage(form, "Registration failed. Check Firebase Authentication and Firestore setup, then try again.", true);
+            showFormMessage(form, "Your account could not be created. Check your internet connection and try again.", true);
         } finally {
             if (button) { button.disabled = false; button.textContent = "Create Student Account"; }
         }

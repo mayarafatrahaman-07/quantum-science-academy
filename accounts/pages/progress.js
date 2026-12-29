@@ -1,0 +1,13 @@
+import { play } from './quiz.js';
+import { $, ask, date, el, nobatch, pick, trouble, who } from './common.js';
+const pct = (a, b) => b ? Math.round(a / b * 100) : 0, sec = (title, ...x) => el('section', { className: 'acc-sec' }, el('h2', { className: 'acc-h2', textContent: title }), ...x), meter = (n, kind = '') => { const i = el('i', { className: kind }); i.style.width = Math.max(0, n) + '%'; return el('span', { className: 'bar', ariaHidden: 'true' }, i); };
+try {
+  const { me } = await ask('/api/me'); who(me); const d = await ask('/api/batches'), b = pick(d.batches, d.role);
+  if (d.role !== 'student') $('title').textContent = 'Only for students'; else if (!b) $('page').append(nobatch(d.role)); else {
+    const p = await ask('/api/progress?batch=' + encodeURIComponent(b.id)), here = p.attendance.filter(x => x.here).length, mistakes = el('div'); play(p.mistakes, mistakes, { book: true });
+    const marks = p.tests.length ? el('ol', { className: 'acc-bars' }, ...p.tests.slice(-8).map(t => el('li', {}, el('a', { href: '/test.html?id=' + t.id }, el('span', { textContent: t.title }), el('b', { textContent: `${t.score} of ${t.total}` })), meter(pct(t.score, t.total))))) : el('p', { className: 'acc-small', textContent: 'Your marks come here after your first test.' });
+    const known = p.subjects.filter(s => s.right + s.wrong + s.empty), subjects = known.length ? el('ul', { className: 'acc-bars' }, ...known.map(s => { const all = s.right + s.wrong + s.empty; return el('li', {}, el('div', {}, el('span', { textContent: s.subject }), el('b', { textContent: pct(s.right, all) + '% right' })), meter(pct(s.right, all)), el('small', { textContent: `${s.right} right, ${s.wrong} wrong, ${s.empty} empty` })); })) : el('p', { className: 'acc-small', textContent: 'Write a test or a practice to see your subjects.' });
+    const days = p.attendance.length ? el('div', {}, el('p', { className: 'acc-big' }, el('strong', { textContent: pct(here, p.attendance.length) + '%' }), ` ${here} of ${p.attendance.length} days`), el('ol', { className: 'acc-dots' }, ...p.attendance.slice(-28).map(x => el('li', { className: x.here ? 'here' : '', title: `${date(x.day)}: ${x.here ? 'here' : 'away'}` }, el('span', { className: 'sr', textContent: `${date(x.day)}: ${x.here ? 'here' : 'away'}` })))), el('p', { className: 'acc-key' }, el('span', { className: 'full', textContent: 'Here' }), el('span', { textContent: 'Away' }))) : el('p', { className: 'acc-small', textContent: 'Your teacher has not marked attendance yet.' });
+    $('page').append(el('div', { className: 'acc-two' }, el('div', {}, sec('My mistake book', mistakes)), el('div', {}, sec('Marks', marks), sec('Subjects', subjects), sec('Attendance', days))));
+  }
+} catch (x) { trouble(x); }

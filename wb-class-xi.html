@@ -1,10 +1,76 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script src="assets/js/theme-init.js"></script><meta name="theme-color" content="#f4f7fb"><meta name="description" content="Class XI WB Board science subject practice and printable academy practice paper assembly."><title>WB Class XI Science Practice | Quantum Science Academy</title><link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"><link rel="stylesheet" href="assets/css/variables.css"><link rel="stylesheet" href="assets/css/qsa-global-release.css"><link rel="stylesheet" href="assets/css/qsa-feature-pages.css"></head>
-<body><a class="qsa-skip-link" href="#main-content">Skip to main content</a><main id="main-content" class="qsa-page"><header class="qsa-page-head"><a class="qsa-brand" href="index.html"><img src="assets/images/logo/logo.svg" alt="">Quantum Science Academy</a><nav class="qsa-nav" aria-label="WB practice navigation"><a href="courses.html#wb-board">WB Board path</a><a href="learning-hub.html">Learning hub</a><a href="practice-test.html">Practice test</a></nav></header><section class="qsa-hero"><span class="qsa-eyebrow">WB Board · Class XI · Science</span><h1>Subject-wise practice workspace</h1><p>Choose Physics, Chemistry, Mathematics, or Biology and assemble a short practice paper from the question set included with this site. English and Bengali are also available as practice subjects.</p></section>
-<div class="qsa-note"><strong>Not an official board paper.</strong> The included questions are original website practice material. No authentic previous-year files were present in the supplied project, so this page does not label or link generated content as official WBCHSE material.</div>
-<section class="qsa-grid two" style="margin-top:18px"><article class="qsa-card"><h2>Prepare by subject</h2><ul class="qsa-list"><li><strong>Physics</strong><br>Units, kinematics, dimensions, and vectors.</li><li><strong>Chemistry</strong><br>Mole concept, atomic structure, equations, and periodic table.</li><li><strong>Mathematics</strong><br>Quadratics, trigonometry, sequences, and introductory differentiation.</li><li><strong>Biology</strong><br>Cell biology, plant transport, and the cell cycle.</li></ul><p class="qsa-note">Topic coverage is a small practice set, not a complete syllabus map. Confirm the current syllabus with your school/board.</p></article>
-<article class="qsa-card"><h2>Assemble a practice paper</h2><div class="qsa-field"><label for="paperSubject">Subject</label><select id="paperSubject"></select></div><div class="qsa-field"><label for="paperCount">Questions</label><select id="paperCount"><option value="1">1 question</option><option value="2">2 questions</option><option value="3">3 questions</option><option value="4" selected>4 questions (available maximum)</option></select></div><div class="qsa-actions"><button id="makePaper" class="qsa-button primary" type="button">Assemble practice paper</button><button id="printPaper" class="qsa-button" type="button" disabled>Print / save PDF</button><button id="downloadPaper" class="qsa-button" type="button" disabled>Download text</button><button id="toggleKey" class="qsa-button" type="button" disabled>Show answer key</button></div><p id="paperStatus" class="qsa-status" role="status" aria-live="polite">Choose a subject and assemble a practice set.</p></article></section>
-<section id="paperOutput" class="qsa-paper" style="margin-top:18px" hidden><div id="paperQuestions"></div><section id="paperAnswerKey" class="answer-key" hidden></section></section>
-<section class="qsa-grid two" style="margin-top:20px"><article class="qsa-card"><span class="qsa-pill">No authentic files supplied</span><h2>Previous-year papers</h2><p>This project did not contain verified previous-year WB Board files. Add only authentic files from an authorised source before publishing them here.</p></article><article class="qsa-card"><span class="qsa-pill">Local question bank</span><h2>Sample and answer-key status</h2><p>The assembler creates a practice set from the site's question bank and includes explanations in the answer key. It does not create a board-branded paper or claim official status.</p><div class="qsa-actions"><a class="qsa-button" href="practice-test.html">Take an online practice test</a><a class="qsa-button" href="study-studio.html">Open Study Studio</a></div></article></section><footer class="qsa-footer"><a href="learning-hub.html">Learning hub</a> · <a href="courses.html#wb-board">WB Board course path</a></footer></main>
-<script src="assets/js/practice-bank.js" defer></script><script src="assets/js/wb-paper.js" defer></script><script src="assets/js/qsa-enhancements.js" defer></script><script>if("serviceWorker" in navigator&&location.protocol!=="file:")window.addEventListener("load",function(){navigator.serviceWorker.register("/service-worker.js").catch(function(){})});</script><script src="assets/js/qsa-experience.js" defer></script></body></html>
-
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-page="class-xi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="assets/js/theme-init.js"></script>
+<title>WB Class XI Science Practice | Quantum Science Academy</title>
+<meta name="description" content="Class XI WB Board science subject practice and printable academy practice paper assembly.">
+<meta name="theme-color" content="#0a1420">
+<link rel="icon" type="image/svg+xml" href="assets/images/logo/qsa-favicon.svg">
+<link rel="apple-touch-icon" href="assets/images/logo/qsa-icon-180.png"><meta name="apple-mobile-web-app-title" content="QSA">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/anek-latin-wide-600.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/anek-latin-400-700.woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/qsa.css">
+<link rel="stylesheet" href="assets/css/qsa-icons.css">
+<link rel="stylesheet" href="assets/css/qsa-pages.css">
+</head>
+<body class="in-app pic-top">
+<!-- shell:app-header -->
+<a class="qsa-skip-link" href="#main-content">Skip to main content</a>
+<header class="header app-bar">
+  <div class="navbar">
+    <a href="app.html" class="logo" aria-label="QSA study app, home"><svg class="mark" viewBox="-8 -8 270 116" width="75" height="32" aria-hidden="true" focusable="false"><g><path d="M86 50A42 42 0 1 0 62 88"/><path d="M48 60C70 60 74 92 100 92L141 92C156 92 168 84 168 72C168 58 156 54 141 50C128 46 116 42 116 28C116 16 126 8 141 8C152 8 160 12 165 21"/></g><path class="a" d="M184 92L214 13Q218 4 222 13L252 92"/><circle cx="218" cy="67" r="10.5"/></svg></a>
+    <div class="nav-actions">
+      <a class="nav-site" href="index.html">Academy website</a>
+      <button class="icon-btn" type="button" data-search aria-label="Search pages and labs" title="Search (Ctrl+K)"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></button>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="true"><i class="fa-solid fa-sun" aria-hidden="true"></i></button>
+    </div>
+  </div>
+  <nav class="tabs" aria-label="Study app">
+    <a href="app.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a>
+    <a href="learning-hub.html" aria-current="true" data-group="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.600-5-2-8-1.500V19c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V4.500C17 4 14 4.400 12 6zM12 6v14"/></svg>Learn</a>
+    <a href="practice-test.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.500h6V4M8.500 12l2.300 2.300L15.500 9.500"/></svg>Tests</a>
+    <a href="quantum-ai.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11h-8l-4 4v-4H4z"/><path d="M10 9a2 2 0 1 1 2.600 1.900c-.6.2-.6.6-.6 1.100"/></svg>Doubts</a>
+    <a href="performance.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-6.500 8-6.500s7 1.500 8 6.500"/></svg>Me</a>
+  </nav>
+</header>
+<!-- /shell:app-header -->
+<main id="main-content" class="qsa-page">
+<div class="stage short bleed"><div class="stage-pic" aria-hidden="true"></div>
+<div class="stage-in"><section class="qsa-hero title"><nav class="crumbs" aria-label="Breadcrumb"><a href="app.html">Study app</a><a href="learning-hub.html">Learn</a><span aria-current="page">Class XI Science</span></nav>
+<h1>Class XI Science</h1><p class="line">Put together a short practice paper from our own questions. English and Bengali are available too.</p>
+</section>
+<article class="panel qsa-card"><h2>Assemble a practice paper</h2><div class="qsa-field"><label for="paperSubject">Subject</label><select id="paperSubject"></select></div><div class="qsa-field"><label for="paperCount">Questions</label><select id="paperCount"><option value="1">1 question</option><option value="2">2 questions</option><option value="3">3 questions</option><option value="4">4 questions</option><option value="5">5 questions</option><option value="10" selected>10 questions</option><option value="15">15 questions</option><option value="all">All questions</option></select></div><div class="qsa-actions"><button id="makePaper" class="qsa-button primary" type="button">Assemble practice paper</button><button id="printPaper" class="qsa-button" type="button" disabled>Print / save PDF</button><button id="downloadPaper" class="qsa-button" type="button" disabled>Download text</button><button id="toggleKey" class="qsa-button" type="button" disabled>Show answer key</button></div><p id="paperStatus" class="qsa-status" role="status" aria-live="polite">Choose a subject and assemble a practice set.</p></article></div></div>
+<section id="paperOutput" class="qsa-paper" hidden><div id="paperQuestions"></div><section id="paperAnswerKey" class="answer-key" hidden></section></section>
+<article class="qsa-card plain by-subject"><h2>Prepare by subject</h2><ul class="qsa-list"><li><strong>Physics</strong><br>Units, kinematics, dimensions, vectors, laws of motion, energy, rotation, gravitation, fluids, heat and waves.</li><li><strong>Chemistry</strong><br>Mole concept, atomic structure, equations, periodic table, bonding, energy, equilibrium, redox and first organic reactions.</li><li><strong>Mathematics</strong><br>Sets, quadratics, complex numbers, counting, trigonometry, sequences, lines and conics, limits, probability and introductory differentiation.</li><li><strong>Biology</strong><br>Diversity of life, plant tissues, cell biology, the cell cycle, plant transport, photosynthesis, respiration and the human body.</li></ul><p class="qsa-muted">This is a small practice set, not the complete syllabus. Confirm the current syllabus with your school or board. For batches and admission, see <a href="courses.html#wb-board">WB Board Science</a>.</p></article>
+<div class="qsa-note"><strong>Not an official board paper.</strong> The questions were written for this website. They are not WBCHSE material and not previous-year questions.</div>
+<section class="qsa-grid two"><article class="qsa-card"><h2>Previous-year papers</h2><span class="qsa-pill">Not published yet</span><p>We publish previous-year papers here only when they come from an authorised source. Until then, look in the official <a href="https://wbchse.wb.gov.in/download-centre/" target="_blank" rel="noopener noreferrer">WBCHSE Download Centre</a>.</p></article><article class="qsa-card"><h2>Sample and answer-key status</h2><span class="qsa-pill">Our own question bank</span><p>Your paper is made from our own question bank, and the answer key explains every answer. It carries no board name and is not an official paper.</p><div class="qsa-actions"><a class="qsa-button" href="practice-test.html">Take an online practice test</a><a class="btn-link" href="study-studio.html">Open Study Studio</a></div></article></section>
+</main>
+<!-- shell:app-footer -->
+<footer class="footer app-end">
+  <div class="container">
+    <p>© <span id="year">2026</span> Quantum Science Academy</p>
+    <ul>
+      <li><a href="index.html">Academy website</a></li>
+      <li><a href="courses.html">Courses and fees</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="https://wa.me/919064026203" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+      <li><a href="login.html">Student Login</a></li>
+      <li><a href="privacy.html">Privacy policy</a></li>
+    </ul>
+    <button class="back-top" type="button"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i> Back to top</button>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<!-- /shell:app-footer -->
+<script src="assets/js/practice-bank.js" defer></script>
+<script src="assets/js/wb-paper.js" defer></script>
+<script src="assets/js/qsa-config.js" defer></script>
+<script src="assets/js/qsa-enhancements.js" defer></script>
+<script src="assets/js/qsa-lite.js" defer></script>
+<script src="assets/js/qsa-command-palette.js" defer></script>
+<script id="qsa-sw-register">if("serviceWorker" in navigator && location.protocol!=="file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("/service-worker.js").catch(()=>{}));}</script>
+</body>
+</html>

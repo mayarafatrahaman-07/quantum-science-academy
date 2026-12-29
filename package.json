@@ -1,11 +1,14 @@
 {
-  "name": "qsa-v13-phase2-public-website",
-  "version": "13.0.0",
+  "name": "qsa-website",
+  "version": "15.0.0",
   "private": true,
-  "description": "Quantum Science Academy V13 Phase 2 learning tools and PWA shell.",
+  "description": "Quantum Science Academy public website and web app (V15).",
   "scripts": {
     "dev": "node scripts/serve.mjs",
-    "check": "node scripts/check.mjs"
+    "check": "node scripts/check.mjs",
+    "shell": "node scripts/shell.mjs",
+    "baseline": "node scripts/baseline.mjs",
+    "public": "node scripts/public.mjs"
   },
   "engines": {
     "node": ">=20"

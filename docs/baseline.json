@@ -1,0 +1,923 @@
+{
+  "pages": {
+    "about.html": {
+      "title": "About | Quantum Science Academy",
+      "ids": [
+        "main-content",
+        "qsa-sw-register",
+        "toast",
+        "year"
+      ],
+      "sections": [
+        ".about-cta",
+        ".about-story",
+        ".achievement-section",
+        ".mission-section",
+        ".page-hero",
+        ".timeline-section",
+        ".values-section",
+        ".why-about"
+      ],
+      "headings": [
+        "Building The Future Of Smart Education",
+        "Choose a pathway",
+        "Concepts",
+        "Contact",
+        "Courses",
+        "Empowering Every Student",
+        "Excellence",
+        "Focused",
+        "Guided",
+        "Innovation",
+        "Inspiring Students To Achieve Excellence",
+        "Integrity",
+        "Our Mission",
+        "Our Vision",
+        "Performance Tracking",
+        "Plan your next session",
+        "Plan, practise and review",
+        "Practise by subject",
+        "Quality Education",
+        "Quantum",
+        "Quantum Science Academy",
+        "Quick Links",
+        "Review your progress",
+        "Smart Digital Learning",
+        "Start Your Success Journey Today",
+        "Study pathways and learning values",
+        "Subject-led",
+        "Subject-wise Learning Support",
+        "The Principles That Define Quantum",
+        "Why Students Choose Quantum Science Academy",
+        "XI–XII"
+      ],
+      "links": [
+        "#main-content",
+        "about.html",
+        "contact.html",
+        "courses.html",
+        "courses.html#jee-main",
+        "courses.html#neet",
+        "courses.html#wb-board",
+        "faculty.html",
+        "index.html",
+        "login.html",
+        "performance.html",
+        "practice-test.html",
+        "quantum-ai.html",
+        "study-studio.html"
+      ],
+      "controls": []
+    },
+    "callback.html": {
+      "title": "Request a Callback | Quantum Science Academy",
+      "ids": [
+        "callbackForm",
+        "callbackMessage",
+        "callbackName",
+        "callbackPhone",
+        "callbackProgramme",
+        "callbackStatus",
+        "callbackSubmit",
+        "callbackTime",
+        "main-content",
+        "phoneHelp"
+      ],
+      "sections": [
+        ".qsa-card",
+        ".qsa-hero"
+      ],
+      "headings": [
+        "Request a callback"
+      ],
+      "links": [
+        "#main-content",
+        "contact.html",
+        "courses.html",
+        "index.html",
+        "learning-hub.html"
+      ],
+      "controls": [
+        "consent",
+        "message",
+        "name",
+        "phone",
+        "preferredTime",
+        "programme"
+      ]
+    },
+    "concept-lab.html": {
+      "title": "Concept Lab | Quantum Science Academy",
+      "ids": [
+        "amp",
+        "ang",
+        "bohr",
+        "bohrOut",
+        "freq",
+        "grav",
+        "phase",
+        "projOut",
+        "projectile",
+        "spd",
+        "wave",
+        "waveOut",
+        "z"
+      ],
+      "sections": [
+        "#bohr",
+        "#projectile",
+        "#wave"
+      ],
+      "headings": [
+        "Atom explorer, H to Ca",
+        "Projectile motion",
+        "See the law move",
+        "Wave interference"
+      ],
+      "links": [
+        "index.html"
+      ],
+      "controls": []
+    },
+    "contact.html": {
+      "title": "Contact Us | Quantum Science Academy",
+      "ids": [
+        "contactForm",
+        "main-content",
+        "qsa-sw-register",
+        "toast",
+        "year"
+      ],
+      "sections": [
+        ".contact-section",
+        ".faq-section",
+        ".hero-section"
+      ],
+      "headings": [
+        "Address",
+        "Contact",
+        "Contact Information",
+        "Email",
+        "Follow Us",
+        "Frequently Asked Questions",
+        "Get In Touch",
+        "Phone",
+        "Quantum",
+        "Quantum Science Academy",
+        "Quick Links",
+        "Send us a Message"
+      ],
+      "links": [
+        "#main-content",
+        "about.html",
+        "contact.html",
+        "courses.html",
+        "faculty.html",
+        "index.html",
+        "index.html#courses",
+        "login.html",
+        "performance.html",
+        "quantum-ai.html"
+      ],
+      "controls": [
+        "email",
+        "name",
+        "phone"
+      ]
+    },
+    "course-catalog.html": {
+      "title": "Course Navigator | Quantum Science Academy",
+      "ids": [
+        "catalog-title",
+        "catalogProgramme",
+        "catalogProgress",
+        "catalogStatus",
+        "catalogSubject",
+        "main-content",
+        "resumePanel",
+        "topic-title",
+        "topicList"
+      ],
+      "sections": [
+        ".catalog-section",
+        ".qsa-card",
+        ".qsa-grid",
+        ".qsa-hero"
+      ],
+      "headings": [
+        "Available topic practice",
+        "Choose a path, then take the next study step.",
+        "Lessons and recordings",
+        "Select your pathway",
+        "Use current source material"
+      ],
+      "links": [
+        "#main-content",
+        "courses.html",
+        "index.html",
+        "learning-hub.html",
+        "learning-hub.html#recorded-classes",
+        "practice-test.html",
+        "study-studio.html",
+        "wb-class-xi.html"
+      ],
+      "controls": []
+    },
+    "courses.html": {
+      "title": "Courses and Pathways | Quantum Science Academy",
+      "ids": [
+        "class-xi-xii",
+        "compare",
+        "courses",
+        "foundation",
+        "jee-advanced",
+        "jee-main",
+        "main-content",
+        "neet",
+        "wb-board"
+      ],
+      "sections": [
+        "#compare",
+        "#courses",
+        ".qsa-card",
+        ".qsa-hero"
+      ],
+      "headings": [
+        "1 · Understand",
+        "2 · Practise",
+        "3 · Review",
+        "4 · Ask",
+        "A practical learning cycle",
+        "Choose the programme that matches your goal.",
+        "Class XI–XII Science",
+        "Foundation",
+        "JEE Advanced",
+        "JEE Main",
+        "NEET",
+        "WB Board Science",
+        "What is confirmed on this site"
+      ],
+      "links": [
+        "#class-xi-xii",
+        "#compare",
+        "#foundation",
+        "#jee-advanced",
+        "#jee-main",
+        "#main-content",
+        "#neet",
+        "about.html",
+        "callback.html",
+        "callback.html?programme=Foundation%20Class%20IX%E2%80%93X",
+        "callback.html?programme=JEE%20Advanced",
+        "callback.html?programme=JEE%20Main",
+        "callback.html?programme=NEET",
+        "callback.html?programme=WB%20Board%20Class%20XI%E2%80%93XII%20Science",
+        "contact.html",
+        "course-catalog.html",
+        "course-catalog.html?programme=jee-advanced",
+        "course-catalog.html?programme=jee-main",
+        "course-catalog.html?programme=neet",
+        "course-catalog.html?programme=wb",
+        "faculty.html",
+        "index.html",
+        "learning-hub.html",
+        "practice-test.html",
+        "wb-class-xi.html"
+      ],
+      "controls": []
+    },
+    "download-app.html": {
+      "title": "Download the app | Quantum Science Academy",
+      "ids": [],
+      "sections": [],
+      "headings": [
+        "Android, Chrome",
+        "App details",
+        "Callback",
+        "Computer",
+        "Download the QSA app",
+        "How to install",
+        "Practice tests",
+        "Quantum AI",
+        "Study Studio",
+        "What is in the app",
+        "Your performance is tracked in the app",
+        "iPhone, Safari"
+      ],
+      "links": [
+        "callback.html",
+        "contact.html",
+        "index.html",
+        "performance.html"
+      ],
+      "controls": []
+    },
+    "faculty.html": {
+      "title": "Subject Coverage | Quantum Science Academy",
+      "ids": [
+        "main-content"
+      ],
+      "sections": [
+        ".qsa-card",
+        ".qsa-hero",
+        "Subject programme associations"
+      ],
+      "headings": [
+        "Bengali",
+        "Biology",
+        "Chemistry",
+        "English",
+        "Mathematics",
+        "Physics",
+        "Subject coverage, without invented faculty profiles.",
+        "Teaching and support information"
+      ],
+      "links": [
+        "#main-content",
+        "callback.html",
+        "contact.html",
+        "courses.html",
+        "courses.html#jee-advanced",
+        "courses.html#jee-main",
+        "courses.html#neet",
+        "courses.html#wb-board",
+        "index.html",
+        "learning-hub.html",
+        "practice-test.html"
+      ],
+      "controls": []
+    },
+    "formula-vault.html": {
+      "title": "Formula Vault | Quantum Science Academy",
+      "ids": [
+        "a",
+        "arena",
+        "blur",
+        "drill",
+        "list",
+        "no",
+        "path",
+        "q",
+        "show",
+        "sub",
+        "time",
+        "yes"
+      ],
+      "sections": [
+        ".qsa-lab"
+      ],
+      "headings": [
+        "Recall it, then reveal it"
+      ],
+      "links": [
+        "index.html"
+      ],
+      "controls": []
+    },
+    "index.html": {
+      "title": "Quantum Science Academy | Future Begins Here",
+      "ids": [
+        "callback-cta",
+        "concept",
+        "courses",
+        "faculty",
+        "faq",
+        "features",
+        "fee-structure",
+        "home",
+        "main-content",
+        "qsa-quantum-ai-visibility",
+        "qsa-sw-register",
+        "qsaScratch",
+        "results",
+        "scholarship",
+        "sponsorList",
+        "sponsors",
+        "testimonials",
+        "toast",
+        "wall",
+        "year"
+      ],
+      "sections": [
+        "#callback-cta",
+        "#concept",
+        "#courses",
+        "#faculty",
+        "#faq",
+        "#features",
+        "#fee-structure",
+        "#home",
+        "#results",
+        "#testimonials",
+        ".achievement-section",
+        "Five layers of exam mastery",
+        "Scholarship and performance",
+        "Study pathways"
+      ],
+      "headings": [
+        "A useful digital study workspace",
+        "Bengali",
+        "Biology",
+        "Callback request",
+        "Chemistry",
+        "Choose a clear programme path",
+        "Class XI–XII Science",
+        "Classes IX–X",
+        "Concepts",
+        "Contact",
+        "English",
+        "Explore study subjects",
+        "Find your route",
+        "Five layers of exam mastery",
+        "Focused",
+        "Follow Us",
+        "Foundation",
+        "Frequently asked questions",
+        "Guided",
+        "Historic Class XI & XII Science fee figures",
+        "JEE Advanced",
+        "JEE Main",
+        "JEE Pathways",
+        "Learn Smarter. Achieve Bigger Dreams.",
+        "Learning hub",
+        "Learning tools and service availability",
+        "Live and recorded classes",
+        "Mathematics",
+        "NEET",
+        "NEET Prep",
+        "Need current course or service details?",
+        "Online practice",
+        "Performance wall",
+        "Personal learning space",
+        "Physics",
+        "Physics · Chemistry · Biology",
+        "Physics · Chemistry · Mathematics",
+        "Practice progress",
+        "Practice tests",
+        "Quantum",
+        "Quantum AI",
+        "Quantum Science Academy",
+        "Quick Links",
+        "Scholarship and sponsored seats",
+        "Special combinations",
+        "Study Studio",
+        "Supported by",
+        "Two waves add up. Same phase grows them, opposite phase cancels them.",
+        "WB Board",
+        "WB Board Science",
+        "WB Class XI papers",
+        "XI–XII"
+      ],
+      "links": [
+        "#courses",
+        "#main-content",
+        "about.html",
+        "callback.html",
+        "concept-lab.html",
+        "concept-lab.html#bohr",
+        "contact.html",
+        "course-catalog.html",
+        "courses.html",
+        "courses.html#class-xi-xii",
+        "courses.html#compare",
+        "courses.html#foundation",
+        "courses.html#jee-advanced",
+        "courses.html#jee-main",
+        "courses.html#neet",
+        "courses.html#wb-board",
+        "download-app.html",
+        "faculty.html",
+        "formula-vault.html",
+        "index.html",
+        "learning-hub.html",
+        "learning-hub.html#live-classes",
+        "login.html",
+        "performance.html",
+        "practice-test.html",
+        "quantum-ai.html",
+        "study-studio.html",
+        "wb-class-xi.html"
+      ],
+      "controls": []
+    },
+    "learning-hub.html": {
+      "title": "Learning Hub | Quantum Science Academy",
+      "ids": [
+        "aiAvailability",
+        "callback-request",
+        "course-navigator",
+        "doubt-solving",
+        "learning-progress",
+        "live-classes",
+        "main-content",
+        "online-tests",
+        "question-bank",
+        "recorded-classes",
+        "revision-planner",
+        "sample-papers",
+        "student-dashboard",
+        "study-notes",
+        "test-series"
+      ],
+      "sections": [
+        ".qsa-hero",
+        "Learning services"
+      ],
+      "headings": [
+        "Callback request",
+        "Course and subject navigator",
+        "Daily live classes",
+        "Doubt-solving support",
+        "Learning progress",
+        "One place to find your next study step.",
+        "Online practice test",
+        "Question bank",
+        "Recorded classes",
+        "Revision planner",
+        "Sample papers",
+        "Student dashboard",
+        "Study notes",
+        "Test series"
+      ],
+      "links": [
+        "#main-content",
+        "callback.html",
+        "callback.html?programme=live-classes",
+        "callback.html?programme=test-series",
+        "concept-lab.html",
+        "contact.html",
+        "course-catalog.html",
+        "courses.html",
+        "formula-vault.html",
+        "index.html",
+        "login.html",
+        "performance.html",
+        "practice-test.html",
+        "quantum-ai.html",
+        "study-studio.html",
+        "study-studio.html#notes",
+        "study-studio.html#planner",
+        "wb-class-xi.html"
+      ],
+      "controls": []
+    },
+    "login.html": {
+      "title": "Student Login | Quantum Science Academy",
+      "ids": [
+        "forgotPasswordLink",
+        "loginEmail",
+        "loginForm",
+        "loginPassword",
+        "main-content",
+        "qsa-sw-register",
+        "registerCourse",
+        "registerEmail",
+        "registerForm",
+        "registerName",
+        "registerPanel",
+        "registerPassword",
+        "rememberMe",
+        "showRegisterLink",
+        "toast",
+        "year"
+      ],
+      "sections": [
+        ".login-section"
+      ],
+      "headings": [
+        "Contact",
+        "Create your student account",
+        "Follow Us",
+        "Quantum",
+        "Quantum Science Academy",
+        "Quick Links",
+        "Student Login"
+      ],
+      "links": [
+        "#main-content",
+        "#registerPanel",
+        "about.html",
+        "contact.html",
+        "courses.html",
+        "faculty.html",
+        "index.html",
+        "index.html#courses",
+        "performance.html"
+      ],
+      "controls": [
+        "course",
+        "email",
+        "name",
+        "password",
+        "rememberMe"
+      ]
+    },
+    "offline.html": {
+      "title": "Offline | Quantum Science Academy",
+      "ids": [
+        "main-content"
+      ],
+      "sections": [],
+      "headings": [
+        "You are offline"
+      ],
+      "links": [
+        "#main-content",
+        "index.html"
+      ],
+      "controls": []
+    },
+    "performance.html": {
+      "title": "My Learning Progress | Quantum Science Academy",
+      "ids": [
+        "attemptCount",
+        "attemptRows",
+        "averageScore",
+        "bestScore",
+        "clearProgress",
+        "main-content",
+        "progressData",
+        "progressEmpty",
+        "progressStatus",
+        "subjectCount"
+      ],
+      "sections": [
+        "#progressData",
+        "#progressEmpty",
+        ".qsa-hero"
+      ],
+      "headings": [
+        "Practice progress",
+        "Recent practice history"
+      ],
+      "links": [
+        "#main-content",
+        "download-app.html",
+        "index.html",
+        "learning-hub.html",
+        "practice-test.html",
+        "study-studio.html"
+      ],
+      "controls": []
+    },
+    "practice-test.html": {
+      "title": "Practice & Question Bank | Quantum Science Academy",
+      "ids": [
+        "bookmarkQuestion",
+        "bookmarksOnly",
+        "cancelSubmit",
+        "confirmSubmit",
+        "correctPoints",
+        "customScoreFields",
+        "history-title",
+        "incorrectPoints",
+        "main-content",
+        "nextQuestion",
+        "palette-title",
+        "practiceHistory",
+        "practiceTimer",
+        "practiceWorkspace",
+        "previousQuestion",
+        "questionCount",
+        "questionPalette",
+        "questionPosition",
+        "questionState",
+        "reviewQuestion",
+        "scoringNote",
+        "scoringProfile",
+        "sessionLabel",
+        "setup-title",
+        "source-title",
+        "startTest",
+        "submitDialog",
+        "submitDialogMessage",
+        "submitDialogTitle",
+        "submitTest",
+        "testDifficulty",
+        "testProgramme",
+        "testQuestions",
+        "testResult",
+        "testStatus",
+        "testSubject",
+        "testTopic",
+        "timeLimit"
+      ],
+      "sections": [
+        "#practiceWorkspace",
+        "#testResult",
+        ".qsa-card",
+        ".qsa-hero"
+      ],
+      "headings": [
+        "Official external resources",
+        "Practise, review and understand.",
+        "Question navigator",
+        "Recent practice on this device",
+        "Set up your session",
+        "Submit this practice?"
+      ],
+      "links": [
+        "#main-content",
+        "courses.html",
+        "index.html",
+        "learning-hub.html",
+        "performance.html",
+        "study-studio.html",
+        "wb-class-xi.html"
+      ],
+      "controls": []
+    },
+    "quantum-ai.html": {
+      "title": "Quantum AI | Quantum Science Academy",
+      "ids": [
+        "ai-intro-title",
+        "main-content",
+        "qdAttach",
+        "qdClear",
+        "qdDisclaimer",
+        "qdFileName",
+        "qdForm",
+        "qdImage",
+        "qdMessages",
+        "qdPreview",
+        "qdPreviewImg",
+        "qdQuestion",
+        "qdRemoveFile",
+        "qdSend",
+        "qdStatus",
+        "qdWorking",
+        "qsa-sw-register"
+      ],
+      "sections": [
+        "#qdMessages",
+        ".intro"
+      ],
+      "headings": [
+        "Quantum AI",
+        "What would you like to understand?"
+      ],
+      "links": [
+        "#main-content",
+        "course-catalog.html",
+        "courses.html",
+        "index.html",
+        "study-studio.html"
+      ],
+      "controls": []
+    },
+    "study-studio.html": {
+      "title": "Study Studio | Quantum Science Academy",
+      "ids": [
+        "addCard",
+        "back",
+        "cardCount",
+        "cardStatus",
+        "cardSubject",
+        "dailyGoal",
+        "deleteCard",
+        "flashcard",
+        "flashcardForm",
+        "flashcards",
+        "flipCard",
+        "focusSubject",
+        "front",
+        "goalForm",
+        "goalProgress",
+        "goalStatus",
+        "main-content",
+        "nextCard",
+        "noteBody",
+        "noteEmpty",
+        "noteFilter",
+        "noteForm",
+        "noteList",
+        "noteStatus",
+        "noteSubject",
+        "noteTitle",
+        "notes",
+        "overviewStatus",
+        "pause",
+        "planner",
+        "plannerForm",
+        "plannerStatus",
+        "prevCard",
+        "progressTitle",
+        "quizProgress",
+        "reset",
+        "start",
+        "storageStatus",
+        "taskDate",
+        "taskEmpty",
+        "taskList",
+        "taskProgress",
+        "taskSubject",
+        "taskTitle",
+        "timer",
+        "timerStatus",
+        "todayFocus"
+      ],
+      "sections": [
+        ".qsa-card",
+        ".qsa-grid",
+        ".qsa-hero"
+      ],
+      "headings": [
+        "Continue learning",
+        "Focus timer",
+        "Revision flashcards",
+        "Revision planner",
+        "Study Studio",
+        "Study notes",
+        "Your activity overview"
+      ],
+      "links": [
+        "#main-content",
+        "index.html",
+        "learning-hub.html",
+        "performance.html",
+        "practice-test.html",
+        "quantum-ai.html"
+      ],
+      "controls": [
+        "goal"
+      ]
+    },
+    "wb-class-xi.html": {
+      "title": "WB Class XI Science Practice | Quantum Science Academy",
+      "ids": [
+        "downloadPaper",
+        "main-content",
+        "makePaper",
+        "paperAnswerKey",
+        "paperCount",
+        "paperOutput",
+        "paperQuestions",
+        "paperStatus",
+        "paperSubject",
+        "printPaper",
+        "toggleKey"
+      ],
+      "sections": [
+        "#paperAnswerKey",
+        "#paperOutput",
+        ".qsa-grid",
+        ".qsa-hero"
+      ],
+      "headings": [
+        "Assemble a practice paper",
+        "Prepare by subject",
+        "Previous-year papers",
+        "Sample and answer-key status",
+        "Subject-wise practice workspace"
+      ],
+      "links": [
+        "#main-content",
+        "courses.html#wb-board",
+        "index.html",
+        "learning-hub.html",
+        "practice-test.html",
+        "study-studio.html"
+      ],
+      "controls": []
+    }
+  },
+  "scriptLinks": [
+    "../login.html",
+    "about.html",
+    "callback.html",
+    "concept-lab.html",
+    "concept-lab.html#bohr",
+    "concept-lab.html#projectile",
+    "concept-lab.html#wave",
+    "contact.html",
+    "course-catalog.html",
+    "courses.html",
+    "download-app.html",
+    "faculty.html",
+    "formula-vault.html",
+    "index.html",
+    "learning-hub.html",
+    "login.html",
+    "performance.html",
+    "practice-test.html",
+    "quantum-ai.html",
+    "students/dashboard.html",
+    "study-studio.html",
+    "verify-email.html",
+    "wb-class-xi.html"
+  ],
+  "localStorage": [
+    "auth_token",
+    "qsa-bookmarked-questions-v1",
+    "qsa-learning-progress-v1",
+    "qsa-mistake-notebook-v1",
+    "qsa-study-attempts-v1",
+    "qsa-study-flashcards-v1",
+    "qsa-study-studio-v2",
+    "qsa-theme",
+    "theme"
+  ],
+  "sessionStorage": [
+    "qsa-intro"
+  ]
+}
